@@ -1,0 +1,25 @@
+{
+  "id": "deathloop",
+  "title": "DEATHLOOP",
+  "steam_appid": 1252330,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by kunalchandan (highball-db#1535, 2026-11-29), Apple M5 Pro, macOS 26.7.1, Highball 0.10.29, engine x64-sikarugir10.0_6-r30, D3DMetal by the report (the environment's mode is DXMT), rated 4 of 5 after 85 minutes: with the steam recipe and no Steam id. Some mild rendering issues with the water. Not verified by the maintainer. mrlowa (highball-db#1546, 2026-11-29), Apple M4 Max, macOS 26.6.2, Highball 0.10.29, engine x64-sikarugir10.0_6-r30, D3DMetal, rated 4 of 5 after 66 minutes: with the steam and vcrun2022 recipes, Retina pixels at 100%, AVX advertised and a 60 fps cap, no Steam id. Surprisingly low performance in the player's words, every setting on Low with FSR on Quality, and frame drops in combat.",
+  "notes": "Arkane Lyon's 2021 time loop shooter, published by Bethesda. Reported playable on the default engine r30 by an M5 Pro over 85 minutes, D3DMetal by the report, with mild rendering issues on water, and by an M4 Max with D3DMetal over 66 minutes, with low performance on Low settings and frame drops in combat (highball-db#1546).",
+  "knownIssues": [
+    {
+      "symptom": "Mild rendering issues on water (M5 Pro, D3DMetal by the report, Wine 10 r30, highball-db#1535)",
+      "cause": "not diagnosed",
+      "fix": "none known"
+    },
+    {
+      "symptom": "Low performance with every setting on Low and FSR on Quality, and frame drops in combat (M4 Max, D3DMetal, Wine 10 r30, highball-db#1546)",
+      "cause": "not diagnosed",
+      "fix": "none known"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

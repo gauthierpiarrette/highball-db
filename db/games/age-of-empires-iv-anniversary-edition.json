@@ -5,9 +5,15 @@
   "status": "community",
   "renderer": null,
   "anticheat": null,
-  "provenance": "Reported by himbeles (highball-db#1289, 2026-11-17), Apple M2 Max, macOS 27.2.1, Highball 0.10.26, engine x64-crossover26.3-aoe4-r1, D3DMetal, rated 5 of 5 after 13 minutes: an engine id Highball doesn't ship, not described in the report. AVX advertised, the Metal HUD on. Not verified by the maintainer.",
-  "notes": "Reported perfect on an M2 Max with D3DMetal over 13 minutes, on an engine Highball doesn't ship (x64-crossover26.3-aoe4-r1), with AVX advertised.",
-  "knownIssues": [],
+  "provenance": "Reported by himbeles (highball-db#1289, 2026-11-17), Apple M2 Max, macOS 27.2.1, Highball 0.10.26, engine x64-crossover26.3-aoe4-r1, D3DMetal, rated 5 of 5 after 13 minutes: an engine id Highball doesn't ship, not described in the report. AVX advertised, the Metal HUD on. Not verified by the maintainer. onurbas (highball-db#1509, 2026-11-28), Apple M4, macOS 26.6.2, Highball 0.10.29, engine x64-crossover26.3-r35, D3DMetal, rated 4 of 5 after 57 minutes: with the Steam id given, AVX advertised and the steam and vcrun2022 recipes. It starts without trouble but struggles in the late game, even at the lowest settings. himbeles (highball-db#1548, 2026-11-29), Apple M2 Max, macOS 27.2.1, Highball 0.10.29, engine x64-crossover26.3-aoe4-r7, D3DMetal, rated 5 of 5 after 40 minutes: the same player as highball-db#1289, again on an engine Highball doesn't ship, with HB_AOE4=1 set, sync off, Retina pixels at 100%, the Metal HUD on, AVX advertised and the steam, vcrun2022 and epic-games recipes. The player closed the report.",
+  "notes": "Reported perfect on an M2 Max with D3DMetal over 13 minutes, on an engine Highball doesn't ship (x64-crossover26.3-aoe4-r1), with AVX advertised. A base M4 rated it playable over 57 minutes with D3DMetal on the Wine 11 engine r35, struggling in the late game even at the lowest settings (highball-db#1509). The M2 Max player rated it perfect again over 40 minutes on another engine Highball doesn't ship, x64-crossover26.3-aoe4-r7 (highball-db#1548).",
+  "knownIssues": [
+    {
+      "symptom": "The game struggles in the late game, even at the lowest settings (base M4, D3DMetal, Wine 11 r35, highball-db#1509)",
+      "cause": "not diagnosed",
+      "fix": "none known"
+    }
+  ],
   "launchArgs": null,
   "lastVerified": null,
   "verified": null

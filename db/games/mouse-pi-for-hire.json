@@ -5,8 +5,8 @@
   "status": "community",
   "renderer": "dxmt",
   "anticheat": null,
-  "provenance": "Reported by fg0-0 (highball-db#58, 2026-09-15), Apple M4 Pro, macOS 26.6.2, Highball 0.9.19, engine x64-sikarugir10.0_6-r3, DXMT, rated 5 of 5 after 6 minutes. Not verified by the maintainer.",
-  "notes": "Reported perfect on DXMT after a six-minute session, so the report covers launch and the opening rather than a full level. No measurement here yet.",
+  "provenance": "Reported by fg0-0 (highball-db#58, 2026-09-15), Apple M4 Pro, macOS 26.6.2, Highball 0.9.19, engine x64-sikarugir10.0_6-r3, DXMT, rated 5 of 5 after 6 minutes. Not verified by the maintainer. SS102306 (highball-db#1531, 2026-11-29), Apple M4, macOS 27.2.1, Highball 0.10.29, engine x64-crossover26.3-r35, D3DMetal by the report (the environment's mode is DXMT), rated 5 of 5 after 29 minutes: named MOUSE with no Steam id, with the steam, xact, controller-sdl and dotnet48 recipes, a d3dx9_42 native override and the scale at 192 dpi. The player says Apple's DirectX 12 support (D3DMetal) was used.",
+  "notes": "Reported perfect on DXMT after a six-minute session, so the report covers launch and the opening rather than a full level. No measurement here yet. A base M4 rated it perfect over 29 minutes with D3DMetal on the Wine 11 engine r35 (highball-db#1531).",
   "knownIssues": [],
   "launchArgs": null,
   "lastVerified": null

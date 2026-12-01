@@ -1,0 +1,18 @@
+{
+  "id": "melvor-idle-2-a-runescape-adventure",
+  "title": "Melvor Idle 2: A RuneScape Adventure",
+  "steam_appid": 3218350,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by CutzuDev (highball-db#1432, 2026-11-24), Apple M3 Pro, macOS 15.7.9, Highball 0.10.26, engine x64-crossover26.3-r29, D3DMetal, rated 5 of 5 after 60 minutes: with the Steam id given, the scale at 168 dpi, a 120 fps cap, the steam, controller-sdl, flight-controls-raw-hid, xact, fakejapanese, corefonts, physx and vcrun2022 recipes, and DLL overrides left from another game, by the player, who confirmed the copy is from Steam (2026-11-30). Cloud saves seem to work. Not verified by the maintainer.",
+  "notes": "Games by Malcs' idle RuneScape game, published by Jagex in November 2026. Steam also sells a Mac version. The Windows version was reported perfect on an M3 Pro with macOS 15.7.9 and D3DMetal on the Wine 11 engine r29 over 60 minutes, cloud saves working.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null,
+  "nativeMac": {
+    "available": true,
+    "where": "Steam"
+  }
+}

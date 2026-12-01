@@ -1,0 +1,14 @@
+{
+  "id": "killer-frequency",
+  "title": "Killer Frequency",
+  "steam_appid": 1903620,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by Hitesh-gaur (highball-db#1539, 2026-11-29), Apple M4, macOS 27.0.1, Highball 0.10.26, engine x64-crossover26.3-r30, DXMT, rated 5 of 5 after 91 minutes: named KillerFrequency with no Steam id, with the steam and vcrun2022 recipes and the portal-1 and portal-2 recipes from other games. Not verified by the maintainer.",
+  "notes": "Team17's 2023 first person horror puzzle game, set at a small town radio station in 1987. Reported perfect on a base M4 with DXMT on the Wine 11 engine r30 over 91 minutes.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

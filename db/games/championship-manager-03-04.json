@@ -1,0 +1,13 @@
+{
+  "id": "championship-manager-03-04",
+  "title": "Championship Manager: Season 03/04",
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by omursenturk (highball-db#1542, 2026-11-29), Apple M4 Pro, macOS 27.2.1, Highball 0.10.29, engine x64-sikarugir10.0_6-r30, WineD3D, rated 5 of 5 after 26 minutes: named cm0304 with no Steam id, with the steam recipe in the environment. The game, CM Scout, the CM4 pregame editor and the CM data editor all work. Not verified by the maintainer.",
+  "notes": "Sports Interactive's 2003 football management game, which Eidos released for free in 2008 (not checked here). Reported perfect on an M4 Pro with WineD3D on the default engine r30 over 26 minutes, with CM Scout and the pregame and data editors working too.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

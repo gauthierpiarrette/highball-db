@@ -1,0 +1,18 @@
+{
+  "id": "death-squared",
+  "title": "Death Squared",
+  "steam_appid": 471810,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by kietlu-ulteik (highball-db#1555, 2026-11-30), Apple M1, macOS 27.2.1, Highball 0.10.29, engine x64-sikarugir10.0_6-r30, DXMT, rated 5 of 5 after 2 minutes: named Death Squared with no Steam id, with the steam recipe. A 2 minute session, so it covers the start only. Not verified by the maintainer.",
+  "notes": "SMG Studio's 2017 cooperative puzzle game. Steam also sells a Mac version. The Windows version was reported perfect on a base M1 with DXMT on the default engine r30 in a 2 minute session.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null,
+  "nativeMac": {
+    "available": true,
+    "where": "Steam"
+  }
+}

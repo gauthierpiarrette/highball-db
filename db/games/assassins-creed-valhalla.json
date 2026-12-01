@@ -1,0 +1,14 @@
+{
+  "id": "assassins-creed-valhalla",
+  "title": "Assassin's Creed Valhalla",
+  "steam_appid": 2208920,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by WarmAuthor (highball-db#1543, 2026-11-29), Apple M4 Max, macOS 27.3, Highball 0.10.29, engine x64-crossover26.3-r34, D3DMetal, rated 5 of 5 after 17 minutes: with the Steam id given, the Metal HUD on, DXVK async shader compilation on, DLSS (MetalFX) on, a concrt140=n,b override and the steam, controller-sdl, flight-controls-raw-hid, fakejapanese, physx, concrt140-native, corefonts, xact and vcrun2022 recipes. Not verified by the maintainer.",
+  "notes": "Ubisoft Montreal's 2020 Viking open world game. Steam lists a Ubisoft Connect account for the Steam copy. Reported perfect on an M4 Max on macOS 27.3 with D3DMetal on the Wine 11 engine r34 over 17 minutes.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

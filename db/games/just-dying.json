@@ -1,0 +1,14 @@
+{
+  "id": "just-dying",
+  "title": "Just Dying",
+  "steam_appid": 4646190,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by Seekyeefirst (highball-db#1515, 2026-11-28), Apple M1, macOS 15.7.7, Highball 0.10.29, engine x64-crossover26.3-r31, DXMT, rated 5 of 5 after 969 minutes: with the Steam id given and the steam and vcrun2022 recipes. Not verified by the maintainer.",
+  "notes": "Toloko Games' roguelite survivor game starring streamers, out on Steam in November 2026. Reported perfect on a base M1 with macOS 15.7.7 and DXMT on the Wine 11 engine r31 over 969 minutes.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

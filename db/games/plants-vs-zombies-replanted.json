@@ -1,0 +1,14 @@
+{
+  "id": "plants-vs-zombies-replanted",
+  "title": "Plants vs. Zombies: Replanted",
+  "steam_appid": 3654560,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by Simblumed (highball-db#1552, 2026-11-29), Apple M4, macOS 27.2.1, Highball 0.10.29, engine x64-crossover26.3-r34, D3DMetal, rated 5 of 5 after 1 minute: named Replanted with no Steam id, taken to be PopCap's 2025 remaster since the other Steam game of that name isn't out, with the steam recipe. A one minute session, so it covers the start only. Not verified by the maintainer.",
+  "notes": "PopCap and The Lost Pixels' 2025 HD remaster of Plants vs. Zombies, published by EA. Reported perfect on a base M4 with D3DMetal on the Wine 11 engine r34 in a one minute session.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

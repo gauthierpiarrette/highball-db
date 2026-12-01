@@ -1,0 +1,24 @@
+{
+  "id": "stardew-valley",
+  "title": "Stardew Valley",
+  "steam_appid": 413150,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by therealcaro (highball-db#1511, 2026-11-28), Apple M5 Pro, macOS 27.0.1, Highball 0.10.23, engine x64-sikarugir10.0_6-r28, DXMT, rated 4 of 5 after 222 minutes: with the Steam id given and the steam recipe. About half the time the player had to stand slightly to the right of an object to interact with it. Not verified by the maintainer.",
+  "notes": "ConcernedApe's 2016 farming game. Steam also sells a Mac version. The Windows version was reported playable on an M5 Pro with DXMT on the default engine r28 over 222 minutes, with interactions that about half the time needed the player slightly to the right of the object.",
+  "knownIssues": [
+    {
+      "symptom": "About half the time the player has to stand slightly to the right of an object to interact with it (M5 Pro, DXMT, Wine 10 r28, highball-db#1511)",
+      "cause": "not diagnosed",
+      "fix": "none known"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null,
+  "nativeMac": {
+    "available": true,
+    "where": "Steam"
+  }
+}
