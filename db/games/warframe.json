@@ -35,6 +35,16 @@
       "symptom": "Frame rate drops in Duviri (reported on an M3 Pro, D3DMetal, Highball 0.10.4 beta, highball-db#308)",
       "cause": "Not investigated here. The reporter says the same drop happens on every platform",
       "fix": "None reported"
+    },
+    {
+      "symptom": "Steam stops after about two and a half minutes, with Windows refusing to start one of its threads, so the game never starts (M3, macOS 26.4.1, highball#805)",
+      "cause": "not diagnosed",
+      "fix": "Stop all processes on the environment's page and restart the Mac, then open Steam from Highball and press Play. That made it start reliably for the reporter"
+    },
+    {
+      "symptom": "The picture freezes mid session while the sound keeps going, three times so far (M1 Pro, Wine 11 r30, DXMT, highball#798)",
+      "cause": "not diagnosed",
+      "fix": "none known yet"
     }
   ]
 }

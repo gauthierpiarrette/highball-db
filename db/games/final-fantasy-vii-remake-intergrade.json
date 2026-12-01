@@ -1,6 +1,12 @@
 {
   "anticheat": null,
-  "knownIssues": [],
+  "knownIssues": [
+    {
+      "symptom": "Intro cinematics flicker on D3DMetal (M4, Wine 11 r34, highball#828)",
+      "cause": "not diagnosed. The game's Direct3D 11 mode avoids it",
+      "fix": "add -d3d11 to the game's launch options in Steam (Library, right click the game, Properties, Launch Options). The engine change from r30 to r34 did not help, by the reporter"
+    }
+  ],
   "launchArgs": null,
   "lastVerified": null,
   "id": "final-fantasy-vii-remake-intergrade",
@@ -8,6 +14,6 @@
   "steam_appid": 1462040,
   "status": "community",
   "renderer": "d3dmetal",
-  "provenance": "Reported by udance4ever (highball-db#188, 2026-09-23), Apple M1, macOS 27.0, engine x64-sikarugir10.0_6-r5, D3DMetal, rated 5 of 5. Not verified by the maintainer.",
+  "provenance": "Reported by udance4ever (highball-db#188, 2026-09-23), Apple M1, macOS 27.0, engine x64-sikarugir10.0_6-r5, D3DMetal, rated 5 of 5. hekticodds (highball#828, 2026-11-29), Apple M4 16 GB, macOS 27.2, Highball 0.10.29, engine x64-crossover26.3-r34, D3DMetal, MSync, in-game cap at 30: the game runs, and the -d3d11 launch option removed the intro cinematics' flicker, tested one change at a time. Not verified by the maintainer.",
   "notes": "Reported perfect on D3DMetal on an M1 on the r5 engine. No session length or frame rate was given and nothing was measured here."
 }

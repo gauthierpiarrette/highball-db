@@ -38,6 +38,11 @@
       "symptom": "With HDR on the picture is overexposed (M3 Pro, Wine 11 r31, highball-db#1478)",
       "cause": "not diagnosed",
       "fix": "turn HDR off in the game's GraphicOptions.JSON, by the reporter"
+    },
+    {
+      "symptom": "On the first launch Steam's license agreement shows as a black box, so the game waits (base M1, highball#125)",
+      "cause": "Steam's own browser does not draw under some graphics modes. Highball's next version fixes that for D3DMetal and DXMT (highball#743), not yet checked with this game",
+      "fix": "open Steam from Highball, or in an environment on another mode, accept the agreement there, then press Play. The full game's shader step then took about 45 minutes on a base M1 (2 minutes for the demo)"
     }
   ],
   "launchArgs": null,
