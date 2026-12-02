@@ -5,8 +5,8 @@
   "status": "community",
   "renderer": null,
   "anticheat": null,
-  "provenance": "Reported by leo9798 (highball-db#1144, 2026-11-10), Apple M4, macOS 26.7.2, Highball 0.10.26, engine x64-crossover26.3-r31, D3DMetal by the report (the environment's mode is DXVK), rated 4 of 5 after 8 minutes: with xinput1_4 set to native then builtin. The mouse cursor showed over the game, and the first launch sat on a black screen for a long time before the game came up. Not verified by the maintainer.",
-  "notes": "Playable on a base M4 on the Wine 11 engine r31, the environment in DXVK mode with D3DMetal by the report, in an eight minute session. The mouse cursor shows over the game, and the first launch takes a long time on a black screen.",
+  "provenance": "Reported by leo9798 (highball-db#1144, 2026-11-10), Apple M4, macOS 26.7.2, Highball 0.10.26, engine x64-crossover26.3-r31, D3DMetal by the report (the environment's mode is DXVK), rated 4 of 5 after 8 minutes: with xinput1_4 set to native then builtin. The mouse cursor showed over the game, and the first launch sat on a black screen for a long time before the game came up. Not verified by the maintainer. haloikan17-commits (highball-db#1576, 2026-12-01), Apple M4 Pro, macOS 27.2.1, Highball 0.10.29, engine x64-sikarugir10.0_6-r31, D3DMetal, rated 5 of 5 after 1 minute: named ReadyOrNot with no Steam id and no steam recipe, so the copy isn't stated, with the Metal HUD on, DLSS (MetalFX) on, a concrt140=n,b override, the concrt140-native, dotnet48, controller-sdl, flight-controls-raw-hid, xact, fakejapanese, corefonts and physx recipes and the forza-horizon-6 recipe from another game. A one minute session, so it covers the start only.",
+  "notes": "Playable on a base M4 on the Wine 11 engine r31, the environment in DXVK mode with D3DMetal by the report, in an eight minute session. The mouse cursor shows over the game, and the first launch takes a long time on a black screen. An M4 Pro rated it perfect with D3DMetal on the Wine 10 engine r31 in a one minute session (highball-db#1576).",
   "knownIssues": [
     {
       "symptom": "The Mac's mouse cursor shows over the game (M4, Wine 11 r31)",

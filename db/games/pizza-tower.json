@@ -1,0 +1,14 @@
+{
+  "id": "pizza-tower",
+  "title": "Pizza Tower",
+  "steam_appid": 2231450,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by asherahmaybleed-spec (highball-db#1572, 2026-12-01), Apple M5, macOS 27.2.1, Highball 0.10.29, engine x64-sikarugir10.0_6-r30, DXMT, rated 5 of 5 after 8 minutes: with the Steam id given and the steam and vcrun2022 recipes. Not verified by the maintainer.",
+  "notes": "Tour De Pizza's 2023 fast paced 2D platformer. Reported perfect on a base M5 with DXMT on the default engine r30 over 8 minutes.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

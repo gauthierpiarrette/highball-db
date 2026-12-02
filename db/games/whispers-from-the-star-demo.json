@@ -1,0 +1,20 @@
+{
+  "id": "whispers-from-the-star-demo",
+  "title": "Whispers from the Star Demo",
+  "steam_appid": 3745500,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by udance4ever (highball-db#1587, 2026-12-02), Apple M1, macOS 27.2.1, Highball 0.10.29, engine x64-crossover26.3-r35, D3DMetal, rated 2 of 5 after 1 minute: with the Steam id given, DXVK async shader compilation on, AVX advertised, DLSS (MetalFX) on, HB_TSSHIM_ATOMIC64=1 and HB_X87SIDECAR=1 set, the steam, vcrun2022 and corefonts recipes and the onimusha-way-of-the-sword-demo and detroit-become-human recipes from other games. A graphics driver warning comes up first, answered with no. The login window opens, but neither signing in nor creating an account works. The launch log the player attached shows a Chromium GPU process, most likely Steam's browser, dying again and again on setDisplaySyncEnabled under D3DMetal (highball#743), and no line that is clearly the game's. Not verified by the maintainer.",
+  "notes": "The demo of Anuttacon's Whispers from the Star (3730100), a story game played through open ended AI conversations, which needs an internet connection and asks for Direct3D 12. Reported launching but not playable on a base M1 with D3DMetal on the Wine 11 engine r35, its login window refusing both signing in and creating an account.",
+  "knownIssues": [
+    {
+      "symptom": "The login window opens, but neither signing in nor creating an account works (M1, D3DMetal, Wine 11 r35, highball-db#1587)",
+      "cause": "not diagnosed. The player's launch log has nothing that is clearly the game's, only a Chromium GPU process, most likely Steam's browser, dying again and again on setDisplaySyncEnabled under D3DMetal (highball#743). Whether the login window is a web view that trips the same way is a guess, not checked",
+      "fix": "none known"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

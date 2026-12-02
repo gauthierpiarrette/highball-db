@@ -1,0 +1,14 @@
+{
+  "id": "x4-foundations",
+  "title": "X4: Foundations",
+  "steam_appid": 392160,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by nicoburkart (highball-db#1575, 2026-12-01), Apple M4 Pro, macOS 26.7.3, Highball 0.10.29, engine x64-sikarugir10.0_6-r30, DXMT, rated 4 of 5 after 26 minutes: with the Steam id given, the Metal HUD on with its log (MTL_HUD_LOG_ENABLED=1) and the steam and vcrun2022 recipes. Minor issues not described. Not verified by the maintainer.",
+  "notes": "Egosoft's 2018 space sandbox game. Its store page asks for Vulkan, so it most likely draws through MoltenVK whatever the graphics mode (not checked here). Reported playable on an M4 Pro with macOS 26.7.3 on the default engine r30 over 26 minutes, DXMT by the report, minor issues not described.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

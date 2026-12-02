@@ -1,0 +1,18 @@
+{
+  "id": "ape-out",
+  "title": "APE OUT",
+  "steam_appid": 447150,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by gopipgo (highball-db#1578, 2026-12-01), Apple M1, macOS 27.2.1, Highball 0.10.29, engine x64-sikarugir10.0_6-r30, D3DMetal, rated 5 of 5 after 6 minutes: named Ape Out with no Steam id, with the steam and vcrun2022 recipes. Taken to be the Steam release, whose id the page carries. Not verified by the maintainer.",
+  "notes": "Gabe Cuzzillo's 2019 smash 'em up with a jazz score, published by Devolver Digital. Steam also sells a Mac version. The Windows version was reported perfect on a base M1 with D3DMetal on the default engine r30 over 6 minutes.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null,
+  "nativeMac": {
+    "available": true,
+    "where": "Steam"
+  }
+}

@@ -47,6 +47,11 @@
       "symptom": "Steam's browser dies again and again under D3DMetal, the log showing '-[NSViewBackingLayer setDisplaySyncEnabled:]: unrecognized selector' (M6 Mac mini, Wine 11 r35, highball-db#1506)",
       "cause": "Chromium's separate GPU process in Steam's browser trips it under D3DMetal on macOS 27 (highball#743)",
       "fix": "merged for the release after Highball 0.10.29: the Wine 11 engines r34 and r35 give steamwebhelper.exe --in-process-gpu under D3DMetal and DXMT (highball#743)"
+    },
+    {
+      "symptom": "The Rockstar launcher shows ERR_SYS_SYSREQ_GPU and the game ERR_GFX_D3D_NOD3D12 when the game's own mode is DXMT (M5 Pro, macOS 27.2, Wine 11 r34, highball-db#1525)",
+      "cause": "DXMT has no DirectX 12, and GTA V Enhanced runs only on DirectX 12. The game's mode had been set to DXMT by hand while the environment was on D3DMetal",
+      "fix": "on the game's page, under Game settings, set Mode for this game back to Automatic"
     }
   ]
 }
