@@ -3,11 +3,17 @@
   "title": "eFootball",
   "steam_appid": 1665460,
   "status": "community",
-  "renderer": null,
+  "renderer": "d3dmetal",
   "anticheat": null,
-  "provenance": "Reported by chinaitechs (highball-db#26, 2026-09-13): Apple M5 Pro, macOS 26.6.2, Highball 0.9.9, engine x64-sikarugir10.0_6-r2, rated 5 of 5 after 10 minutes. Graphics mode not stated. Not verified by the maintainer. manideva95 (highball-db#678, 2026-10-25), Apple M4 Pro, macOS 26.7.1, Highball 0.10.22, engine x64-sikarugir10.0_6-r28, DXMT, msync, rated 5 of 5 after a one-minute session.",
-  "notes": "Reported perfect on the default engine after 10 minutes. The reporter did not say which graphics mode. Online play is the whole game, so the report covers that unless the reporter says otherwise. No measurement here yet. Perfect again on an M4 Pro with DXMT from a one-minute session (highball-db#678).",
-  "knownIssues": [],
+  "provenance": "Reported by chinaitechs (highball-db#26, 2026-09-13): Apple M5 Pro, macOS 26.6.2, Highball 0.9.9, engine x64-sikarugir10.0_6-r2, rated 5 of 5 after 10 minutes. Graphics mode not stated. Not verified by the maintainer. manideva95 (highball-db#678, 2026-10-25), Apple M4 Pro, macOS 26.7.1, Highball 0.10.22, engine x64-sikarugir10.0_6-r28, DXMT, msync, rated 5 of 5 after a one-minute session. sahasbelbase (2026-12-03), Apple M5, macOS 27.2.1, Highball 0.10.29, engine x64-sikarugir10.0_6-r30, msync: after the Steam update to build 27110419 the game refuses to start on DXMT with \"The video card does not have the necessary specifications.\"; with the environment set to D3DMetal and launched from Highball's Play button it starts and plays (D3DMetal confirmed in the launch log and in the game process's loaded modules). Not verified by the maintainer.",
+  "notes": "Reported perfect on the default engine after 10 minutes. The reporter did not say which graphics mode. Online play is the whole game, so the report covers that unless the reporter says otherwise. No measurement here yet. Perfect again on an M4 Pro with DXMT from a one-minute session (highball-db#678). Since the December 2026 update (Steam build 27110419) DXMT is refused at start-up and D3DMetal works (2026-12-03, M5).",
+  "knownIssues": [
+    {
+      "symptom": "Since the December 2026 update (Steam build 27110419), eFootball.exe shows \"The video card does not have the necessary specifications.\" at start-up and closes when it runs on DXMT.",
+      "cause": "The launch log shows DXMT offering at most D3D_FEATURE_LEVEL_11_1; the updated game's start-up check rejects that adapter. Launched from inside the Steam client's Library the game also inherits the client's DXMT stack, because Highball opens Steam's own window with DXMT when the environment is D3DMetal (SteamRestart.windowRenderer).",
+      "fix": "Set the environment's Graphics mode to Apple's DirectX 12 support (D3DMetal) and start the game with Highball's Play button, not from Steam's Library. Verified 2026-12-03 on an Apple M5, macOS 27.2.1, Highball 0.10.29, engine x64-sikarugir10.0_6-r30."
+    }
+  ],
   "launchArgs": null,
   "lastVerified": null
 }
