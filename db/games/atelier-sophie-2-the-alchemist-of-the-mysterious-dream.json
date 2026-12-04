@@ -5,9 +5,15 @@
   "status": "community",
   "renderer": null,
   "anticheat": null,
-  "provenance": "Reported by zxlee00 (highball-db#1242, 2026-11-15), Apple M2 Pro, macOS 27.0, Highball 0.10.26, engine x64-crossover26.3-r30, DXMT, rated 5 of 5 after 52 minutes: d3d11=n,b in the DLL overrides, the Metal HUD on, recipes fakejapanese and controller-sdl. Not verified by the maintainer.",
-  "notes": "Reported perfect on an M2 Pro with DXMT on the Wine 11 engine r30 over 52 minutes, with d3d11=n,b in the DLL overrides and the fakejapanese and controller-sdl recipes in the environment.",
-  "knownIssues": [],
+  "provenance": "Reported by zxlee00 (highball-db#1242, 2026-11-15), Apple M2 Pro, macOS 27.0, Highball 0.10.26, engine x64-crossover26.3-r30, DXMT, rated 5 of 5 after 52 minutes: d3d11=n,b in the DLL overrides, the Metal HUD on, recipes fakejapanese and controller-sdl. Not verified by the maintainer. ZeroRequiemu (highball-db#1604, 2026-12-03), Apple A18 Pro, macOS 27.2.1, Highball 0.10.29, engine x64-crossover26.3-r35, DXMT, rated 4 of 5 after 161 minutes: with the Steam id given and the steam and vcrun2022 recipes, on a MacBook Neo by the chip. The frame rate dips now and then and recovers easily, in the player's Spanish.",
+  "notes": "Reported perfect on an M2 Pro with DXMT on the Wine 11 engine r30 over 52 minutes, with d3d11=n,b in the DLL overrides and the fakejapanese and controller-sdl recipes in the environment. A MacBook Neo (A18 Pro) rated it playable over 161 minutes with DXMT on the Wine 11 engine r35, the frame rate dipping now and then and recovering easily (highball-db#1604).",
+  "knownIssues": [
+    {
+      "symptom": "The frame rate dips now and then and recovers easily (A18 Pro, DXMT, Wine 11 r35, highball-db#1604)",
+      "cause": "not diagnosed",
+      "fix": "none known"
+    }
+  ],
   "launchArgs": null,
   "lastVerified": null,
   "verified": null

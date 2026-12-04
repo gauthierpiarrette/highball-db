@@ -5,8 +5,8 @@
   "status": "community",
   "renderer": null,
   "anticheat": null,
-  "provenance": "Reported by suttadleo (highball-db#663, 2026-10-24), Apple M4, macOS 26.3.1, Highball 0.10.22, engine x64-sikarugir10.0_6-r28, DXMT, msync, rated 5 of 5 after 144 minutes. Not verified by the maintainer.",
-  "notes": "Reported perfect on the default engine with DXMT on an M4 over 144 minutes. Nothing was measured here.",
+  "provenance": "Reported by suttadleo (highball-db#663, 2026-10-24), Apple M4, macOS 26.3.1, Highball 0.10.22, engine x64-sikarugir10.0_6-r28, DXMT, msync, rated 5 of 5 after 144 minutes. Not verified by the maintainer. acoupleofts (highball-db#1596, 2026-12-02), Apple M1 Pro, macOS 14.2.1, Highball 0.10.29, engine x64-sikarugir10.0_6-r30, DXVK, rated 5 of 5 after 162 minutes: with the Steam id given and the steam recipe.",
+  "notes": "Reported perfect on the default engine with DXMT on an M4 over 144 minutes. Nothing was measured here. An M1 Pro on macOS 14.2.1 rated it perfect with DXVK on the default engine r30 over 162 minutes (highball-db#1596).",
   "knownIssues": [],
   "launchArgs": null,
   "lastVerified": null

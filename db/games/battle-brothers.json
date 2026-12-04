@@ -1,0 +1,20 @@
+{
+  "id": "battle-brothers",
+  "title": "Battle Brothers",
+  "steam_appid": 365360,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by gqyan-hub (highball-db#1610, 2026-12-03), Apple M4, macOS 27.2.1, Highball 0.10.29, the Wine 11 engine x64-crossover26.3-r34 (D3DMetal 4.0 beta 3), Automatic mode, rated 1 of 5: with the Steam id given, the environment's settings not included. It doesn't open, an error saying it failed to create an OpenGL 3.3 context. Whisky's game support page and CrossOver players report the same error. Not verified by the maintainer.",
+  "notes": "Overhype Studios' 2017 turn based tactical RPG about a mercenary company, published by Hooded Horse. Its store page asks for OpenGL 3.3, so the graphics mode most likely doesn't apply. Reported not launching on a base M4 on the Wine 11 engine r34, failing to create its OpenGL 3.3 context.",
+  "knownIssues": [
+    {
+      "symptom": "Doesn't open, an error says it failed to create an OpenGL 3.3 context (M4, Wine 11 r34, highball-db#1610). Whisky's game support page and CrossOver forum posts show the same error",
+      "cause": "not diagnosed. Most likely the game asks for an OpenGL 3.3 context of the older compatibility kind, and macOS offers versions above 2.1 only as core contexts, which Highball's CX_FWD_COMPAT_GL_CTX switch doesn't change. A guess, not measured",
+      "fix": "none known. Untested: Mesa's software OpenGL beside the game, as on the Car Park Capital page, which runs on the CPU"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

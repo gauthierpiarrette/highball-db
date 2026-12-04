@@ -1,0 +1,14 @@
+{
+  "id": "fallout-shelter",
+  "title": "Fallout Shelter",
+  "steam_appid": 588430,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by diego-ornelas4952 (highball-db#1592, 2026-12-02), Apple M2, macOS 27.2.1, Highball 0.10.29, engine x64-sikarugir10.0_6-r30, DXMT, rated 5 of 5 after 9 minutes: with the Steam id given and the steam recipe. Not verified by the maintainer.",
+  "notes": "Bethesda's free to play vault management game, on Steam since 2017. Reported perfect on a base M2 with DXMT on the default engine r30 over 9 minutes.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}
