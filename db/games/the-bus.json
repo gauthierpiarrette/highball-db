@@ -1,0 +1,20 @@
+{
+  "id": "the-bus",
+  "title": "The Bus",
+  "steam_appid": 491540,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by raferlekam (highball-db#1633, 2026-12-04), Apple M5 Pro, macOS 27.3, Highball 0.10.29, engine x64-sikarugir10.0_6-r30, D3DMetal, rated 4 of 5 after 1 minute: with the Steam id given, the Steam overlay's DLLs turned off, concrt140 loaded native first and the steam, vcrun2022, physx, dotnet48, controller-sdl, concrt140-native, corefonts, flight-controls-raw-hid and xact recipes. Quite good on high graphics settings, while Ultra starts to stutter. Not verified by the maintainer.",
+  "notes": "TML-Studios' city bus simulation along real routes in Berlin, published by Aerosoft, a DirectX 12 game by its store page. Reported playable on an M5 Pro with D3DMetal on the default engine r30, quite good on high settings, with stutter on Ultra.",
+  "knownIssues": [
+    {
+      "symptom": "Stutters on the Ultra graphics settings (M5 Pro, D3DMetal, Wine 10 r30, highball-db#1633)",
+      "cause": "not diagnosed",
+      "fix": "high settings, quite good for the player"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

@@ -1,0 +1,14 @@
+{
+  "id": "raging-loop",
+  "title": "Raging Loop",
+  "steam_appid": 648100,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by fyz0034 (highball-db#1641, 2026-12-05), Apple M5, macOS 27.2.1, Highball 0.10.29, engine x64-sikarugir10.0_6-r30, DXMT, rated 5 of 5 after 4 minutes: named ragingloop with no Steam id and no recipes in the environment, the copy not stated. Taken to be the Steam release, whose id the page carries. Not verified by the maintainer.",
+  "notes": "A mystery visual novel about a village caught in a deadly werewolf game, published by KEMCO and on Steam since 2017. Reported perfect on a base M5 with DXMT on the default engine r30 over 4 minutes.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

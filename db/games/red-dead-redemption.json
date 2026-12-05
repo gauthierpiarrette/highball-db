@@ -5,9 +5,15 @@
   "status": "community",
   "renderer": null,
   "anticheat": null,
-  "provenance": "Reported by exonerate-dot (highball-db#881, 2026-11-01), Apple M4, macOS 26.6.2, Highball 0.10.22, engine x64-crossover26.3-r27, D3DMetal, rated 5 of 5 after 8 minutes. Not verified by the maintainer.",
-  "notes": "Reported perfect on an M4 with D3DMetal on Wine 11 engine r27, over eight minutes.",
-  "knownIssues": [],
+  "provenance": "Reported by exonerate-dot (highball-db#881, 2026-11-01), Apple M4, macOS 26.6.2, Highball 0.10.22, engine x64-crossover26.3-r27, D3DMetal, rated 5 of 5 after 8 minutes. Not verified by the maintainer. timwoelfle on highball-db#881 (2026-12-05), Apple M5 Pro, macOS 27.2.1, Highball 0.10.29, D3DMetal: the game didn't start on the Wine 11 engines r35, r34 (D3DMetal 4 beta 3) and r27, with Windows 10 and with Windows 11. Steam installed the Rockstar Games Launcher, the player turned cookies and cloud saves off, and every start ended in the game's own error dialog: 'The game has failed to start because the GPU does not meet the following requirement: D3D_FEATURE_LEVEL_11_0', error code 25D11005.",
+  "notes": "Reported perfect on an M4 with D3DMetal on Wine 11 engine r27, over eight minutes. A player on an M5 Pro with macOS 27.2.1 got the game's 'GPU does not meet D3D_FEATURE_LEVEL_11_0' error on D3DMetal with three Wine 11 engines (highball-db#881, 2026-12-05).",
+  "knownIssues": [
+    {
+      "symptom": "Every start ends in the game's own dialog 'The game has failed to start because the GPU does not meet the following requirement: D3D_FEATURE_LEVEL_11_0' (error code 25D11005) on D3DMetal, with the Wine 11 engines r27, r34 and r35 and Windows 10 or 11 (M5 Pro, macOS 27.2.1, Highball 0.10.29, highball-db#881, 2026-12-05)",
+      "cause": "not diagnosed. The game's check for a Direct3D device at feature level 11_0 fails under D3DMetal on that Mac, while an M4 on macOS 26.6.2 passed it on r27 (highball-db#881). Whether macOS 27, the M5 or the game's update since is the difference is not known",
+      "fix": "none known yet, a log from the failing launch wanted"
+    }
+  ],
   "launchArgs": null,
   "lastVerified": null,
   "verified": null

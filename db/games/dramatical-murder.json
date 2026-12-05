@@ -1,0 +1,20 @@
+{
+  "id": "dramatical-murder",
+  "title": "DRAMAtical Murder",
+  "steam_appid": 1481080,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by okay-bunny (highball-db#1646, 2026-12-05), Apple M4, macOS 27.0.1, not through the Highball app but through Proton-ish 1.0.75 (HighballKit 0.10.29) from the macOS Steam client, the Wine 11 engine x64-crossover26.3-r29, DXMT, msync, AVX advertised, rated 2 of 5: in the opening story it freezes every time at the same scene change, when the background and the character art change together. The music keeps playing while the picture and the game stop responding. Verifying the game's 174 files, turning the Steam overlay off, and changing msync and the Windows DPI scaling didn't help. Not verified by the maintainer.",
+  "notes": "Nitro+CHiRAL's 2012 visual novel, on Steam since 2021 through JAST, a DirectX 11 game by its store page. Reported freezing at the same scene change in the opening story on a base M4 with DXMT on the Wine 11 engine r29, through Proton-ish.",
+  "knownIssues": [
+    {
+      "symptom": "Freezes at the same scene change in the opening story, when the background and the character art change together, while the music keeps playing (M4, DXMT, Wine 11 r29, Proton-ish, highball-db#1646)",
+      "cause": "not diagnosed",
+      "fix": "none known. Untested: another graphics mode, DXVK first"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

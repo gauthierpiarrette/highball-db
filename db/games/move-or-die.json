@@ -1,0 +1,14 @@
+{
+  "id": "move-or-die",
+  "title": "Move or Die",
+  "steam_appid": 323850,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by joacocerdan (highball-db#1644, 2026-12-05), Apple M4, macOS 27.2.1, Highball 0.10.29, engine x64-sikarugir10.0_6-r30, DXMT, rated 5 of 5 after 40 minutes: with the Steam id given and the steam and vcrun2022 recipes. Not verified by the maintainer.",
+  "notes": "Those Awesome Guys' 2016 party game for up to four players whose rules change every 20 seconds. Reported perfect on a base M4 with DXMT on the default engine r30 over 40 minutes.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}
