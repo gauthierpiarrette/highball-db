@@ -1,0 +1,14 @@
+{
+  "id": "mewgenics",
+  "title": "Mewgenics",
+  "steam_appid": 686060,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by nilan256 (highball-db#1668, 2026-12-06), Apple M4, macOS 26.5.1, Highball 0.10.29, engine x64-sikarugir10.0_6-r30, DXMT, rated 5 of 5 after 60 minutes: with the Steam id given and the steam recipe. Not verified by the maintainer.",
+  "notes": "Edmund McMillen and Tyler Glaiel's roguelike tactics game about breeding cats, out on Steam in February 2026. Its store page asks for OpenGL 4.4, so the graphics mode most likely doesn't apply (not checked). Reported perfect on a base M4 with macOS 26.5.1 on the default engine r30 over an hour.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

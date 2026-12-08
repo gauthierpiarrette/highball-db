@@ -1,0 +1,20 @@
+{
+  "id": "mechblaze-demo",
+  "title": "MECHBLAZE Demo",
+  "steam_appid": 1404420,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by udance4ever (highball-db#1698, 2026-12-08), Apple M1, macOS 27.2.1, Highball 0.10.29, engine x64-sikarugir10.0_6-r30, D3DMetal, rated 5 of 5 after 16 minutes: with the Steam id given, the Metal HUD on, DXVK async shader compilation on, AVX advertised and the steam, corefonts, dotnet48, vcrun2022 and xact recipes, beside the bloody-spell recipe from another game. Turn off Windowed in the game's graphics settings, or the resolution can't be set to a fullscreen 1080p. Not verified by the maintainer.",
+  "notes": "The free demo of ASTRO PORT's MECHBLAZE (1398500), published by Henteko Doujin, a DirectX 8.1 game by its store page. Reported perfect on a base M1 with D3DMetal on the default engine r30 over 16 minutes.",
+  "knownIssues": [
+    {
+      "symptom": "In windowed mode the resolution can't be changed to a fullscreen 1080p (M1, highball-db#1698)",
+      "cause": "not diagnosed",
+      "fix": "turn off Windowed in the game's graphics settings"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

@@ -1,0 +1,14 @@
+{
+  "id": "quake",
+  "title": "Quake",
+  "steam_appid": 2310,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by asherahmaybleed-spec (highball-db#1681, 2026-12-07), Apple M5, macOS 27.2.1, Highball 0.10.29, engine x64-sikarugir10.0_6-r30, DXMT, rated 5 of 5 after 19 minutes: with the Steam id given and the steam and vcrun2022 recipes. Not verified by the maintainer.",
+  "notes": "id Software's 1996 first person shooter, sold on Steam with the enhanced version by Nightdive Studios and MachineGames. Reported perfect on a base M5 with DXMT on the default engine r30 over 19 minutes.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

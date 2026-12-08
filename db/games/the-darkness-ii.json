@@ -1,0 +1,20 @@
+{
+  "id": "the-darkness-ii",
+  "title": "The Darkness II",
+  "steam_appid": 67370,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by venomtula71-coder (highball-db#1664, 2026-12-06), Apple M4 (MacBook Air), macOS 26.6.2, Highball 0.10.29, engine x64-sikarugir10.0_6-r30, the environment in D3DMetal mode, which gives this Direct3D 9 game DXVK, msync, rated 2 of 5: the Windows Steam edition, build 11598, in Russian. On a first launch with no settings the brightness calibration screen comes up and stays for minutes before it takes input, and clicking Continue with the mouse ends the game before the main menu, with no settings file written. Also reproduced with WineD3D and on the Wine 11 engine x64-crossover26.3-r35. WineD3D's crash dumps on both engines show an access violation (0xc0000005) at DarknessII.exe+0xa129ea. Steam reported 0x8000dead with the overlay off and in a clean launch with sync off, and Emulate display mode changes and AllowSetGamma for the program didn't help. With esync on Wine 10 r30 it stops earlier, before Direct3D starts, waiting on a critical section, and Steam reports exit 1. Not verified by the maintainer.",
+  "notes": "Digital Extremes' 2012 first person shooter, published by 2K, a Direct3D 9 game. Steam lists a Mac version as well, not checked here. Reported closing right after the first run's brightness screen on a base M4, with DXVK and with WineD3D, on the Wine 10 and Wine 11 engines.",
+  "knownIssues": [
+    {
+      "symptom": "Clicking Continue on the first run's brightness screen ends the game before the main menu, and no settings file is written (M4, Wine 10 r30 and Wine 11 r35, DXVK through D3DMetal mode and WineD3D, highball-db#1664)",
+      "cause": "not diagnosed. The player's WineD3D crash dumps show an access violation at DarknessII.exe+0xa129ea on both engines",
+      "fix": "none known"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

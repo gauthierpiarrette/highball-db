@@ -1,0 +1,30 @@
+{
+  "id": "fretless-the-wrath-of-riffson",
+  "title": "Fretless - The Wrath of Riffson",
+  "steam_appid": 2429050,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by ray344633 (highball-db#1656, 2026-12-05), Apple M1, macOS 27.2.1, Highball 0.10.29, engine x64-sikarugir10.0_6-r30, DXMT, rated 4 of 5 after 10 minutes: with the Steam id given. The frame rate was stable, but the Mac got very hot, which battery saver (Low Power Mode) helped with. The opening video didn't play, and after it the game showed only one sprite of the main menu until it was quit and started again to load the save. After the lid was closed the interface could break. Not verified by the maintainer.",
+  "notes": "Ritual Studios' turn based RPG fought with legendary instruments, published by Klei Publishing in 2025, a DirectX 11 game by its store page. Reported playable on a base M1 with DXMT on the default engine r30 over 10 minutes, the frame rate stable, the Mac very hot, and the opening video not playing.",
+  "knownIssues": [
+    {
+      "symptom": "The opening video doesn't play, and after it the game shows only one sprite of the main menu (M1, DXMT, Wine 10 r30, highball-db#1656)",
+      "cause": "not diagnosed",
+      "fix": "quit the game and start it again, then load the save, as the player does"
+    },
+    {
+      "symptom": "After the Mac's lid is closed, the game's interface can break (M1, highball-db#1656)",
+      "cause": "not diagnosed",
+      "fix": "none known"
+    },
+    {
+      "symptom": "The Mac gets very hot (M1, DXMT, Wine 10 r30, highball-db#1656)",
+      "cause": "not measured",
+      "fix": "battery saver (Low Power Mode) helped the player. Untested: Highball's frame rate limit in the environment's settings"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

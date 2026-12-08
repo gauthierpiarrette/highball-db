@@ -1,0 +1,14 @@
+{
+  "id": "synergia-demo",
+  "title": "Synergia Demo",
+  "steam_appid": 1108830,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by udance4ever (highball-db#1705, 2026-12-08), Apple M1, macOS 27.2.1, Highball 0.10.29, engine x64-sikarugir10.0_6-r30, D3DMetal, rated 5 of 5 after 12 minutes: with the Steam id given, the Metal HUD on, DXVK async shader compilation on, AVX advertised and the steam, corefonts, dotnet48, vcrun2022 and xact recipes, beside the bloody-spell recipe from another game. The report names the game Steam, since Highball didn't see the demo start (highball#879), so the 12 minutes are most likely Steam's. Not verified by the maintainer.",
+  "notes": "The free demo of Radi Art's cyberpunk visual novel Synergia (1047010), published by Top Hat Studios, with a Mac version of the demo on Steam as well. Reported perfect on a base M1 with D3DMetal on the default engine r30. Highball didn't see it start (highball#879).",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

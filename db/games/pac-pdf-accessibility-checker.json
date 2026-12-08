@@ -1,0 +1,19 @@
+{
+  "id": "pac-pdf-accessibility-checker",
+  "title": "PAC (PDF Accessibility Checker)",
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by anybany (highball-db#1711, 2026-12-08), Apple M4 Pro, macOS 27.2.1, Highball 0.10.29, engine x64-sikarugir10.0_6-r30, DXMT, rated 4 of 5 after 2 minutes: named PAC with no Steam id, at 192 dpi with the dotnet48, corefonts and vcrun2022 recipes. It needs .NET 4.8, the Microsoft core fonts and the Visual C++ runtimes installed. The same player's run of its installer, PAC_Setup.26.1.3, at 96 dpi with the dotnet48 and corefonts recipes, rated 4 of 5 after 1 minute, found the fonts and logo a little grainy (highball-db#1710). Not verified by the maintainer.",
+  "notes": "Not a game: axes4's free PDF Accessibility Checker, a Windows only tool that checks PDF files against PDF/UA and WCAG, from pac.pdf-accessibility.org. Listed because a player reported it. Reported playable on an M4 Pro with DXMT on the default engine r30, with .NET 4.8, the Microsoft core fonts and the Visual C++ runtimes installed.",
+  "knownIssues": [
+    {
+      "symptom": "Fonts and the logo look a little grainy (M4 Pro, Windows scaling at 96 dpi, highball-db#1710)",
+      "cause": "not diagnosed. Most likely the 96 dpi scaling on a Retina screen, since the player's later run at 192 dpi didn't mention it, a guess",
+      "fix": "untested: a higher dpi in the environment's settings"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

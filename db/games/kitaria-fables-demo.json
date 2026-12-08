@@ -1,0 +1,20 @@
+{
+  "id": "kitaria-fables-demo",
+  "title": "Kitaria Fables Demo",
+  "steam_appid": 1575440,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by udance4ever (highball-db#1697, 2026-12-08), Apple M1, macOS 27.2.1, Highball 0.10.29, engine x64-sikarugir10.0_6-r30, D3DMetal, rated 5 of 5 after 9 minutes: with the Steam id given, the Metal HUD on, DXVK async shader compilation on, AVX advertised and the steam, corefonts, dotnet48, vcrun2022 and xact recipes, beside the bloody-spell recipe from another game. It starts with the picture in a narrow strip in the middle of the screen, and setting the video resolution to 1080p in the game fills the screen, at 60 fps by the Metal HUD in the player's screenshots. Not verified by the maintainer.",
+  "notes": "The free demo of Twin Hearts' action adventure with farming Kitaria Fables (1356280), published by PQube. Reported perfect on a base M1 with D3DMetal on the default engine r30 over 9 minutes, at 60 fps once the game's video resolution was set to 1080p.",
+  "knownIssues": [
+    {
+      "symptom": "At first the game draws in a narrow strip in the middle of the screen, black on both sides (M1, D3DMetal, Wine 10 r30, highball-db#1697)",
+      "cause": "not diagnosed",
+      "fix": "set the game's video resolution to 1080p, which fills the screen"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

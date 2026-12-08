@@ -1,0 +1,14 @@
+{
+  "id": "mass-effect-legendary-edition",
+  "title": "Mass Effect Legendary Edition",
+  "steam_appid": 1328670,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by highlanderplaysgames (highball-db#1679, 2026-12-07), Apple M3 Max, macOS 27.2.1, Highball 0.10.29, engine x64-crossover26.3-r30, DXMT, rated 5 of 5 after 300 minutes: with the Steam id given, sync off, AVX advertised, DXMT_ALLOW_CROSS_PROCESS_SWAPCHAIN=1 and the steam, ea-app and vcrun2022 recipes. Not verified by the maintainer.",
+  "notes": "BioWare's 2021 remaster of the Mass Effect trilogy with over 40 DLC, published by Electronic Arts, a DirectX 11 game by its store page, whose Steam copy needs the EA app. Reported perfect on an M3 Max with DXMT on the Wine 11 engine r30 over five hours.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

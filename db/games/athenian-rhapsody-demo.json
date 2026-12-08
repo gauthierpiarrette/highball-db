@@ -1,0 +1,20 @@
+{
+  "id": "athenian-rhapsody-demo",
+  "title": "Athenian Rhapsody Demo",
+  "steam_appid": 1687340,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by udance4ever (highball-db#1692, 2026-12-08), Apple M1, macOS 27.2.1, Highball 0.10.29, engine x64-sikarugir10.0_6-r30, D3DMetal, rated 5 of 5 after 15 minutes: with the Steam id given, the Metal HUD on, DXVK async shader compilation on, AVX advertised and the steam, corefonts, dotnet48, vcrun2022 and xact recipes, beside the bloody-spell recipe from another game. A few failing calls come up as error dialogs at start, then the game starts. The player's screenshot shows one, 'Win32 function failed: HRESULT: 0x80070057' from GR_D3D_Device->CheckMultisampleQualityLevels. Not verified by the maintainer.",
+  "notes": "The free demo of Nico Papalia's comedy RPG Athenian Rhapsody (1671720). Reported perfect on a base M1 with D3DMetal on the default engine r30 over 15 minutes, past a few error dialogs at start.",
+  "knownIssues": [
+    {
+      "symptom": "Error dialogs at start, such as 'Win32 function failed: HRESULT: 0x80070057' from GR_D3D_Device->CheckMultisampleQualityLevels, then the game starts (M1, D3DMetal, Wine 10 r30, highball-db#1692)",
+      "cause": "not diagnosed. The call in the screenshot is Direct3D 11's multisample check",
+      "fix": "click OK, the game then starts. Untested: DXMT"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

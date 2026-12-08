@@ -1,0 +1,14 @@
+{
+  "id": "pocket-bravery-demo",
+  "title": "Pocket Bravery Demo",
+  "steam_appid": 1630860,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by udance4ever (highball-db#1701, 2026-12-08), Apple M1, macOS 27.2.1, Highball 0.10.29, engine x64-sikarugir10.0_6-r30, D3DMetal, rated 5 of 5 after 7 minutes: with the Steam id given, the Metal HUD on, DXVK async shader compilation on, AVX advertised and the steam, corefonts, dotnet48, vcrun2022 and xact recipes, beside the bloody-spell recipe from another game. Not verified by the maintainer.",
+  "notes": "The free demo of Statera Studio's pixel art fighting game Pocket Bravery (1555150), a DirectX 11 game by its store page, with a Mac version of the demo on Steam as well. Reported perfect on a base M1 with D3DMetal on the default engine r30 over 7 minutes.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}
