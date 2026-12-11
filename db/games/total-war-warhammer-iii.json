@@ -5,9 +5,15 @@
   "status": "community",
   "renderer": null,
   "anticheat": null,
-  "provenance": "Reported by KirillMuhin (highball-db#161, 2026-09-20): rated 4, playable with minor issues, Apple M4, macOS 27.0, engine x64-sikarugir10.0_6-r3, Highball 0.9.19, 238 minutes played through Highball; graphics mode and the minor issues not stated. Not run here.",
-  "notes": "Reported playable with unspecified minor issues after a four-hour session on an M4 with macOS 27, long enough to cover real campaign play; the graphics mode was not stated and the frame rate not recorded.",
-  "knownIssues": [],
+  "provenance": "Reported by KirillMuhin (highball-db#161, 2026-09-20): rated 4, playable with minor issues, Apple M4, macOS 27.0, engine x64-sikarugir10.0_6-r3, Highball 0.9.19, 238 minutes played through Highball; graphics mode and the minor issues not stated. Not run here. Vovanostm (highball-db#1742, 2026-12-10), Apple M3 Pro, macOS 26.7.1, Highball 0.10.29, engine x64-sikarugir10.0_6-r30, DXMT, rated 4 of 5 after 78 minutes: with the Steam id given and the steam and vcrun2022 recipes. A low frame rate even on low quality.",
+  "notes": "Reported playable with unspecified minor issues after a four-hour session on an M4 with macOS 27, long enough to cover real campaign play; the graphics mode was not stated and the frame rate not recorded. An M3 Pro rated it playable over 78 minutes with DXMT on the default engine r30, with a low frame rate even on low quality (highball-db#1742).",
+  "knownIssues": [
+    {
+      "symptom": "A low frame rate even on low quality (M3 Pro, macOS 26.7.1, DXMT, Wine 10 r30, highball-db#1742)",
+      "cause": "not measured",
+      "fix": "none known"
+    }
+  ],
   "launchArgs": null,
   "lastVerified": null,
   "verified": null

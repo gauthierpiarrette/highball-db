@@ -1,0 +1,14 @@
+{
+  "id": "casualties-unknown",
+  "title": "Casualties: Unknown",
+  "steam_appid": 4576490,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by zeon-j1 (highball-db#1733, 2026-12-10), Apple M4 Pro, macOS 27.2.1, Highball 0.10.29, engine x64-sikarugir10.0_6-r30, DXMT, rated 5 of 5 after 89 minutes: with the Steam id given and the steam recipe. Halfway through Layer 1 over 90 minutes, smooth with no problems. The player suggests keeping the Mac plugged in, or its power mode on Automatic or High Power, to avoid small stutters. Not verified by the maintainer.",
+  "notes": "Orsoniks' cave exploration survival game, published by Oro Interactive in November 2026. Its demo has its own page (casualties-unknown-demo). Reported perfect on an M4 Pro with DXMT on the default engine r30 over 89 minutes. Keeping the Mac plugged in, or its power mode on Automatic or High Power, avoids small stutters by the player's account.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

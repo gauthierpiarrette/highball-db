@@ -1,0 +1,14 @@
+{
+  "id": "resident-evil-requiem",
+  "title": "Resident Evil Requiem",
+  "steam_appid": 3764200,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by KnutKowalski (highball-db#1743, 2026-12-10), Apple M2 Ultra, macOS 27.2.1, Highball 0.10.29, engine x64-crossover26.3-r31, D3DMetal, rated 5 of 5 after 39 minutes: named re9 in the report, the game's program name, with no Steam id, the copy not stated, taken to be the Steam release (3764200). Sync off, DXVK async shader compilation on, AVX advertised, DLSS (MetalFX) on, a 60 fps cap and the steam, controller-sdl, rockstar and dotnet48 recipes. Not verified by the maintainer.",
+  "notes": "Capcom's ninth main Resident Evil game, out in February 2026 on the RE Engine, a DirectX 12 game whose store page lists Denuvo Anti-tamper with an activation limit of five PCs a day. Reported perfect on an M2 Ultra with D3DMetal on the Wine 11 engine r31 over 39 minutes.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

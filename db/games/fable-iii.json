@@ -1,0 +1,20 @@
+{
+  "id": "fable-iii",
+  "title": "Fable III",
+  "steam_appid": 105400,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by valdroff (highball-db#1753, 2026-12-11), an Apple M3 iMac (2023), macOS 27.2, Highball 0.10.30, the default engine x64-sikarugir10.0_6-r30, DXMT, rated 1 of 5: a 'Fable 3' dialog says, in French, that the required security module can't be activated and the program can't run (8016), pointing at securom.com (the player's screenshot). The launch log in the report shows Steam installing Games for Windows LIVE (gfwlivesetup.exe, its DirectX setup and GfWLPKSetter.exe), then FableLauncher.exe starting F3Secu.exe. Not verified by the maintainer.",
+  "notes": "Lionhead's 2011 action RPG, published by Microsoft. Steam's store returned no details for it on 2026-12-11, so it is most likely no longer sold there, though players who own it can still install it. Its Steam copy carries SecuROM copy protection and Games for Windows LIVE. Reported not starting on a base M3 on the default engine r30, stopping at SecuROM's error 8016.",
+  "knownIssues": [
+    {
+      "symptom": "A dialog says the required security module can't be activated and the program can't run (8016), and the game doesn't start (M3, Wine 10 r30, highball-db#1753)",
+      "cause": "SecuROM, the copy protection of the Steam copy, by the dialog. Why its module doesn't start under Wine is not diagnosed",
+      "fix": "none known. The Wine 11 engine is untried"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

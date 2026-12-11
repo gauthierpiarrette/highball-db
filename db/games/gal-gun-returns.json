@@ -1,0 +1,14 @@
+{
+  "id": "gal-gun-returns",
+  "title": "Gal*Gun Returns",
+  "steam_appid": 1425730,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by udance4ever (highball-db#1716, 2026-12-08), Apple M1, macOS 27.2.1, Highball 0.10.29, engine x64-sikarugir10.0_6-r30, D3DMetal, rated 5 of 5 after 18 minutes: with the Steam id given, the Metal HUD on, DXVK async shader compilation on, AVX advertised and the steam, corefonts, dotnet48, vcrun2022 and xact recipes, beside the bloody-spell recipe from another game. It played great held at 30 fps. Not verified by the maintainer.",
+  "notes": "INTI CREATES' remake of the first Gal*Gun rail shooter, published by PQube in 2021, a DirectX 11 game by its store page. Reported perfect on a base M1 with D3DMetal on the default engine r30 over 18 minutes, held at 30 fps.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

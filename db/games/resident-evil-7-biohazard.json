@@ -1,0 +1,14 @@
+{
+  "id": "resident-evil-7-biohazard",
+  "title": "Resident Evil 7 Biohazard",
+  "steam_appid": 418370,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by DyNATgIT (highball-db#1724, 2026-12-09), Apple M5, macOS 27.2.1, Highball 0.10.29, engine x64-sikarugir10.0_6-r30, D3DMetal, rated 4 of 5 after 1 minute: named re7 in the report, the game's program name, with no Steam id, the copy not stated, taken to be the Steam release (418370). The steam and vcrun2022 recipes, and the counter-strike-2 recipe from another game with its dxvk.conf section for csgo.exe. A one minute session, the minor issues not described. Not verified by the maintainer.",
+  "notes": "Capcom's 2017 survival horror game on the RE Engine. Reported playable on a base M5 with D3DMetal on the default engine r30 in a one minute session, the minor issues not described. Resident Evil Village, on the same engine, stops on a black screen after the logos while Wine plays its intro video; whether this game does the same isn't known.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

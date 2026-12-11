@@ -1,0 +1,20 @@
+{
+  "id": "killing-floor",
+  "title": "Killing Floor",
+  "steam_appid": 1250,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by valdroff (highball-db#1737, 2026-12-10), Apple M3, macOS 27.2.1, Highball 0.10.30, engine x64-crossover26.3-r35, DXMT, rated 5 of 5 after 4 minutes: with the Steam id given, Emulate display mode changes on and the steam, vcrun2022 and d3dx9 recipes, in the Automatic mode by the player's screenshot of the game's settings. Not very smooth, but smooth enough to play, and the player wonders whether another graphics mode would do better. Not verified by the maintainer.",
+  "notes": "Tripwire Interactive's 2009 cooperative survival horror shooter, a DirectX 9 game by its store page, which lists Valve Anti-Cheat for its servers. Steam lists a Mac version as well, not checked here. Reported perfect on a base M3 iMac over 4 minutes on the Wine 11 engine r35, not very smooth.",
+  "knownIssues": [
+    {
+      "symptom": "Not very smooth, though playable (M3, Wine 11 r35, the Automatic mode, highball-db#1737)",
+      "cause": "not measured. On the Wine 11 engines a Direct3D 9 game runs on Wine's own Direct3D unless the mode is DXVK",
+      "fix": "none tested. Untested: the DXVK mode for the game"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

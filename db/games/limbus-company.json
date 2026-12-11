@@ -5,9 +5,15 @@
   "status": "community",
   "renderer": "d3dmetal",
   "anticheat": null,
-  "provenance": "Reported by ProgramingFreshie (highball-db#317, 2026-10-04), Apple M3, macOS 26.6.2, Highball 0.10.3, engine x64-sikarugir10.0_6-r19, D3DMetal, msync, Windows 10 set in the environment, rated 5 of 5 after 15 minutes. Not verified by the maintainer. projectlastday (highball-db#1593, 2026-12-02), Apple M2, macOS 27.3, Highball 0.10.29, engine x64-crossover26.3-r35, D3DMetal by the report (the environment's mode is DXMT), rated 5 of 5 after 89 minutes: with the Steam id given, a 60 fps cap, the steam and vcrun2022 recipes and WINE_CPU_TOPOLOGY=1:0, which the player set to run it on one CPU core to keep the Mac cool. Not a single problem so far, in the player's words.",
-  "notes": "Reported perfect on D3DMetal on the default engine after a short session of 15 minutes. The game is free to play on Steam. No measurement here yet. A base M2 rated it perfect over 89 minutes on the Wine 11 engine r35, D3DMetal by the report in an environment set to DXMT, with the game held to one CPU core through WINE_CPU_TOPOLOGY=1:0 to keep the Mac cool (highball-db#1593).",
-  "knownIssues": [],
+  "provenance": "Reported by ProgramingFreshie (highball-db#317, 2026-10-04), Apple M3, macOS 26.6.2, Highball 0.10.3, engine x64-sikarugir10.0_6-r19, D3DMetal, msync, Windows 10 set in the environment, rated 5 of 5 after 15 minutes. Not verified by the maintainer. projectlastday (highball-db#1593, 2026-12-02), Apple M2, macOS 27.3, Highball 0.10.29, engine x64-crossover26.3-r35, D3DMetal by the report (the environment's mode is DXMT), rated 5 of 5 after 89 minutes: with the Steam id given, a 60 fps cap, the steam and vcrun2022 recipes and WINE_CPU_TOPOLOGY=1:0, which the player set to run it on one CPU core to keep the Mac cool. Not a single problem so far, in the player's words. duongbui-drt1 (highball-db#1727, 2026-12-09), Apple M1, macOS 27.3, Highball 0.10.29, engine x64-crossover26.3-r34, DXMT, rated 4 of 5 after 132 minutes: with the Steam id given, Windows 11 as the Windows version and the steam and vcrun2022 recipes. It crashed with D3DMetal (Apple's DirectX 12 in the player's words) and played with DXMT.",
+  "notes": "Reported perfect on D3DMetal on the default engine after a short session of 15 minutes. The game is free to play on Steam. No measurement here yet. A base M2 rated it perfect over 89 minutes on the Wine 11 engine r35, D3DMetal by the report in an environment set to DXMT, with the game held to one CPU core through WINE_CPU_TOPOLOGY=1:0 to keep the Mac cool (highball-db#1593). A base M1 on macOS 27.3 rated it playable over 132 minutes with DXMT on the Wine 11 engine r34, after D3DMetal crashed (highball-db#1727).",
+  "knownIssues": [
+    {
+      "symptom": "Crashes with D3DMetal (M1, macOS 27.3, Wine 11 r34, highball-db#1727)",
+      "cause": "not diagnosed",
+      "fix": "DXMT, which ran it for the player over 132 minutes. On this page D3DMetal worked for two other players (highball-db#317, #1593)"
+    }
+  ],
   "launchArgs": null,
   "lastVerified": null
 }
