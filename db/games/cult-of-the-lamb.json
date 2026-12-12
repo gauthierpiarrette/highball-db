@@ -1,0 +1,14 @@
+{
+  "id": "cult-of-the-lamb",
+  "title": "Cult of the Lamb",
+  "steam_appid": 1313140,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by krptg0 (highball-db#1764, 2026-12-12), Apple M2 Pro, macOS 27.2.1, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, D3DMetal, rated 5 of 5 after 59 minutes: named Cult of the Lamb with no Steam id, the copy not stated, taken to be the Steam release (1313140). The steam and vcrun2022 recipes, beside the warframe and half-life-2 recipes from other games. Not verified by the maintainer.",
+  "notes": "Massive Monster's 2022 action game about leading a cult of woodland followers, published by Devolver Digital. Steam lists a Mac version as well, not checked here. Reported perfect on an M2 Pro with D3DMetal on the default engine r30 over 59 minutes.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

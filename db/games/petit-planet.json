@@ -1,0 +1,26 @@
+{
+  "id": "petit-planet",
+  "title": "Petit Planet",
+  "epic_app_name": "54e268f3bf5449f5a6b27cf48d3348a6",
+  "status": "community",
+  "renderer": null,
+  "anticheat": {
+    "names": [
+      "miHoYo Protect"
+    ],
+    "macVerdict": "warning",
+    "note": "kernel-level anti-cheat, its HoYoProtect driver fails to load under Wine (highball#901)"
+  },
+  "provenance": "Reported by duongbui-drt1 (highball#901, 2026-12-11), the Epic copy, Apple M1, macOS 27.3, Highball 0.10.31: the game crashes at start in every environment, engine and graphics mode the player tried, in the player's words. The launch log in the issue (launcher_epic.exe on the Wine 11 engine x64-crossover26.3-r35, DXMT) shows ntoskrnl failing to load the HoYoProtect driver (ZwLoadDriver ... Services\\HoYoProtect: c0000142), then the game printing 'Crash!!!' and Unity's crash handler starting. Only the DXMT run is in the log. Not verified by the maintainer.",
+  "notes": "HoYoverse's Unity game on the Epic Games Store. Crashes at start in Highball, right after its HoYoProtect anti-cheat driver fails to load under Wine (Epic, M1, highball#901). Honkai: Star Rail, with the same protection, doesn't start in Highball either (highball-db#798), so it is most likely out of reach.",
+  "knownIssues": [
+    {
+      "symptom": "Unity crashes at start (M1, DXMT, Wine 11 r35, highball#901)",
+      "cause": "measured: the HoYoProtect driver fails to load under Wine (ZwLoadDriver c0000142 in the log). Assumed: that failure is why the game crashes, by the order of the lines, not proven",
+      "fix": "none"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}
