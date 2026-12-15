@@ -1,0 +1,14 @@
+{
+  "id": "exodus-demo",
+  "title": "EXODUS Demo",
+  "steam_appid": 5008520,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by Duoexo (highball-db#1763, 2026-12-12), Apple M4, macOS 27.2.1, Highball 0.10.31, engine x64-crossover26.3-r31, D3DMetal, rated 4 of 5 after 19 minutes: with the Steam id given and the steam and vcrun2022 recipes, beside the warframe recipe from another game. The minor issues not described. Not verified by the maintainer.",
+  "notes": "The free demo of Archetype Entertainment's science fiction action RPG, published by Wizards of the Coast, out on Steam in December 2026, a DirectX 12 game by its store page. Reported playable on a base M4 with D3DMetal on the Wine 11 engine r31 over 19 minutes, the minor issues not described.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

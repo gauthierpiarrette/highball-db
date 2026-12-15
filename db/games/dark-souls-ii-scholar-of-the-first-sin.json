@@ -1,0 +1,20 @@
+{
+  "id": "dark-souls-ii-scholar-of-the-first-sin",
+  "title": "Dark Souls II: Scholar of the First Sin",
+  "steam_appid": 335300,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by Zimodrok (highball-db#1599, 2026-12-02), Apple M4 Pro, macOS 27.3, Highball 0.10.29, engine x64-crossover26.3-r35, DXMT, rated 4 of 5 after 23 minutes: with the Steam id given, a 60 fps cap and the steam and vcrun2022 recipes. It stuttered a lot until the player set Steam offline. Not verified by the maintainer.",
+  "notes": "FromSoftware's 2015 edition of Dark Souls II, a DirectX 11 game by its store page. Reported playable on an M4 Pro with DXMT on the Wine 11 engine r35 over 23 minutes, once Steam was set offline.",
+  "knownIssues": [
+    {
+      "symptom": "Stutters a lot unless Steam is offline (M4 Pro, DXMT, Wine 11 r35, highball-db#1599)",
+      "cause": "not diagnosed",
+      "fix": "set Steam offline before starting the game, by the player"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

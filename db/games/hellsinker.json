@@ -1,0 +1,25 @@
+{
+  "id": "hellsinker",
+  "title": "Hellsinker.",
+  "steam_appid": 1067720,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by udance4ever (highball-db#1714, 2026-12-08), Apple M1, macOS 27.2.1, Highball 0.10.29, engine x64-crossover26.3-r35, DXMT by the report (the environment's mode is D3DMetal), rated 4 of 5 after 2 minutes: with the Steam id given, the Metal HUD on, DXVK async shader compilation on, AVX advertised, DLSS (MetalFX) on, HB_TSSHIM_ATOMIC64=1 and HB_X87SIDECAR=1 set, the steam, vcrun2022 and corefonts recipes and the onimusha-way-of-the-sword-demo and detroit-become-human recipes from other games. It crashed on the Wine 10 engine and plays on Wine 11. In the game's settings window, Start in windowed mode has to stay ticked (the default on a first start), or the game crashes changing the resolution, and the resolutions in the list on the right, 1920x1080 for one, can't be clicked. The player picked 1280*960 (x2) under Window size, then made the window bigger with its green button. Not verified by the maintainer.",
+  "notes": "Ruminant's Whimper's doujin shoot 'em up, on Steam since 2019 through Henteko Doujin, a DirectX 9.0c game by its store page. Reported playable on a base M1 on the Wine 11 engine r35 in a 2 minute session, windowed. It crashed on the Wine 10 engine.",
+  "knownIssues": [
+    {
+      "symptom": "Crashes on the Wine 10 engine (M1, highball-db#1714)",
+      "cause": "not diagnosed. On the Wine 11 engines Direct3D 9 runs on Wine's own Direct3D in the Automatic, DXMT and D3DMetal modes, and on the Wine 10 engine through DXVK, which may be the difference, a guess",
+      "fix": "the Wine 11 engine, where it plays (r35)"
+    },
+    {
+      "symptom": "Changing to a fullscreen resolution crashes the game, and the resolution list on the right of its settings window can't be clicked (M1, Wine 11 r35, highball-db#1714)",
+      "cause": "not diagnosed",
+      "fix": "keep Start in windowed mode ticked in the game's settings window, pick 1280*960 (x2) under Window size, then make the window bigger with its green button, as the player does"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

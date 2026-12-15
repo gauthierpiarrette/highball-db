@@ -1,0 +1,14 @@
+{
+  "id": "people-playground",
+  "title": "People Playground",
+  "steam_appid": 1118200,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by Hendri1606 (highball-db#1601, 2026-12-02), Apple M5, macOS 27.0.1, Highball 0.10.29, engine x64-sikarugir10.0_6-r30, DXMT, rated 5 of 5 after 10 minutes: with the Steam id given and the steam and vcrun2022 recipes. Not verified by the maintainer.",
+  "notes": "mestiez's 2019 ragdoll sandbox, published by Studio Minus, a DirectX 10 game by its store page. Reported perfect on a base M5 with DXMT on the default engine r30 over 10 minutes.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

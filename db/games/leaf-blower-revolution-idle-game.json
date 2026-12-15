@@ -1,0 +1,14 @@
+{
+  "id": "leaf-blower-revolution-idle-game",
+  "title": "Leaf Blower Revolution - Idle Game",
+  "steam_appid": 1468260,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by zacharypogemiller-stack (highball-db#1690, 2026-12-08), Apple M5 Pro, macOS 27.2.1, Highball 0.10.29, engine x64-sikarugir10.0_6-r30, DXMT, rated 5 of 5 after 1 minute: with the Steam id given and the steam recipe. Not verified by the maintainer.",
+  "notes": "Humble North's free to play idle game about blowing leaves, on Steam since 2020. Reported perfect on an M5 Pro with DXMT on the default engine r30 in a one minute session.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

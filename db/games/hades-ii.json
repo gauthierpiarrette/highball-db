@@ -4,8 +4,8 @@
   "steam_appid": 1145350,
   "status": "community",
   "renderer": "dxmt",
-  "provenance": "community consensus (AppleGamingWiki / r-macgaming / MacPlay), unverified by Highball",
-  "notes": "reported working",
+  "provenance": "community consensus (AppleGamingWiki / r-macgaming / MacPlay), unverified by Highball. kadmus0 (highball-db#1627, 2026-12-04), Apple M4, macOS 27.2.1, Highball 0.10.29, engine x64-sikarugir10.0_6-r30, D3DMetal, rated 5 of 5 after 10 minutes: named Hades2 with no Steam id, in an environment with the dotnet48, controller-sdl, flight-controls-raw-hid, fakejapanese, xact, physx, concrt140-native and corefonts recipes, concrt140 loaded native first and no store's recipe, the copy not stated.",
+  "notes": "reported working A base M4 rated the Windows version perfect with D3DMetal on the default engine r30 over 10 minutes (highball-db#1627).",
   "lastVerified": null,
   "nativeMac": {
     "available": true,

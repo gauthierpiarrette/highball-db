@@ -1,0 +1,14 @@
+{
+  "id": "mafia",
+  "title": "Mafia",
+  "steam_appid": 40990,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by valdroff (highball-db#1750, 2026-12-11), Apple M3, macOS 27.2.1, Highball 0.10.30, engine x64-crossover26.3-r35, DXMT, rated 5 of 5 after 19 minutes: with the Steam id given and the steam, vcrun2022 and d3dx9 recipes. Not verified by the maintainer.",
+  "notes": "Illusion Softworks' 2002 open world crime game set in the 1930s, published by 2K. Its store page asks for DirectX 9.0 and notes that Windows 8 and later need DirectPlay. Reported perfect on a base M3 iMac over 19 minutes on the Wine 11 engine r35, in an environment set to DXMT, which most likely doesn't apply to a game this old (not checked).",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

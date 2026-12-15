@@ -5,13 +5,18 @@
   "status": "community",
   "renderer": null,
   "anticheat": null,
-  "provenance": "Reported by valdroff (highball#277, 2026-10-06), Apple M3, macOS 27.0.1, Highball 0.10.12. Not verified by the maintainer.",
-  "notes": "The menus and the mission preparation screen work, then the mission never starts and the menu freezes, on Wine's own Direct3D and on DXMT with Emulate display mode changes. The cause was not found: the launch log does not show the game's own errors and its Player.log was not sent. Bomber Crew also has a native Mac version on Steam, whose graphics quality is fixed at Low by the reporter's account.",
+  "provenance": "Reported by valdroff (highball#277, 2026-10-06), Apple M3, macOS 27.0.1, Highball 0.10.12. Not verified by the maintainer. valdroff (highball-db#1738, 2026-12-10), Apple M3, macOS 27.2.1, Highball 0.10.30, engine x64-crossover26.3-r35, DXMT, rated 5 of 5 after 5 minutes: the same player as highball#277, now on the Wine 11 engine in the Automatic mode, with the Steam id given, Emulate display mode changes on and the steam, vcrun2022 and d3dx9 recipes. Some menu buttons show no text. The player's screenshot shows the game's settings in Highball, not the menu.",
+  "notes": "The menus and the mission preparation screen work, then the mission never starts and the menu freezes, on Wine's own Direct3D and on DXMT with Emulate display mode changes. The cause was not found: the launch log does not show the game's own errors and its Player.log was not sent. Bomber Crew also has a native Mac version on Steam, whose graphics quality is fixed at Low by the reporter's account. On the Wine 11 engine r35 the same player rated it perfect after 5 minutes, with some menu buttons showing no text (highball-db#1738).",
   "knownIssues": [
     {
       "symptom": "A mission never starts and the menu freezes after the preparation screen (reported on an M3, macOS 27.0.1, Wine's own Direct3D and DXMT)",
       "cause": "not found",
-      "fix": "none known. The Wine 11 engine is untried"
+      "fix": "none confirmed. On the Wine 11 engine r35 the same player rated it perfect after 5 minutes, whether a mission starts there isn't said (highball-db#1738)"
+    },
+    {
+      "symptom": "Some menu buttons show no text (M3, Wine 11 r35, the Automatic mode, highball-db#1738)",
+      "cause": "not diagnosed",
+      "fix": "none known"
     }
   ],
   "launchArgs": null,

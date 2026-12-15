@@ -1,0 +1,25 @@
+{
+  "id": "drunken-goddess-reflux",
+  "title": "Drunken Goddess Reflux",
+  "steam_appid": 4150720,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by zhil49750-arch (highball-db#1761, 2026-12-12), Apple M1, macOS 27.0.1, Highball 0.10.29, the default engine x64-sikarugir10.0_6-r30, not through the Highball app: the player started the game's Shipping program directly, with DXMT copied by hand into the engine's own folders (d3d11, dxgi, d3d10core and winemetal), rated 2 of 5: the game reaches its scene with the scenery, materials and interface drawn, but the opponent character never appears, the intro movie is black and most mouse clicks are ignored. Turning off Lumen and virtual shadow maps changed nothing. The log repeats DXMT's 'CreateMTLTextureDescriptorInternal: creating a texture of invalid format: 103'. Format 103 is DXGI_FORMAT_NV12 by Wine's dxgiformat.idl (the report reads it as 420_OPAQUE), a video format DXMT's format table maps to no Metal format (DXMT source of 2026-09-17, read here). On the arm64 engine arm64-kk-wine11.18-r4 with DXVK, also set up by hand, the window's drawing area collapsed to 1280x30 and the game wrote access violation crash reports. The game is Unreal Engine 5.8.4 and Direct3D 11 only, -dx12 and -vulkan stop at the engine's own assert. The player's screenshot in a comment didn't load here (the link answers 404), so it wasn't seen. Not verified by the maintainer.",
+  "notes": "Alliance Arts and WHO YOU's Russian roulette drinking game against a demon, out on Steam in December 2026, named PUKEY GODDESS SHOT TRICK on its Japanese store page and 酒鬼女神的酒诡 on its Chinese one. Unreal Engine 5, Direct3D 11 only by the report. Reported launching but not playable on a base M1 with DXMT set up by hand on the default engine r30, outside the Highball app: the opponent never appears and the intro movie is black.",
+  "knownIssues": [
+    {
+      "symptom": "The opponent character never appears, while the scenery and interface draw, and most mouse clicks are ignored (M1, DXMT set up by hand, Wine 10 r30, highball-db#1761)",
+      "cause": "not diagnosed",
+      "fix": "none known"
+    },
+    {
+      "symptom": "The intro movie is black (M1, DXMT set up by hand, Wine 10 r30, highball-db#1761)",
+      "cause": "not diagnosed. Most likely the NV12 textures (DXGI format 103) that DXMT refuses, by the log and DXMT's format table, a guess",
+      "fix": "none known. Untested: the D3DMetal mode through the Highball app"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

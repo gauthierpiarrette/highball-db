@@ -1,0 +1,14 @@
+{
+  "id": "the-planet-crafter",
+  "title": "The Planet Crafter",
+  "steam_appid": 1284190,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by Myrpin (highball-db#1526, 2026-11-28), Apple M5, macOS 27.2.1, Highball 0.10.29, engine x64-sikarugir10.0_6-r30, DXMT, rated 5 of 5 after 228 minutes: with the Steam id given, a 60 fps cap and the steam and vcrun2022 recipes. Not verified by the maintainer.",
+  "notes": "Miju Games' open world terraforming survival game, released on Steam in 2024. Reported perfect on a base M5 with DXMT on the default engine r30 over 228 minutes.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

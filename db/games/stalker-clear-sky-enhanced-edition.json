@@ -1,0 +1,20 @@
+{
+  "id": "stalker-clear-sky-enhanced-edition",
+  "title": "S.T.A.L.K.E.R.: Clear Sky - Enhanced Edition",
+  "steam_appid": 2427420,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by wersas1 (highball-db#1755, 2026-12-11), Apple M1, macOS 26.5.2, Highball 0.10.29, engine x64-crossover26.3-r35, D3DMetal by the report (the environment's mode is DXMT), rated 4 of 5 after 44 minutes: with the Steam id given and the steam and vcrun2022 recipes. Aiming and shooting at the same time doesn't work on the trackpad. Not verified by the maintainer.",
+  "notes": "GSC Game World's 2025 Enhanced Edition of the 2008 prequel to Shadow of Chernobyl. Its store page names no DirectX version. Reported playable on a base M1 over 44 minutes on the Wine 11 engine r35, D3DMetal by the report in an environment set to DXMT, with aiming and shooting at the same time not working on the trackpad.",
+  "knownIssues": [
+    {
+      "symptom": "Aiming and shooting at the same time doesn't work on a trackpad (M1, Wine 11 r35, highball-db#1755)",
+      "cause": "the trackpad, by the player's account. Whether a mouse avoids it wasn't said",
+      "fix": "none tested. Untested: a mouse, or aim bound to a key in the game's controls"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

@@ -5,8 +5,8 @@
   "status": "community",
   "renderer": null,
   "anticheat": null,
-  "provenance": "Reported by robin13042009 (highball-db#681, 2026-10-25), Apple M4, macOS 27.0.1, Highball 0.10.22, engine x64-sikarugir10.0_6-r28, D3DMetal environment, msync, Windows 11, AVX advertised, frame cap 60, rated 5 of 5 after a 130-minute session. Not verified by the maintainer.",
-  "notes": "Reported perfect on the default engine with Apple's DirectX 12 support on an M4 after a 130-minute session, with AVX advertised and a 60 fps cap. Whether AVX or that mode is needed was not tried. Nothing was measured here.",
+  "provenance": "Reported by robin13042009 (highball-db#681, 2026-10-25), Apple M4, macOS 27.0.1, Highball 0.10.22, engine x64-sikarugir10.0_6-r28, D3DMetal environment, msync, Windows 11, AVX advertised, frame cap 60, rated 5 of 5 after a 130-minute session. Not verified by the maintainer. erhartjonathan-coder (highball-db#1741, 2026-12-10), Apple M4, macOS 27.2.1, Highball 0.10.29, engine x64-sikarugir10.0_6-r30, DXMT, rated 5 of 5 after 17 minutes: named F1_2020 with no Steam id, the copy not stated, esync, concrt140 loaded native first and the steam, dotnet48, controller-sdl, corefonts, vcrun2022, flight-controls-raw-hid, fakejapanese, xact, concrt140-native and physx recipes.",
+  "notes": "Reported perfect on the default engine with Apple's DirectX 12 support on an M4 after a 130-minute session, with AVX advertised and a 60 fps cap. Whether AVX or that mode is needed was not tried. Nothing was measured here. A base M4 rated it perfect with DXMT on the default engine r30 over 17 minutes (highball-db#1741).",
   "knownIssues": [],
   "launchArgs": null,
   "lastVerified": null

@@ -1,0 +1,14 @@
+{
+  "id": "postal-redux",
+  "title": "POSTAL Redux",
+  "steam_appid": 401680,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by asherahmaybleed-spec (highball-db#1675, 2026-12-06), Apple M5, macOS 27.2.1, Highball 0.10.29, engine x64-sikarugir10.0_6-r30, DXMT, rated 5 of 5 after 6 minutes: with the Steam id given and the steam and vcrun2022 recipes. Not verified by the maintainer.",
+  "notes": "Running With Scissors' 2016 remake of the isometric twin stick shooter POSTAL, a DirectX 10 game by its store page. Reported perfect on a base M5 with DXMT on the default engine r30 over 6 minutes.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

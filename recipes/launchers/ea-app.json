@@ -26,8 +26,12 @@
       "type": "installer",
       "url": "https://origin-a.akamaihd.net/EA-Desktop-Client-Download/installer-releases/EAappInstaller.exe",
       "sha256": null,
-      "arguments": [],
-      "label": "EAappInstaller"
+      "arguments": [
+        "/passive",
+        "/norestart"
+      ],
+      "label": "EAappInstaller",
+      "note": "Unattended since 2026-12-05: EA's bootstrapper shows its progress and needs no LET'S GO click. Without these arguments it waits on that button, and a player who stopped the wait got an environment that looked installed (highball#861)."
     },
     {
       "type": "pin",
@@ -48,15 +52,15 @@
     }
   ],
   "lastVerified": {
-    "date": "2026-10-05",
-    "engine": "x64-crossover26.3-r15",
+    "date": "2026-12-05",
+    "engine": "x64-crossover26.3-r35",
     "macos": "27.0",
-    "chip": "Apple M4",
-    "result": "EAappInstaller.exe 13.796.0.6309 in an environment on the Wine 11 engine r15 with Steam installed: LET'S GO, the package installs, the setup moves the files into EA Desktop\\13.796.0.6309 and leaves EA Desktop\\EA Desktop as a directory link, the background service starts, the bootstrapper ends with exit code 0 and the EA app opens on its sign-in window. Not signed in. On the default Wine 10 engine the same installer rolls back with INST-14-1627 (see knownIssues)."
+    "chip": "Apple M1 Pro",
+    "result": "EAappInstaller.exe 13.841.0.6354 with /passive /norestart in a fresh environment on the Wine 11 engine r35, through Highball's command line in a scratch home: no click needed, the package installs into EA Desktop\\13.841.0.6354 with Wine's own 'EA Desktop?' link for EA Desktop\\EA Desktop, the bootstrapper ends with exit code 0x0, and the EA app started after the install (its processes were running when the step ended). Its sign-in window was not seen, the display was asleep. Without the arguments the bootstrapper waits on its LET'S GO button after 'Detect complete'."
   },
   "knownIssues": [
     {
-      "symptom": "On the default Wine 10 engine the installer ends with 'Something went wrong' (INST-14-1603 or INST-14-1627) and rolls everything back",
+      "symptom": "On the default Wine 10 engine the installer ends with 'Something went wrong' (INST-14-1603, INST-14-1627, or INST-14-112 with 13.841 on r30 in highball#861) and rolls everything back",
       "cause": "measured 2026-10-05 on an M4 (engine x64-sikarugir10.0_6-r21) with +msi,+service traces: the package's custom action JunoSetupSymlinkMode moves the installed files into EA Desktop\\<version> and replaces EA Desktop\\EA Desktop with a directory symbolic link, then the background service is started through that path. The prebuilt Wine 10 reports success for CreateSymbolicLinkW without creating anything (mklink /D exits 0 and leaves nothing on disk), so the service's file is gone and StartServices fails with error 2. The Wine 11 engine creates the link and the install completes.",
       "fix": "install the EA app on the Wine 11 engine, which this recipe asks for; Play offers it (highball-db#318)"
     },
@@ -72,8 +76,8 @@
     },
     {
       "symptom": "The client window is a blank dark frame, or the app is 'not there' after a successful install.",
-      "cause": "The EA app draws its UI in an embedded Chromium whose GPU process presents into the browser's window, which needs the cross-process swapchain (DXMT_ALLOW_CROSS_PROCESS_SWAPCHAIN=1, set by this recipe on the pin). The installer also links EA Desktop\\EA Desktop to a versioned folder with an NTFS junction that Wine stores as an empty 'EA Desktop?' stub nothing resolves.",
-      "fix": "Highball 0.8.4+ turns the stub into a host symlink after the install and when launching the pin; the recipe sets the swapchain flag. Older Highball: make the link by hand (ln -s '13.783.0.6296/EA Desktop' 'EA Desktop' inside Program Files/Electronic Arts/EA Desktop)."
+      "cause": "The EA app draws its UI in an embedded Chromium whose GPU process presents into the browser's window, which needs the cross-process swapchain (DXMT_ALLOW_CROSS_PROCESS_SWAPCHAIN=1, set by this recipe on the pin). The installer also links EA Desktop\\EA Desktop to a versioned folder with a directory link that Wine stores as an empty 'EA Desktop?' stub. Highball 0.8.4 to 0.10.14 put a Mac symlink beside it, which Wine 11 doesn't need (measured 2026-10-08).",
+      "fix": "the recipe sets the swapchain flag on the pin. The link is left to Wine since Highball 0.10.15: the Wine 11 engines follow their own 'EA Desktop?' stub and start the client through it. Don't make a Mac symlink there by hand, one beside the stub made an EA app repair delete files (highball-db#318)."
     }
   ]
 }

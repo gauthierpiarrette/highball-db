@@ -1,0 +1,25 @@
+{
+  "id": "hatarake-working-hard-even-though-i-getting-isekaid-demo",
+  "title": "Hatarake! - Working Hard! Even though I getting isekai'd! Demo",
+  "steam_appid": 4506050,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by udance4ever (highball-db#1695, 2026-12-08), Apple M1, macOS 27.2.1, Highball 0.10.29, engine x64-crossover26.3-r35, DXMT by the report (the environment's mode is D3DMetal), rated 3 of 5 after 5 minutes: with the Steam id given, DXVK async shader compilation on, AVX advertised, DLSS (MetalFX) on, HB_TSSHIM_ATOMIC64=1 and HB_X87SIDECAR=1 set, the steam, vcrun2022 and corefonts recipes and the onimusha-way-of-the-sword-demo and detroit-become-human recipes from other games. It needs DXMT on Wine 11, since on the Wine 10 engine its window stayed black, by the player's screenshot. It plays with the mouse only. Cmd+Q stopped it with an error drawn over the game. Not verified by the maintainer.",
+  "notes": "The free demo of Ilumiansoft's farming life game in the style of Harvest Moon and Rune Factory (4484350), published by YSY Softworks. Reported playable with a workaround on a base M1: DXMT on the Wine 11 engine r35, while on the Wine 10 engine in D3DMetal mode the window stayed black.",
+  "knownIssues": [
+    {
+      "symptom": "The game's window stays black on the Wine 10 engine (M1, the environment in D3DMetal mode, highball-db#1695)",
+      "cause": "not diagnosed",
+      "fix": "DXMT on the Wine 11 engine r35, which worked for the player. DXMT on the Wine 10 engine wasn't tried"
+    },
+    {
+      "symptom": "Cmd+Q stops the game with 'TypeError Cannot read properties of undefined (reading 'activate')' drawn over it (M1, Wine 11 r35, highball-db#1695)",
+      "cause": "the game's own script error, by the player's screenshot, not Wine's, as the player thinks too",
+      "fix": "quit from the game's own menu"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

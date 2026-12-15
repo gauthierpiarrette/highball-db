@@ -1,0 +1,14 @@
+{
+  "id": "planet-zoo",
+  "title": "Planet Zoo",
+  "steam_appid": 703080,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by Supermusclu (highball-db#1685, 2026-12-07), Apple M4, macOS 15.5, Highball 0.10.29, engine x64-crossover26.3-r35, DXVK, rated 5 of 5 after 48 minutes: with the Steam id given, Windows 11 as the Windows version and the steam and vcrun2022 recipes. Not verified by the maintainer.",
+  "notes": "Frontier Developments' 2019 zoo management game, with Denuvo Anti-tamper by its store page. Reported perfect on a base M4 with macOS 15.5 and DXVK on the Wine 11 engine r35 over 48 minutes.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

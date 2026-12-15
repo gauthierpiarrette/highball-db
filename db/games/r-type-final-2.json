@@ -1,0 +1,20 @@
+{
+  "id": "r-type-final-2",
+  "title": "R-Type Final 2",
+  "steam_appid": 1442820,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by andy83-projects (highball-db#1613, 2026-12-03), Apple M4 Pro, macOS 27.2.1, Highball 0.10.29, engine x64-sikarugir10.0_6-r30, DXMT, rated 4 of 5 after 10 minutes: with the Steam id given, sync off, the Command keys left as Alt and the steam and vcrun2022 recipes. Sometimes there is slowdown. Not verified by the maintainer.",
+  "notes": "Granzella's 2021 side scrolling shoot 'em up, published by NIS America, a DirectX 11 game by its store page. Reported playable on an M4 Pro with DXMT on the default engine r30 over 10 minutes, with slowdown now and then.",
+  "knownIssues": [
+    {
+      "symptom": "Slowdown now and then (M4 Pro, DXMT, Wine 10 r30, sync off, highball-db#1613)",
+      "cause": "not diagnosed",
+      "fix": "none known"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

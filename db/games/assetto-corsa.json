@@ -29,6 +29,11 @@
       "symptom": "On D3DMetal the session dies on Start with a Metal assertion, a texture of width and height 4294967295 (reported on a 13-inch M1 with 8 GB, macOS 26.6.2, highball#94)",
       "cause": "measured from the reporter's video.ini (highball#94): SHADOW_MAP_SIZE=-1, which the launcher writes when Shadows is set to off, becomes a shadow texture of size 4294967295 on D3DMetal and Metal refuses it. Mirror and cubemap SIZE=0 are the same class of value",
       "fix": "confirmed by the reporter (highball#94): in the launcher's Options, Video set Shadows to Low or higher (SHADOW_MAP_SIZE 1024 or 2048 in cfg/video.ini) and give Mirrors and Reflections a size (512 here), then the session starts on a 13-inch M1 with 8 GB"
+    },
+    {
+      "symptom": "With the game in Traditional Chinese, the main menu and Controls settings show question marks and squares (M1 Max, Wine 11 r35, highball#812)",
+      "cause": "the Chinese code page and missing Chinese fonts, by the reporter's tests",
+      "fix": "by the reporter, set LANG and LC_ALL to en_US.UTF-8 for the environment, put Source Han Sans TC Regular and Bold (.otf) in drive_c/windows/Fonts, register them under HKLM\\Software\\Microsoft\\Windows NT\\CurrentVersion\\Fonts, and map Microsoft JhengHei, MingLiU, PMingLiU, SimSun and the other CJK names to Source Han Sans TC under HKCU\\Software\\Wine\\Fonts\\Replacements. Full steps in highball#812"
     }
   ],
   "verified": {

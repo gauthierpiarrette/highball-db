@@ -5,13 +5,13 @@
   "status": "community",
   "renderer": "wined3d",
   "anticheat": null,
-  "provenance": "Reported by JingKritsada (highball-db#87, 2026-09-16), Apple M3, macOS 27, Highball 0.9.19, engine x64-sikarugir10.0_6-r3, rated 5 of 5 provisionally after a workaround: the game launches, displays and responds to input, extended play and frame rate not verified. Not verified by the maintainer.",
+  "provenance": "Reported by JingKritsada (highball-db#87, 2026-09-16), Apple M3, macOS 27, Highball 0.9.19, engine x64-sikarugir10.0_6-r3, rated 5 of 5 provisionally after a workaround: the game launches, displays and responds to input, extended play and frame rate not verified. Not verified by the maintainer. ronnakornh (highball-db#1621, 2026-12-04), rated 1 of 5, does not launch, the chip, macOS and engine fields left empty: the attached backtrace is the crash in the known issue below, a page fault at address zero with glew32 and Wine's opengl32 loaded, on the default Wine 10 engine (wine-10.0 Sikarugir) and macOS 27.2. The same file was attached to highball#853 that day, which names an M4 Pro and Highball 0.10.26.",
   "notes": "An OpenGL game. On the stock engine it crashes at startup through a null OpenGL function pointer (GLEW's glClearDepthf, a function macOS's own OpenGL does not provide). The reporter got it running by placing Mesa's Windows OpenGL build (opengl32.dll and libgallium_wgl.dll from mesa-dist-win 26.2.0) beside the game's exe with a per-exe native override for opengl32, launched through Steam with sync off. That is a hand edit Highball does not ship; it points at the same OpenGL gap as Mewgenics and at Mesa as the way to close it. Measured here on 2026-09-16: Mesa's zink driver refuses MoltenVK (no nullDescriptor), so the workaround runs on llvmpipe, software rendering on the CPU. Fine for this board game, not for anything heavier. Performance was not measured.",
   "knownIssues": [
     {
-      "symptom": "Crashes at startup with a page fault at address zero on every graphics mode (reported on an M3, macOS 27)",
+      "symptom": "Crashes at startup with a page fault at address zero on every graphics mode (reported on an M3, macOS 27). Again on macOS 27.2 with the default Wine 10 engine (highball-db#1621, highball#853)",
       "cause": "reported from the disassembly: the game calls glClearDepthf through GLEW and Wine's macOS OpenGL has no such function, so the pointer is null",
-      "fix": "workaround by hand: Mesa's Windows opengl32.dll and libgallium_wgl.dll next to DkkStm.exe with a native,builtin override for opengl32 on that exe. Software rendering (llvmpipe), measured. Not shipped by Highball yet"
+      "fix": "workaround by hand: Mesa's Windows opengl32.dll and libgallium_wgl.dll next to DkkStm.exe with a native,builtin override for opengl32 on that exe. Software rendering (llvmpipe), measured. Not shipped by Highball yet. Untested lead: the Wine 11 engines from r21 answer glClearDepthf in the old style context macOS gives (engine patch 0021), which fixed the same crash in Paperback: The Game (highball-db#349), so moving the environment to a Wine 11 engine may start it without Mesa"
     }
   ],
   "launchArgs": null,

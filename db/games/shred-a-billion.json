@@ -1,0 +1,14 @@
+{
+  "id": "shred-a-billion",
+  "title": "SHRED A BILLION",
+  "steam_appid": 5472080,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by Dmdot24 (highball-db#1736, 2026-12-10), Apple M1 Pro, macOS 27.2.1, Highball 0.10.29, engine x64-sikarugir10.0_6-r30, DXMT, rated 5 of 5 after 47 minutes: with the Steam id given, the Metal HUD on, DXVK async shader compilation on, DLSS (MetalFX) on, a 120 fps cap and the steam, vcrun2022 and physx recipes. No issues at all. Not verified by the maintainer.",
+  "notes": "ImSoTiredStudio's first person incremental game about feeding a billion dollars to a shredder, published by LightTriadGames in November 2026, a DirectX 11 game by its store page. Reported perfect on an M1 Pro with DXMT on the default engine r30 over 47 minutes.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

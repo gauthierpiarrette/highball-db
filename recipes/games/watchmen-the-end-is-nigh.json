@@ -1,0 +1,21 @@
+{
+  "id": "watchmen-the-end-is-nigh",
+  "kind": "game",
+  "title": "Watchmen: The End is Nigh",
+  "requires": [
+    "steam"
+  ],
+  "engine": "x64-crossover26.3-r35",
+  "steps": [
+    {
+      "type": "environment",
+      "name": "HB_X87SIDECAR",
+      "value": "1"
+    },
+    {
+      "type": "note",
+      "text": "Watchmen: The End is Nigh is a 32-bit Direct3D 9 game whose title menu falls to about 1 fps under Rosetta on the Wine 10 engine. This asks for a Wine 11 engine, which ships athei's x87sidecar, and turns the sidecar on for this game with HB_X87SIDECAR=1. Measured by udance4ever on an M1 in a Wine 11 environment in D3DMetal mode: playable, though not smooth, and the title screen unusable again with the sidecar taken out (highball-db#941, 2026-12-08). Not run here."
+    }
+  ],
+  "lastVerified": null
+}

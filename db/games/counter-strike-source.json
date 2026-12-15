@@ -5,8 +5,8 @@
   "status": "community",
   "renderer": null,
   "anticheat": null,
-  "provenance": "Reported by ak9m12 (highball#482, 2026-10-25), Apple M4, macOS 27.0.1, Highball 0.10.22, engine x64-sikarugir10.0_6-r28, DXVK, msync: the game ran, the mouse lagged. Not verified by the maintainer.",
-  "notes": "The 64-bit build (cstrike_win64.exe) starts and plays on the default engine through DXVK on an M4, but the frame rate falls hard while the mouse moves, so cap it at 60 for now (highball#482). The same session hit Wine 10's limit of 256 realized fonts ('out of realized font handles'); the Wine 11 engine allows 5000. Nothing was measured here.",
+  "provenance": "Reported by ak9m12 (highball#482, 2026-10-25), Apple M4, macOS 27.0.1, Highball 0.10.22, engine x64-sikarugir10.0_6-r28, DXVK, msync: the game ran, the mouse lagged. Not verified by the maintainer. chickjiew (highball-db#1629, 2026-12-04), Apple M6, macOS 27.2.1, Highball 0.10.29, engine x64-crossover26.3-r35, DXMT, rated 5 of 5 after 17 minutes: with the Steam id given, sync off, a 60 fps cap, DXMT_ALLOW_CROSS_PROCESS_SWAPCHAIN=1 and the steam, dotnet48, ea-app and vcrun2022 recipes.",
+  "notes": "The 64-bit build (cstrike_win64.exe) starts and plays on the default engine through DXVK on an M4, but the frame rate falls hard while the mouse moves, so cap it at 60 for now (highball#482). The same session hit Wine 10's limit of 256 realized fonts ('out of realized font handles'); the Wine 11 engine allows 5000. Nothing was measured here. An Apple M6 rated it perfect with DXMT on the Wine 11 engine r35 over 17 minutes, with the frame cap at 60 (highball-db#1629).",
   "knownIssues": [
     {
       "symptom": "The frame rate falls from about 350 fps to under 100 while the mouse or trackpad moves, which feels like mouse lag (reported on an M4, macOS 27.0.1, DXVK, engine r28, highball#482)",

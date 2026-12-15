@@ -1,0 +1,18 @@
+{
+  "id": "scritchy-scratchy",
+  "title": "Scritchy Scratchy",
+  "steam_appid": 3948120,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by danielefratticcioli-lab (highball-db#1624, 2026-12-04), Apple M5, macOS 27.2.1, Highball 0.10.29, engine x64-crossover26.3-r33, D3DMetal, rated 5 of 5 after 40 minutes: named ScritchyScratchy with no Steam id, with a 60 fps cap, 240 dpi and the steam and vcrun2022 recipes. Taken to be the Steam release, whose id the page carries. Not verified by the maintainer.",
+  "notes": "Lunch Money Games' 2026 scratch card incremental game, published by Funday Games. Steam also sells a Mac version. The Windows version was reported perfect on a base M5 with D3DMetal on the Wine 11 engine r33 over 40 minutes.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null,
+  "nativeMac": {
+    "available": true,
+    "where": "Steam"
+  }
+}

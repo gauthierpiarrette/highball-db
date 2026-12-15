@@ -1,0 +1,20 @@
+{
+  "id": "halo-spartan-strike",
+  "title": "Halo: Spartan Strike",
+  "steam_appid": 324570,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by NorseGaud (highball-db#1554, 2026-11-30), Apple M5, macOS 27.2.1, Highball 0.10.29, engine x64-crossover26.3-r30, DXMT, rated 4 of 5 after 4 minutes: with the Steam id given and the steam and vcrun2022 recipes. It can't be played with a trackpad alone, since weapons charge by holding both mouse buttons at once, which a trackpad can't do, and the controls can't be remapped to a key. Not verified by the maintainer.",
+  "notes": "343 Industries and Vanguard Games' 2015 top down shooter. Reported playable on a base M5 with DXMT on the Wine 11 engine r30 in a 4 minute session. It needs a mouse, since weapons charge by holding both buttons at once.",
+  "knownIssues": [
+    {
+      "symptom": "Can't be played with a trackpad alone, weapons charge by holding both mouse buttons at once and the controls can't be remapped (M5, highball-db#1554)",
+      "cause": "the game's own controls",
+      "fix": "use a mouse"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

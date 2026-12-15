@@ -1,0 +1,20 @@
+{
+  "id": "stage-tour",
+  "title": "STAGE TOUR",
+  "steam_appid": 4452700,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by mhfgomes (highball-db#1739, 2026-12-10), Apple M5, macOS 27.2.1, Highball 0.10.29, engine x64-sikarugir10.0_6-r30, DXMT, rated 4 of 5 after 15 minutes: with the Steam id given and the steam recipe. Some small frame drops. Not verified by the maintainer.",
+  "notes": "RedOctane Games' music rhythm game with licensed tracks and guitars, out on Steam in December 2026. Reported playable on a base M5 with DXMT on the default engine r30 over 15 minutes, with some small frame drops.",
+  "knownIssues": [
+    {
+      "symptom": "Some small frame drops (M5, DXMT, Wine 10 r30, highball-db#1739)",
+      "cause": "not measured",
+      "fix": "none known"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

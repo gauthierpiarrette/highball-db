@@ -1,0 +1,20 @@
+{
+  "id": "killdozer-simulator",
+  "title": "KILLDOZER SIMULATOR",
+  "steam_appid": 2849750,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by CutzuDev (highball-db#1595, 2026-12-02), Apple M3 Pro, macOS 15.7.9, Highball 0.10.29, engine x64-crossover26.3-r29, DXMT, rated 5 of 5 after 46 minutes: with the Steam id given, a 120 fps cap, 168 dpi and the steam, controller-sdl, flight-controls-raw-hid, xact, fakejapanese, corefonts, physx and vcrun2022 recipes. A full run on high settings at the native resolution, frame rate not read. It needs DXMT, and 'apple devkit', most likely D3DMetal, crashes the game. Not verified by the maintainer.",
+  "notes": "wildgoose's top down destruction roguelite, out on Steam on 2026-12-01. Its store page lists OpenGL 3.3 graphics, but the player found it needs DXMT and crashes on D3DMetal, so it most likely draws through Direct3D 11 on Windows (not checked here). Reported perfect on an M3 Pro with macOS 15.7.9 on the Wine 11 engine r29 over 46 minutes.",
+  "knownIssues": [
+    {
+      "symptom": "Crashes on D3DMetal, 'apple devkit' in the player's words (M3 Pro, macOS 15.7.9, Wine 11 r29, highball-db#1595)",
+      "cause": "not diagnosed",
+      "fix": "DXMT, the default mode, by the player"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

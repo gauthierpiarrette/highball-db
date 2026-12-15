@@ -1,0 +1,25 @@
+{
+  "id": "bully-scholarship-edition",
+  "title": "Bully: Scholarship Edition",
+  "steam_appid": 12200,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by DyodibitErit (highball-db#1520, 2026-11-28), Apple M5, macOS 27.2.1, Highball 0.10.26, engine x64-sikarugir10.0_6-r28, DXMT, rated 4 of 5: with the Steam id given, the environment's settings not included in the report. The sound is garbage noise most of the time, and videos don't show, only their sound plays. Not verified by the maintainer. DyodibitErit (highball-db#1586, 2026-12-02), Apple M5, macOS 27.2.1, Highball 0.10.29, engine x64-sikarugir10.0_6-r30, DXMT, rated 4 of 5 after 20 minutes: the same player as highball-db#1520, with the Steam id given, sync msync, Windows 10 and AVX not advertised. The music's garbage noise went away once the player installed Microsoft XAudio 2.7 and XACT (32-bit) from the environment's Windows components, a fix the player also posted on highball-db#1520 (2026-12-02). Video cutscenes still play only their sound, and the game froze for half a second to a second and a half now and then. DyodibitErit (highball-db#1591, 2026-12-02), Apple M5, macOS 27.2.1, Highball 0.10.29, engine x64-sikarugir10.0_6-r30, WineD3D, rated 5 of 5 after 20 minutes: the same player as highball-db#1520 and #1586, with the Steam id given, the Metal HUD on, the steam and xact recipes and the portal-2 recipe from another game. The video cutscenes play with the graphics mode on WineD3D, a fix the player also posted on highball-db#1586 (2026-12-02). The short freezes of highball-db#1586 aren't mentioned.",
+  "notes": "Rockstar New England's 2008 PC edition of Bully. Steam lists a Rockstar Games account for it. Reported playable on a base M5 with DXMT on the default engine r28, with the sound garbled most of the time and videos that play only their sound. The same player then found the fix for the sound, Microsoft XAudio 2.7 and XACT (32-bit) from the environment's Windows components, and rated it playable again on the default engine r30 over 20 minutes, with the videos still playing only their sound and short random freezes (highball-db#1520, #1586). With the graphics mode on WineD3D the videos play too, and the same player rated it perfect over 20 minutes (highball-db#1591).",
+  "knownIssues": [
+    {
+      "symptom": "The sound is garbage noise most of the time (M5, DXMT, Wine 10 r28, highball-db#1520)",
+      "cause": "not diagnosed",
+      "fix": "install 'Microsoft XAudio 2.7 and XACT (32-bit)' from the environment's Windows components (the xact dependency), found by the player (highball-db#1520, 2026-12-02, and highball-db#1586). The game was then playable on the default engine r30"
+    },
+    {
+      "symptom": "Videos don't show, only their sound plays (M5, DXMT, Wine 10 r28, highball-db#1520). Still so on r30 (highball-db#1586)",
+      "cause": "not diagnosed",
+      "fix": "set the graphics mode to WineD3D, found by the player (highball-db#1586, 2026-12-02, and highball-db#1591), who then rated it perfect on the default engine r30 over 20 minutes"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

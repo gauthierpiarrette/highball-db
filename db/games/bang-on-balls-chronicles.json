@@ -1,0 +1,14 @@
+{
+  "id": "bang-on-balls-chronicles",
+  "title": "Bang-On Balls: Chronicles",
+  "steam_appid": 1227650,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by instantend (highball-db#1556, 2026-11-30), Apple M4, macOS 26.5.1, Highball 0.10.29, engine x64-sikarugir10.0_6-r30, DXMT, rated 5 of 5 after 3 minutes: with the Steam id given and the steam and vcrun2022 recipes. A 3 minute session. Not verified by the maintainer.",
+  "notes": "Exit Plan Games' open world platformer, released on Steam in 2023. Reported perfect on a base M4 with macOS 26.5.1 and DXMT on the default engine r30 in a 3 minute session.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

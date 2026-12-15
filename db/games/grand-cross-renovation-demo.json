@@ -1,0 +1,25 @@
+{
+  "id": "grand-cross-renovation-demo",
+  "title": "GRAND CROSS: ReNOVATION Demo",
+  "steam_appid": 1814430,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by udance4ever (highball-db#1694, 2026-12-08), Apple M1, macOS 27.2.1, Highball 0.10.29, engine x64-crossover26.3-r35, D3DMetal, rated 4 of 5 after 12 minutes: with the Steam id given, DXVK async shader compilation on, AVX advertised, DLSS (MetalFX) on, HB_TSSHIM_ATOMIC64=1 and HB_X87SIDECAR=1 set, the steam, vcrun2022 and corefonts recipes and the onimusha-way-of-the-sword-demo and detroit-become-human recipes from other games. It plays on Wine 11, struggling in big boss explosions, which the player puts down to the game. On the Wine 10 engine its window stayed black, by the player's screenshot. Not verified by the maintainer.",
+  "notes": "The free demo of ES4's shoot 'em up GRAND CROSS: ReNOVATION (1808900), published by Henteko Doujin, a DirectX 9.0c game by its store page. Reported playable on a base M1 with D3DMetal on the Wine 11 engine r35 over 12 minutes. On the Wine 10 engine its window stayed black.",
+  "knownIssues": [
+    {
+      "symptom": "The game's window stays black on the Wine 10 engine (M1, the environment in D3DMetal mode, highball-db#1694)",
+      "cause": "not diagnosed",
+      "fix": "the Wine 11 engine, where it plays (r35)"
+    },
+    {
+      "symptom": "Slows down in big boss explosions (M1, D3DMetal, Wine 11 r35, highball-db#1694)",
+      "cause": "not diagnosed. The player thinks the game itself is poorly optimized",
+      "fix": "none known"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

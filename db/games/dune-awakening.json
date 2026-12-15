@@ -1,0 +1,31 @@
+{
+  "id": "dune-awakening",
+  "title": "Dune: Awakening",
+  "steam_appid": 1172710,
+  "status": "community",
+  "renderer": null,
+  "anticheat": {
+    "names": [
+      "BattlEye"
+    ],
+    "macVerdict": "warning",
+    "note": "the game starts only with BattlEye off, which keeps it to solo play (highball#827)"
+  },
+  "provenance": "Reported by AmarokSpiritch (highball#827, 2026-11-29), Apple M4, macOS 27.2.1, Highball 0.10.29, engine x64-crossover26.3-r35, DXVK, with -nobattleye: the game starts only with BattlEye turned off, which keeps it to solo play, and shader compiling makes it too stuttery to play. Not verified by the maintainer.",
+  "notes": "Funcom's 2025 survival MMO. It starts only with BattlEye off, so multiplayer is out of reach on a Mac.",
+  "knownIssues": [
+    {
+      "symptom": "Starts only with BattlEye off, which limits the game to solo (M4, Wine 11 r35, highball#827)",
+      "cause": "BattlEye does not run under Wine on a Mac",
+      "fix": "none for multiplayer"
+    },
+    {
+      "symptom": "Shader compiling stutters too much to play, on DXVK (M4, Wine 11 r35, highball#827)",
+      "cause": "not diagnosed",
+      "fix": "none tested. D3DMetal is the usual mode for a DirectX 12 game"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

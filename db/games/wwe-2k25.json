@@ -5,12 +5,17 @@
   "status": "community",
   "renderer": null,
   "anticheat": null,
-  "provenance": "Reported by SagarParmar90 (highball-db#1280, 2026-11-16), Apple M1 Pro, macOS 27.2, Highball 0.10.26, engine x64-crossover26.3-r30, D3DMetal by the report (the environment's mode is DXMT), rated 3 of 5 after 17 minutes: named WWE2K25_x64 in the report, the game's program name, with no Steam id, taken to be the Steam release (2878960). AVX advertised, Windows 11, the physx and xact recipes. Pink dots on screen, and the workarounds aren't described. Not verified by the maintainer.",
-  "notes": "Reported playable with workarounds on an M1 Pro over 17 minutes on the Wine 11 engine r30, D3DMetal by the report in an environment in DXMT mode, with AVX advertised. The player saw pink dots and didn't say what the workarounds were.",
+  "provenance": "Reported by SagarParmar90 (highball-db#1280, 2026-11-16), Apple M1 Pro, macOS 27.2, Highball 0.10.26, engine x64-crossover26.3-r30, D3DMetal by the report (the environment's mode is DXMT), rated 3 of 5 after 17 minutes: named WWE2K25_x64 in the report, the game's program name, with no Steam id, taken to be the Steam release (2878960). AVX advertised, Windows 11, the physx and xact recipes. Pink dots on screen, and the workarounds aren't described. Not verified by the maintainer. sakazuki9988-byte (highball-db#1719, 2026-12-08), Apple M5, macOS 27.2.1, Highball 0.10.29, engine x64-sikarugir10.0_6-r30, D3DMetal by the report (the environment's mode is DXMT), rated 4 of 5 after 17 minutes: named WWE2K25_x64 in the report, the game's program name, with no Steam id, taken to be the Steam release (2878960), the copy not stated. AVX advertised and the steam recipe. Small black dots now and then.",
+  "notes": "Reported playable with workarounds on an M1 Pro over 17 minutes on the Wine 11 engine r30, D3DMetal by the report in an environment in DXMT mode, with AVX advertised. The player saw pink dots and didn't say what the workarounds were. A base M5 rated it playable over 17 minutes on the default engine r30, D3DMetal by the report in an environment set to DXMT, with small black dots now and then (highball-db#1719).",
   "knownIssues": [
     {
       "symptom": "Pink dots on screen (M1 Pro, D3DMetal by the report, Wine 11 r30, highball-db#1280)",
       "cause": "not diagnosed",
+      "fix": "none known"
+    },
+    {
+      "symptom": "Small black dots on screen now and then (M5, D3DMetal by the report, Wine 10 r30, highball-db#1719)",
+      "cause": "not diagnosed. Maybe the same fault as the pink dots in highball-db#1280, a guess",
       "fix": "none known"
     }
   ],

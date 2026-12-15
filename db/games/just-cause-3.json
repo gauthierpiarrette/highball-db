@@ -1,0 +1,20 @@
+{
+  "id": "just-cause-3",
+  "title": "Just Cause 3",
+  "steam_appid": 225540,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by enslashdee (highball-db#1603, 2026-12-03), Apple M3, macOS 27.3, Highball 0.10.29, engine x64-sikarugir10.0_6-r30, DXMT, rated 4 of 5 after 36 minutes: with the Steam id given and the steam recipe. Display mode issues, mostly solved by Emulate display mode changes. Not verified by the maintainer.",
+  "notes": "Avalanche Studios' 2015 open world action game, published by Square Enix. Reported playable on a base M3 with DXMT on the default engine r30 over 36 minutes, its display mode issues mostly solved by Emulate display mode changes.",
+  "knownIssues": [
+    {
+      "symptom": "Display mode issues, not described further (M3, DXMT, Wine 10 r30, highball-db#1603)",
+      "cause": "not diagnosed",
+      "fix": "Emulate display mode changes mostly solved them for the player"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

@@ -1,0 +1,14 @@
+{
+  "id": "knightica",
+  "title": "Knightica",
+  "steam_appid": 3093400,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by zxlee00 (highball-db#1684, 2026-12-07), Apple M2 Pro, macOS 27.0, Highball 0.10.29, engine x64-crossover26.3-r30, DXMT, rated 5 of 5 after 62 minutes: named Knightica with no Steam id, with the steam, fakejapanese, vcrun2022 and controller-sdl recipes and d3d11 loaded native first, the copy not stated. Taken to be the full game on Steam, whose id the page carries, not the free Knightica: Prologue (3886520). Not verified by the maintainer.",
+  "notes": "Mad Mango Games' roguelike autobattler about leading a warband to free the kingdoms, published by Goblinz Publishing in 2025. Reported perfect on an M2 Pro with DXMT on the Wine 11 engine r30 over 62 minutes.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

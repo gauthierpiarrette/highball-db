@@ -1,0 +1,14 @@
+{
+  "id": "ixion",
+  "title": "IXION",
+  "steam_appid": 1113120,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by reminyborg (highball-db#1677, 2026-12-06), Apple M2, macOS 27.2.1, Highball 0.10.29, engine x64-sikarugir10.0_6-r30, D3DMetal, rated 5 of 5 after 36 minutes: with the Steam id given and the steam and vcrun2022 recipes. Not verified by the maintainer.",
+  "notes": "Bulwark Studios' city builder aboard a space station travelling between the stars, published by Kasedo Games in 2022, a DirectX 12 game by its store page. Reported perfect on a base M2 with D3DMetal on the default engine r30 over 36 minutes.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

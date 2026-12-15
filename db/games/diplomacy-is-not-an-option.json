@@ -1,0 +1,14 @@
+{
+  "id": "diplomacy-is-not-an-option",
+  "title": "Diplomacy is Not an Option",
+  "steam_appid": 1272320,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by Zubairu (highball-db#1652, 2026-12-05), Apple M5 Max, macOS 27.2.1, Highball 0.10.29, engine x64-crossover26.3-r34, D3DMetal, rated 5 of 5 after 17 minutes: with the Steam id given and the steam and vcrun2022 recipes. Not verified by the maintainer.",
+  "notes": "Door 407's medieval fantasy strategy game about building a town and holding it against huge hordes, a DirectX 11 game by its store page. Reported perfect on an M5 Max with D3DMetal on the Wine 11 engine r34 over 17 minutes.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

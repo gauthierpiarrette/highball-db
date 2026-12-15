@@ -1,0 +1,14 @@
+{
+  "id": "rocketbirds-hardboiled-chicken",
+  "title": "Rocketbirds: Hardboiled Chicken",
+  "steam_appid": 215510,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by valdroff (highball-db#1751, 2026-12-11), Apple M3, macOS 27.2.1, Highball 0.10.30, engine x64-crossover26.3-r35, DXMT, rated 5 of 5 after 6 minutes: with the Steam id given and the steam, vcrun2022 and d3dx9 recipes. Not verified by the maintainer.",
+  "notes": "Ratloop Asia's 2012 cinematic platform adventure, a DirectX 9 game by its store page. Steam lists a Mac version as well, not checked here. Reported perfect on a base M3 iMac over 6 minutes on the Wine 11 engine r35, in an environment set to DXMT.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

@@ -1,0 +1,14 @@
+{
+  "id": "supermarket-simulator-prologue",
+  "title": "Supermarket Simulator: Prologue",
+  "steam_appid": 2772560,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by diego-ornelas4952 (highball-db#1611, 2026-12-03), Apple M2, macOS 27.2.1, Highball 0.10.29, engine x64-sikarugir10.0_6-r30, DXMT, rated 5 of 5 after 23 minutes: with the Steam id given and the steam and vcrun2022 recipes. Not verified by the maintainer.",
+  "notes": "Nokta Games' free prologue to Supermarket Simulator, a DirectX 11 game by its store page. Reported perfect on a base M2 with DXMT on the default engine r30 over 23 minutes.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

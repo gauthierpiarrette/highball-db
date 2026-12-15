@@ -1,0 +1,14 @@
+{
+  "id": "heros-hour",
+  "title": "Hero's Hour",
+  "steam_appid": 1656780,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by JeremyParson (highball-db#1534, 2026-11-29), Apple M2, macOS 26.6.1, Highball 0.10.29, engine x64-sikarugir10.0_6-r30, DXMT, rated 5 of 5 after 7 minutes: with no Steam id and no recipes in the environment, so the copy isn't stated. The page carries the Steam release's id. Not verified by the maintainer.",
+  "notes": "ThingOnItsOwn's 2022 turn based strategy game with real time battles, published by Goblinz. Reported perfect on a base M2 with DXMT on the default engine r30 over 7 minutes.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

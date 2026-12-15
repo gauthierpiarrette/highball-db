@@ -1,0 +1,14 @@
+{
+  "id": "bioshock-remastered",
+  "title": "BioShock Remastered",
+  "steam_appid": 409710,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by jpolicastro (highball-db#1732, 2026-12-10), Apple M5, macOS 27.2.1, Highball 0.10.29, engine x64-crossover26.3-r35, D3DMetal, rated 5 of 5 after 38 minutes: named BioShock Remastered with no Steam id, the copy not stated, taken to be the Steam release (409710). AVX advertised, DLSS (MetalFX) on, a 60 fps cap, DXMT_ALLOW_CROSS_PROCESS_SWAPCHAIN=1 and the steam and rockstar recipes. Not verified by the maintainer.",
+  "notes": "The 2016 remaster of 2K's 2007 first person shooter, a DirectX 11 game by its store page, which now lists it as BioShock: Legacy Edition. Steam lists a Mac version as well, not checked here. Reported perfect on a base M5 with D3DMetal on the Wine 11 engine r35 over 38 minutes.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

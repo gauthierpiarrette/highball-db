@@ -1,0 +1,14 @@
+{
+  "id": "pancitomerge-demo",
+  "title": "PancitoMerge Demo",
+  "steam_appid": 3775730,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by udance4ever (highball-db#1699, 2026-12-08), Apple M1, macOS 27.2.1, Highball 0.10.29, engine x64-sikarugir10.0_6-r30, D3DMetal, rated 5 of 5 after 27 minutes: with the Steam id given, the Metal HUD on, DXVK async shader compilation on, AVX advertised and the steam, corefonts, dotnet48, vcrun2022 and xact recipes, beside the bloody-spell recipe from another game. Not verified by the maintainer.",
+  "notes": "The free demo of Fáyer's puzzle game PancitoMerge (3655610), about merging and stacking Mexican pan dulce. Its store page asks for OpenGL 3.3, so the graphics mode most likely doesn't apply (not checked), and Steam lists a Mac version of the demo. Reported perfect on a base M1 on the default engine r30 over 27 minutes.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

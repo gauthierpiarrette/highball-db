@@ -1,0 +1,14 @@
+{
+  "id": "guacamelee-super-turbo-championship-edition",
+  "title": "Guacamelee! Super Turbo Championship Edition",
+  "steam_appid": 275390,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by gopipgo (highball-db#1579, 2026-12-01), Apple M1, macOS 27.2.1, Highball 0.10.29, engine x64-sikarugir10.0_6-r30, D3DMetal, rated 5 of 5 after 14 minutes: with no Steam id, with the steam and vcrun2022 recipes. The player's copy is the Epic Games Store one, by their comment on highball-db#1579 (2026-12-02). The page carries the Steam release's id. Not verified by the maintainer.",
+  "notes": "DrinkBox Studios' 2014 definitive edition of its Metroidvania action platformer, a Direct3D 9 game by its store page. Reported perfect on a base M1 with D3DMetal on the default engine r30 over 14 minutes.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

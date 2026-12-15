@@ -1,0 +1,24 @@
+{
+  "id": "civilization-iv-beyond-the-sword",
+  "title": "Sid Meier's Civilization IV: Beyond the Sword",
+  "steam_appid": 8800,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by DerReparator (highball-db#1541, 2026-11-29), Apple M2 Pro, macOS 27.2.1, Highball 0.10.26, engine x64-sikarugir10.0_6-r29, WineD3D, rated 4 of 5 after 197 minutes: with the Steam id given and the steam and vcrun2022 recipes, the same player as highball-db#1168 on Civilization IV. The frame rate is low and stuttery while scrolling over the map. Not verified by the maintainer.",
+  "notes": "Firaxis' 2007 second expansion for Civilization IV, a separate app on Steam, which also sells a Mac version. The base game has its own page (3900). The Windows version was reported playable on an M2 Pro with WineD3D on the default engine r29 over 197 minutes, with a low, stuttery frame rate while scrolling over the map.",
+  "knownIssues": [
+    {
+      "symptom": "The frame rate is low and stuttery while scrolling over the map (M2 Pro, WineD3D, Wine 10 r29, highball-db#1541)",
+      "cause": "not diagnosed",
+      "fix": "none known"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null,
+  "nativeMac": {
+    "available": true,
+    "where": "Steam"
+  }
+}

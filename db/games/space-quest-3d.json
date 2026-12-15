@@ -1,0 +1,13 @@
+{
+  "id": "space-quest-3d",
+  "title": "Space Quest 3D",
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by Tsandizzle (highball-db#1513, 2026-11-28), Apple M1, macOS 27.2.1, Highball 0.10.29, engine x64-sikarugir10.0_6-r30, DXMT, rated 5 of 5 after 2 minutes: named SpaceQuest3D with no Steam id, taken to be TurboChimp's fan remake of Space Quest III from itch.io, with the steam recipe in the environment. A 2 minute session, so it covers the start only. Not verified by the maintainer.",
+  "notes": "TurboChimp's free fan remake of Sierra's Space Quest III in 3D with voice acting, made in Unity and released on itch.io in 2023, by press reports (not checked here). Reported perfect on a base M1 with DXMT on the default engine r30 in a 2 minute session.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

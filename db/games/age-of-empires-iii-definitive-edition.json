@@ -1,0 +1,30 @@
+{
+  "id": "age-of-empires-iii-definitive-edition",
+  "title": "Age of Empires III: Definitive Edition",
+  "steam_appid": 933110,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by ferdanielcortes-glitch (highball#820, 2026-11-28), Apple M2 Pro 16 GB, macOS 27.2.1, Highball 0.10.29, engine x64-crossover26.3-r35, game version 100.19.18806.0: DXMT runs smoothly but clips some UI and text, DXVK draws the UI but stutters and freezes until a force quit, D3DMetal draws the UI and runs smoothly. On every mode the sound lags about 120 seconds behind and the music loops. mattpilott (highball#836, 2026-12-01), Apple M4, macOS 27.3, engine x64-crossover26.3-r35, D3DMetal: works, the sound repeats and lags less than in highball#820. Not verified by the maintainer.",
+  "notes": "Two reports on the Wine 11 engine r35. D3DMetal is the mode both players settled on. The sound lag is open.",
+  "knownIssues": [
+    {
+      "symptom": "Sound lags about 120 seconds behind, the music loops and effects arrive late or not at all, on DXMT and D3DMetal (M2 Pro and M4, Wine 11 r35, highball#820, #836)",
+      "cause": "not diagnosed. The reporter of highball#820 saw the same lag outside Highball with D3DMetal",
+      "fix": "none known yet. Turning msync off, changing the sample rate and switching outputs did not help"
+    },
+    {
+      "symptom": "Some UI elements and text are clipped or drawn wrong on DXMT (M2 Pro, Wine 11 r35, highball#820)",
+      "cause": "not diagnosed",
+      "fix": "D3DMetal draws the UI right, by the reporter"
+    },
+    {
+      "symptom": "Heavy stutter and freezes on DXVK that need a force quit (M2 Pro, Wine 11 r35, highball#820)",
+      "cause": "not diagnosed",
+      "fix": "use D3DMetal"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

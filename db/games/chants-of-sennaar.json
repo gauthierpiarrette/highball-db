@@ -1,0 +1,14 @@
+{
+  "id": "chants-of-sennaar",
+  "title": "Chants of Sennaar",
+  "steam_appid": 1931770,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by orel-cell (highball-db#1582, 2026-12-02), Apple M4, macOS 27.3, Highball 0.10.29, engine x64-sikarugir10.0_6-r30, DXVK, rated 5 of 5 after 730 minutes: with the Steam id given, the steam recipe and the portal-2 recipe from another game. Not verified by the maintainer.",
+  "notes": "Rundisc's 2023 puzzle adventure about deciphering languages, published by Focus Entertainment. Reported perfect on a base M4 with macOS 27.3 and DXVK on the default engine r30 over 730 minutes.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

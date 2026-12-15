@@ -1,0 +1,20 @@
+{
+  "id": "lego-star-wars-the-complete-saga",
+  "title": "LEGO Star Wars: The Complete Saga",
+  "steam_appid": 32440,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by enslashdee (highball-db#1602, 2026-12-03), Apple M3, macOS 27.3, Highball 0.10.29, engine x64-sikarugir10.0_6-r30, DXMT, rated 4 of 5 after 11 minutes: with the Steam id given and the steam recipe. It had issues until the player turned on Emulate display mode changes, then worked fine, maybe a little slow compared to native in the player's words. Not verified by the maintainer.",
+  "notes": "Traveller's Tales' 2009 PC release covering all six Star Wars films, a Direct3D 9 game by its store page. Reported playable on a base M3 with DXMT on the default engine r30 over 11 minutes, with Emulate display mode changes on.",
+  "knownIssues": [
+    {
+      "symptom": "Doesn't work properly until Emulate display mode changes is on, the issues not described (M3, DXMT, Wine 10 r30, highball-db#1602)",
+      "cause": "not diagnosed",
+      "fix": "turn on Emulate display mode changes, by the player"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

@@ -1,0 +1,20 @@
+{
+  "id": "007-first-light",
+  "title": "007 First Light",
+  "steam_appid": 3768760,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by d1ngd0ng (highball-db#1728, 2026-12-09), Apple M4 Pro, macOS 27.2.1, Highball 0.10.29, engine x64-crossover26.3-r34, D3DMetal by the report (the environment's mode is DXMT), rated 4 of 5 after 100 minutes: with the Steam id given, Windows scaling at 120 dpi and the steam and vcrun2022 recipes. 26 to low 30s fps on Medium in dense areas with many people (Aleph Market) at 1900x1200, 35 to 45 in less demanding places, mostly Medium settings with FSR on Quality, an average frame time of 35 ms. Not verified by the maintainer.",
+  "notes": "IO Interactive's James Bond origin story action game, out in May 2026. Reported playable on an M4 Pro over 100 minutes on the Wine 11 engine r34, D3DMetal by the report in an environment set to DXMT, at 26 to 45 fps on mostly Medium settings with FSR on Quality at 1900x1200.",
+  "knownIssues": [
+    {
+      "symptom": "26 to low 30s fps in dense areas such as Aleph Market on mostly Medium settings with FSR on Quality at 1900x1200 (M4 Pro, D3DMetal, Wine 11 r34, highball-db#1728)",
+      "cause": "not measured here",
+      "fix": "none known"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

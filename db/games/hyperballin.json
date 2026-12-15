@@ -5,8 +5,8 @@
   "status": "community",
   "renderer": null,
   "anticheat": null,
-  "provenance": "Reported by boglr (highball-db#561, 2026-10-19), Apple M2 Pro, macOS 26.5.2, Highball 0.10.15, engine x64-sikarugir10.0_6-r26 with DXMT, msync and Windows 10, rated 5 of 5 after 14 minutes through Highball. A 3D platformer from an independent team, not on Steam yet (https://hyperballin.pages.dev/), reported under its project name project_garden. Not verified by the maintainer.",
-  "notes": "Reported perfect on DXMT with the default engine. Not on Steam yet, so it is added to an environment by hand.",
+  "provenance": "Reported by boglr (highball-db#561, 2026-10-19), Apple M2 Pro, macOS 26.5.2, Highball 0.10.15, engine x64-sikarugir10.0_6-r26 with DXMT, msync and Windows 10, rated 5 of 5 after 14 minutes through Highball. A 3D platformer from an independent team, not on Steam yet (https://hyperballin.pages.dev/), reported under its project name project_garden. Not verified by the maintainer. Issou338 (highball-db#1709, 2026-12-08), Apple M2, macOS 26.6.2, Highball given as the latest, DXMT, rated 5 of 5, with no engine, environment or session given. The player closed the report.",
+  "notes": "Reported perfect on DXMT with the default engine. Not on Steam yet, so it is added to an environment by hand. A base M2 on macOS 26.6.2 rated it perfect with DXMT too (highball-db#1709).",
   "knownIssues": [],
   "launchArgs": null,
   "lastVerified": null

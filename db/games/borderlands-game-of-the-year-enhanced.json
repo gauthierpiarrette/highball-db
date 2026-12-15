@@ -1,0 +1,20 @@
+{
+  "id": "borderlands-game-of-the-year-enhanced",
+  "title": "Borderlands Game of the Year Enhanced",
+  "steam_appid": 729040,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by valdroff (highball-db#1745, 2026-12-10), an Apple M3 iMac (2023), macOS 27.2.1, Highball 0.10.30, the Wine 11 engines x64-crossover26.3-r34 and r35, every graphics mode tried, rated 1 of 5: the game doesn't start, so quickly that Highball doesn't offer a report after it. The launch log in the report (r34, DXMT) ends with an unhandled System.NullReferenceException in the game's launcher, a WPF program running on Wine Mono, thrown from DirectWrite's CreateCustomFontCollection while WPF loads a font family from a folder. Not verified by the maintainer.",
+  "notes": "The remaster of Gearbox's 2009 shooter looter, republished by 2K, a DirectX 11 game by its store page. Reported not starting on a base M3 on the Wine 11 engines r34 and r35, its launcher crashing on Wine Mono.",
+  "knownIssues": [
+    {
+      "symptom": "The game doesn't start: its launcher, a WPF program, crashes at once with a NullReferenceException from DirectWrite's CreateCustomFontCollection (M3, Wine 11 r34 and r35, every graphics mode, highball-db#1745)",
+      "cause": "not diagnosed. The launcher runs on Wine Mono, Wine's stand in for .NET, and its WPF fails loading a font collection from a folder",
+      "fix": "none confirmed. Untested: .NET Framework 4.8 from the environment's Windows components, so the launcher runs on the real .NET"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

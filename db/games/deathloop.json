@@ -1,0 +1,25 @@
+{
+  "id": "deathloop",
+  "title": "DEATHLOOP",
+  "steam_appid": 1252330,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by kunalchandan (highball-db#1535, 2026-11-29), Apple M5 Pro, macOS 26.7.1, Highball 0.10.29, engine x64-sikarugir10.0_6-r30, D3DMetal by the report (the environment's mode is DXMT), rated 4 of 5 after 85 minutes: with the steam recipe and no Steam id. Some mild rendering issues with the water. Not verified by the maintainer. mrlowa (highball-db#1546, 2026-11-29), Apple M4 Max, macOS 26.6.2, Highball 0.10.29, engine x64-sikarugir10.0_6-r30, D3DMetal, rated 4 of 5 after 66 minutes: with the steam and vcrun2022 recipes, Retina pixels at 100%, AVX advertised and a 60 fps cap, no Steam id. Surprisingly low performance in the player's words, every setting on Low with FSR on Quality, and frame drops in combat. mrlowa (highball-db#1600, 2026-12-02), Apple M4 Max, macOS 27.2.1, Highball 0.10.29, engine x64-sikarugir10.0_6-r30, D3DMetal, rated 5 of 5 after 96 minutes: the same player as highball-db#1546, with the steam and vcrun2022 recipes, Retina pixels at 100%, AVX advertised and no Steam id. With DLSS (MetalFX) turned on in Highball's settings and the cap raised to 120 fps, performance got a lot better in the player's words. The same player sent the same result the next day from a 37 minute session on the Wine 10 engine r31 with the Metal HUD on (highball-db#1605).",
+  "notes": "Arkane Lyon's 2021 time loop shooter, published by Bethesda. Reported playable on the default engine r30 by an M5 Pro over 85 minutes, D3DMetal by the report, with mild rendering issues on water, and by an M4 Max with D3DMetal over 66 minutes, with low performance on Low settings and frame drops in combat (highball-db#1546). The same M4 Max player then rated it perfect over 96 minutes with DLSS (MetalFX) on and a 120 fps cap, which made performance a lot better (highball-db#1600, #1605).",
+  "knownIssues": [
+    {
+      "symptom": "Mild rendering issues on water (M5 Pro, D3DMetal by the report, Wine 10 r30, highball-db#1535)",
+      "cause": "not diagnosed",
+      "fix": "none known"
+    },
+    {
+      "symptom": "Low performance with every setting on Low and FSR on Quality, and frame drops in combat (M4 Max, D3DMetal, Wine 10 r30, highball-db#1546)",
+      "cause": "not diagnosed",
+      "fix": "turning DLSS (MetalFX) on in the environment's graphics settings and capping at 120 fps made it a lot better for the same player, who then rated it perfect over 96 minutes (highball-db#1600)"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

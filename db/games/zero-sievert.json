@@ -5,9 +5,15 @@
   "status": "community",
   "renderer": "d3dmetal",
   "anticheat": null,
-  "provenance": "Reported by xcagricolak (highball-db#218, 2026-09-26), Apple M3, macOS 27.0, Highball 0.9.35, engine x64-sikarugir10.0_6-r7, D3DMetal, rated 5 of 5 after 3 minutes. Not verified by the maintainer.",
-  "notes": "Reported perfect on D3DMetal after a short session on an M3 with the steam recipe. No frame rate was given and nothing was measured here.",
-  "knownIssues": [],
+  "provenance": "Reported by xcagricolak (highball-db#218, 2026-09-26), Apple M3, macOS 27.0, Highball 0.9.35, engine x64-sikarugir10.0_6-r7, D3DMetal, rated 5 of 5 after 3 minutes. Not verified by the maintainer. UPBoss111 (highball-db#1620, 2026-12-04), Apple M5, macOS 26.6, engine not stated, DXMT, rated 4 of 5: the form's game field says Steam, with the Steam id given, the engine, Highball version and environment not stated. It runs with no problems from Steam, averaging 59 fps with lows of 58 over a 15 minute game at the makeshift camp. Going fullscreen on a second monitor turns everything white.",
+  "notes": "Reported perfect on D3DMetal after a short session on an M3 with the steam recipe. No frame rate was given and nothing was measured here. A base M5 rated it playable with DXMT at about 59 fps over a 15 minute game, the picture turning white in fullscreen on a second monitor (highball-db#1620).",
+  "knownIssues": [
+    {
+      "symptom": "Going fullscreen on a second monitor turns everything white (M5, DXMT, engine not stated, highball-db#1620)",
+      "cause": "not diagnosed",
+      "fix": "none known"
+    }
+  ],
   "launchArgs": null,
   "lastVerified": null
 }
