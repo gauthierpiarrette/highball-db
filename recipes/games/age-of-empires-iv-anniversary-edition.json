@@ -7,6 +7,7 @@
     "steam"
   ],
   "renderer": "d3dmetal",
+  "engine": "x64-crossover26.3-aoe4-gptk4-r8",
   "steps": [
     {
       "type": "environment",
@@ -15,7 +16,7 @@
     },
     {
       "type": "note",
-      "text": "Requires an AoE IV-capable Wine 11 engine with its shared x87sidecar, Apple Silicon and macOS 26 or later. Launch with Play in Highball. If a graphics driver warning appears, click OK to continue."
+      "text": "Requires Apple silicon, Rosetta and macOS 27 or later. Install the AoE IV r8 engine with GPTK 4.0 beta 3 and select it under Environment settings → Advanced → Engine. Launch the game with Play in Highball. Download the engine manifest from https://github.com/himbeles/highball-engine-aoe4/releases/download/aoe4-r8/aoe4-engine-r8-gptk4.json"
     }
   ]
 }
