@@ -1,0 +1,14 @@
+{
+  "id": "a-castle-full-of-cats",
+  "title": "A Castle Full of Cats",
+  "steam_appid": 2070550,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by kelukelu (highball-db#1768, 2026-12-12), Apple M4, macOS 27.2.1, Highball 0.10.31, engine x64-crossover26.3-r35, DXMT, rated 5 of 5 after 43 minutes: with the Steam id given and the steam and vcrun2022 recipes. Not verified by the maintainer.",
+  "notes": "Devcats' 2022 hidden object game about finding cursed cats in a castle. Its store page asks for OpenGL 3.3, so the graphics mode most likely doesn't apply (not checked). Reported perfect on a base M4 on the Wine 11 engine r35 over 43 minutes.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

@@ -5,8 +5,8 @@
   "status": "community",
   "renderer": null,
   "anticheat": null,
-  "provenance": "Reported by greph123 (highball-db#78, 2026-09-16 to 2026-09-18): Apple M2 MacBook Air with 8 GB, macOS 26.6.2, engine x64-sikarugir10.0_6-r3, Highball 0.9.19. First rated 2, laggy on Wine's Direct3D and frozen at campaign load on DXVK; the cause was the many workshop add-ons loading, and with those off the game ran flawlessly at maximum settings at 1280x820. Mode of the clean run not stated. Not run here. Also reported by theeirdna-commits (highball-db#818 and #820, 2026-10-30), Apple M1, macOS 15.7.7, Highball 0.10.22, engine x64-crossover26.3-r27 (Wine 11), the game on DXMT in an environment set to DXVK, 60 fps cap: 4 of 5 after 4 minutes with dips in big hordes, then 5 of 5 after 49 minutes. theeirdna-commits (highball-db#1049, 2026-11-07), Apple M1, macOS 15.7.7, Highball 0.10.26, engine x64-crossover26.3-r31, DXMT by the report (the environment's mode is DXVK), rated 5 of 5 after 3 minutes: a 3 minute session, the same player as #818 and #820, now on r31 with a 60 fps cap.",
-  "notes": "Runs well on an M2 Air once workshop add-ons are not loaded automatically; with them the campaign froze at load on DXVK and crawled on Wine's Direct3D. The mode of the clean run is not recorded yet. A Source game, so DXVK is the expected mode. On an M1 with the Wine 11 engine and DXMT it played 49 minutes without trouble, with small dips when big hordes come.",
+  "provenance": "Reported by greph123 (highball-db#78, 2026-09-16 to 2026-09-18): Apple M2 MacBook Air with 8 GB, macOS 26.6.2, engine x64-sikarugir10.0_6-r3, Highball 0.9.19. First rated 2, laggy on Wine's Direct3D and frozen at campaign load on DXVK; the cause was the many workshop add-ons loading, and with those off the game ran flawlessly at maximum settings at 1280x820. Mode of the clean run not stated. Not run here. Also reported by theeirdna-commits (highball-db#818 and #820, 2026-10-30), Apple M1, macOS 15.7.7, Highball 0.10.22, engine x64-crossover26.3-r27 (Wine 11), the game on DXMT in an environment set to DXVK, 60 fps cap: 4 of 5 after 4 minutes with dips in big hordes, then 5 of 5 after 49 minutes. theeirdna-commits (highball-db#1049, 2026-11-07), Apple M1, macOS 15.7.7, Highball 0.10.26, engine x64-crossover26.3-r31, DXMT by the report (the environment's mode is DXVK), rated 5 of 5 after 3 minutes: a 3 minute session, the same player as #818 and #820, now on r31 with a 60 fps cap. mascarpon (highball-db#1824, 2026-12-15), Apple M4, macOS 27.2.1, Highball 0.10.31, engine x64-crossover26.3-r35, DXVK by the report (the environment's mode is DXMT), rated 4 of 5 after 1 minute: with the Steam id given, a 60 fps cap and the steam and vcrun2022 recipes. A one minute session by the report, while the notes speak of playing locally and online, which worked well. Some sound problems, at times needing a change in the options to bring the sound back.",
+  "notes": "Runs well on an M2 Air once workshop add-ons are not loaded automatically; with them the campaign froze at load on DXVK and crawled on Wine's Direct3D. The mode of the clean run is not recorded yet. A Source game, so DXVK is the expected mode. On an M1 with the Wine 11 engine and DXMT it played 49 minutes without trouble, with small dips when big hordes come. A base M4 rated it playable on the Wine 11 engine r35, DXVK by the report in an environment set to DXMT, locally and online, with sound that at times needs an options change to come back (highball-db#1824).",
   "knownIssues": [
     {
       "symptom": "Campaign freezes as it loads on DXVK, or runs at very low fps on Wine's Direct3D",
@@ -17,6 +17,11 @@
       "symptom": "Freezes during a match, the log shows 'out of realized font handles' (M5, default engine r28, highball#525)",
       "cause": "the default Wine 10 engine allows 256 realized fonts and the game runs past that, as Portal 2 and Counter-Strike Source do. Started from the Steam window it also inherits sync off",
       "fix": "start it with Play in Highball, and if it still freezes move the environment to a Wine 11 engine (limit 5000)"
+    },
+    {
+      "symptom": "The sound sometimes fails until an audio option is changed in the game (M4, Wine 11 r35, DXVK by the report, highball-db#1824)",
+      "cause": "not diagnosed",
+      "fix": "changing an audio option in the game's settings brings it back, for the reporter"
     }
   ],
   "launchArgs": null,

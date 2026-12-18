@@ -5,8 +5,8 @@
   "status": "community",
   "renderer": "dxmt",
   "anticheat": null,
-  "provenance": "Reported by santonow (highball-db#444, 2026-10-10), Apple M1 Pro, macOS 27.0, Highball 0.10.10, engine x64-sikarugir10.0_6-r21, DXMT, rated 5 of 5 after 2 minutes. Not verified by the maintainer. Second run by the same player (highball-db#454, 2026-10-11), DXMT, msync, rated 5 of 5 after 71 minutes.",
-  "notes": "Reported perfect on DXMT, the default mode, on an M1 Pro, over a 71-minute session after a first short one.",
+  "provenance": "Reported by santonow (highball-db#444, 2026-10-10), Apple M1 Pro, macOS 27.0, Highball 0.10.10, engine x64-sikarugir10.0_6-r21, DXMT, rated 5 of 5 after 2 minutes. Not verified by the maintainer. Second run by the same player (highball-db#454, 2026-10-11), DXMT, msync, rated 5 of 5 after 71 minutes. Sintekoz (highball-db#1784, 2026-12-13), Apple M4 Pro, macOS 27.2.1, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, DXMT, rated 5 of 5 after 30 minutes: with the Steam id given and the steam and vcrun2022 recipes.",
+  "notes": "Reported perfect on DXMT, the default mode, on an M1 Pro, over a 71-minute session after a first short one. An M4 Pro rated it perfect over 30 minutes with DXMT on the default engine r30 (highball-db#1784).",
   "knownIssues": [],
   "launchArgs": null,
   "lastVerified": null

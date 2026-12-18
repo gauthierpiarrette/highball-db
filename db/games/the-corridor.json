@@ -1,0 +1,30 @@
+{
+  "id": "the-corridor",
+  "title": "THE CORRIDOR",
+  "steam_appid": 1347030,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by Swiss-Mac-User (highball-db#1812, 2026-12-14), Apple M5 Pro, macOS 27.3, Highball 0.10.31, engine x64-crossover26.3-r35, DXMT by the report (the environment's mode is DXVK), rated 5 of 5 after 5 minutes: with the Steam id given, sync off and the steam, battle-net and vcrun2022 recipes. It must run with DXMT: with DXVK it shows only a black screen with no sound, not a trick of the game, in the player's words. Steam froze after every six to eight quits of the game, which quitting is part of, and had to be stopped before the game would start again from Steam. The window and mouse don't register as activity, so the Mac's screen saver starts during play (highball#916). Not verified by the maintainer.",
+  "notes": "Thomas Mackinnon's 20 to 30 minute experience about the relationship between player and game, out on Steam in 2020. Reported perfect on an M5 Pro on the Wine 11 engine r35 with DXMT, the default mode, after DXVK gave only a black screen with no sound.",
+  "knownIssues": [
+    {
+      "symptom": "Only a black screen with no sound in DXVK mode (M5 Pro, Wine 11 r35, highball-db#1812)",
+      "cause": "not diagnosed",
+      "fix": "the DXMT mode, Highball's default"
+    },
+    {
+      "symptom": "Steam freezes after the game has been quit six to eight times, and the game won't start again from Steam (M5 Pro, Wine 11 r35, highball-db#1812)",
+      "cause": "not diagnosed",
+      "fix": "stop Steam, then start the game again, for the reporter"
+    },
+    {
+      "symptom": "The Mac's screen saver or sleep starts during play (M5 Pro, highball#916)",
+      "cause": "macOS doesn't count the game as activity while the player is still, by the report in highball#916",
+      "fix": "none in Highball yet (highball#916)"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

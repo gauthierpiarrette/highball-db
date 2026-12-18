@@ -1,0 +1,14 @@
+{
+  "id": "burglin-gnomes",
+  "title": "Burglin' Gnomes",
+  "steam_appid": 3844970,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by zaraza04 (highball-db#1771, 2026-12-12), Apple A18 Pro, macOS 27.2.1, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, DXMT, rated 5 of 5 after 107 minutes: with the Steam id given and the steam and vcrun2022 recipes. Almost two hours in a closed lobby with friends at a stable 60 fps at 1408x800 with every graphics setting on low, as anything higher brought micro stutters, most likely the chip reaching its power limit in the player's view. Not verified by the maintainer.",
+  "notes": "Fobri's online co-op game about breaking into houses as a tiny gnome, out on Steam in June 2026. Reported perfect on an A18 Pro (MacBook Neo) with DXMT on the default engine r30 over 107 minutes with friends, at a stable 60 fps at 1408x800 on low settings.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

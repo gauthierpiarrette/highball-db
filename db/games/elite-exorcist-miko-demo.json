@@ -1,0 +1,20 @@
+{
+  "id": "elite-exorcist-miko-demo",
+  "title": "Elite Exorcist Miko Demo",
+  "steam_appid": 3042130,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by udance4ever (highball-db#1819, 2026-12-15), Apple M1, macOS 27.2.1, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, D3DMetal, rated 4 of 5 after 3 minutes: with the Steam id given, the Metal HUD on, DXVK async shader compilation on, AVX advertised and the steam, corefonts, dotnet48, vcrun2022 and xact recipes, beside the bloody-spell recipe from another game. The report reads that fullscreen needs Emulate display mode changes, with a screenshot of the game drawn in the middle quarter of a black 1080p screen, the Metal HUD reading about 60 fps. Not verified by the maintainer.",
+  "notes": "The free demo of tian nya's bullet hell shoot 'em up with hololive's Sakura Miko, published by holo Indie in 2024, a DirectX 11 game by its store page. Reported playable on a base M1 with D3DMetal on the default engine r30 in a 3 minute session, at about 60 fps, fullscreen needing Emulate display mode changes.",
+  "knownIssues": [
+    {
+      "symptom": "In fullscreen the game draws small, in the middle of a black screen (M1, D3DMetal, Wine 10 r30, highball-db#1819)",
+      "cause": "not diagnosed",
+      "fix": "Emulate display mode changes on the game's page in Highball, under Advanced, as the report reads"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

@@ -5,8 +5,8 @@
   "status": "community",
   "renderer": null,
   "anticheat": null,
-  "provenance": "Reported by im-theslimeguy (highball-db#684, 2026-10-25), Apple A18 Pro, macOS 27.2, Highball 0.10.22, engine x64-sikarugir10.0_6-r28, D3DMetal environment, msync, vcrun2022, rated 2 of 5 after a 6-minute session: Chapter 1 perfect, Chapter 2 and Chapter 3 not playable, Chapters 4 and 5 not tried. Not verified by the maintainer.",
-  "notes": "Chapter 1 reported perfect on an Apple A18 Pro with Apple's DirectX 12 support on the default engine. In the same setup Chapter 2 draws only red outlines of its models, and Chapter 3 shows a blank screen with the game's cursor once a new game starts, while its intro sound, menu and settings work. Chapters 4 and 5 not tried. Nothing was measured here.",
+  "provenance": "Reported by im-theslimeguy (highball-db#684, 2026-10-25), Apple A18 Pro, macOS 27.2, Highball 0.10.22, engine x64-sikarugir10.0_6-r28, D3DMetal environment, msync, vcrun2022, rated 2 of 5 after a 6-minute session: Chapter 1 perfect, Chapter 2 and Chapter 3 not playable, Chapters 4 and 5 not tried. Not verified by the maintainer. spvi-xo (highball-db#1828, 2026-12-16), Apple A18 Pro, macOS 27.3, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, DXMT, rated 4 of 5 after 14 minutes: with the Steam id given and the steam and vcrun2022 recipes. It ran pretty well on the A18 Pro with occasional frame drops, but the in-game resolution couldn't be changed. The chapter isn't stated.",
+  "notes": "Chapter 1 reported perfect on an Apple A18 Pro with Apple's DirectX 12 support on the default engine. In the same setup Chapter 2 draws only red outlines of its models, and Chapter 3 shows a blank screen with the game's cursor once a new game starts, while its intro sound, menu and settings work. Chapters 4 and 5 not tried. Nothing was measured here. An A18 Pro (MacBook Neo) rated it playable over 14 minutes with DXMT on the default engine r30, with occasional frame drops and an in-game resolution that couldn't be changed (highball-db#1828).",
   "knownIssues": [
     {
       "symptom": "Chapter 2 draws only red outlines of its models",
@@ -16,6 +16,11 @@
     {
       "symptom": "Chapter 3 shows a blank screen with the game's cursor after starting a new game, while sound and menus work",
       "cause": "not diagnosed (seen with Apple's DirectX 12 support on the default engine)",
+      "fix": "none known"
+    },
+    {
+      "symptom": "The in-game resolution can't be changed (A18 Pro, DXMT, Wine 10 r30, highball-db#1828)",
+      "cause": "not diagnosed",
       "fix": "none known"
     }
   ],

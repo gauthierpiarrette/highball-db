@@ -1,0 +1,14 @@
+{
+  "id": "prototype",
+  "title": "Prototype™",
+  "steam_appid": 10150,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by myfallensaint (highball-db#1852, 2026-12-18), Apple M3, macOS 27.3, Highball 0.10.31, engine x64-crossover26.3-r35, DXVK by the report (the environment's mode is DXMT), rated 3 of 5 after 2 minutes: named prototypef, the name of the game's exe, with no Steam id, with Windows 11 as the Windows version, DLSS (MetalFX) on, Retina pixels at 100%, AVX advertised and the vcrun2022, d3dx9 and physx recipes, the copy not stated, taken to be Prototype (10150). The workarounds not described. Not verified by the maintainer.",
+  "notes": "Radical Entertainment's 2009 open world action game, published by Activision, a DirectX 9 game by its store page. Reported playable with workarounds on a base M3 on the Wine 11 engine r35, DXVK by the report in an environment set to DXMT, in a 2 minute session, the workarounds not described.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

@@ -1,0 +1,14 @@
+{
+  "id": "islets",
+  "title": "Islets",
+  "steam_appid": 1669420,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by buraksh (highball-db#1858, 2026-12-18), Apple M1 Max, macOS 27.2.1, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, DXMT, rated 5 of 5 after 191 minutes: with the Steam id given, a 60 fps cap and the steam, vcrun2022 and controller-sdl recipes. Not verified by the maintainer.",
+  "notes": "Kyle Thompson's 2022 metroidvania across floating islands, published by Armor Games Studios, a DirectX 9 game by its store page. Reported perfect on an M1 Max with DXMT on the default engine r30 over 191 minutes.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

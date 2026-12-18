@@ -1,0 +1,14 @@
+{
+  "id": "grapples-galore",
+  "title": "Grapples Galore",
+  "steam_appid": 2239140,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by henri3277 (highball-db#1773, 2026-12-12), Apple M1, macOS 26.2, Highball 0.10.31, engine x64-crossover26.3-r35, DXVK, rated 5 of 5 after 7 minutes: with the Steam id given, a 60 fps cap and the steam and vcrun2022 recipes. Not verified by the maintainer.",
+  "notes": "Zoteling's free online arena shooter with grappling hook movement, out on Steam in 2025. Reported perfect on a base M1 with DXVK on the Wine 11 engine r35 in a 7 minute session.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

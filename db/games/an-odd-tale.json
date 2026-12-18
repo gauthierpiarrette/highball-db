@@ -1,0 +1,20 @@
+{
+  "id": "an-odd-tale",
+  "title": "An Odd Tale",
+  "steam_appid": 1651850,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by Shanester120 (highball-db#1798, 2026-12-13), Apple M4, macOS 27.3, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, DXMT, rated 4 of 5 after 28 minutes: with the Steam id given and the steam, vcrun2022 and physx recipes, beside the counter-strike-2 recipe from another game, whose dxvk.conf lines are for csgo.exe only. Stutters and glitches, not described further. Not verified by the maintainer.",
+  "notes": "Change Studios' free open world action RPG, out on Steam in 2021. Reported playable on a base M4 with DXMT on the default engine r30 over 28 minutes, with stutters and glitches not described further.",
+  "knownIssues": [
+    {
+      "symptom": "Stutters and glitches, not described further (M4, DXMT, Wine 10 r30, highball-db#1798)",
+      "cause": "not diagnosed",
+      "fix": "none known"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

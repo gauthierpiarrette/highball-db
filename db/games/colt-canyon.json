@@ -1,0 +1,14 @@
+{
+  "id": "colt-canyon",
+  "title": "Colt Canyon",
+  "steam_appid": 940710,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by Swiss-Mac-User (highball-db#1822, 2026-12-15), Apple M5 Pro, macOS 27.3, Highball 0.10.31, engine x64-crossover26.3-r35, DXVK, rated 5 of 5 after 19 minutes: with the Steam id given, sync off and the steam, battle-net and vcrun2022 recipes. Not verified by the maintainer.",
+  "notes": "Retrific's 2020 pixel art roguelike shooter, published by Headup, a DirectX 11 game by its store page. Reported perfect on an M5 Pro with DXVK on the Wine 11 engine r35 over 19 minutes.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

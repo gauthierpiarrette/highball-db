@@ -1,0 +1,14 @@
+{
+  "id": "virtue-and-a-sledgehammer",
+  "title": "Virtue and a Sledgehammer",
+  "steam_appid": 3743260,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by deeseda (highball-db#1834, 2026-12-17), Apple M3 Pro, macOS 26.7.2, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, DXMT, rated 5 of 5 after 48 minutes: with the Steam id given and the steam and vcrun2022 recipes. Not verified by the maintainer.",
+  "notes": "Deconstructeam and Selkie Harbour's narrative exploration game about tearing down a hometown, published by Devolver Digital in October 2026, a DirectX 11 game by its store page. Reported perfect on an M3 Pro with DXMT on the default engine r30 over 48 minutes.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

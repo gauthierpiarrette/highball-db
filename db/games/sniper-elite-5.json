@@ -1,0 +1,31 @@
+{
+  "id": "sniper-elite-5",
+  "title": "Sniper Elite 5",
+  "steam_appid": 1029690,
+  "status": "community",
+  "renderer": "d3dmetal",
+  "anticheat": {
+    "names": [
+      "Easy Anti-Cheat"
+    ],
+    "macVerdict": "warning",
+    "note": "anti-cheat present. The game started with EasyAntiCheat left on (highball-db#1803), online play not reported"
+  },
+  "provenance": "Reported by okyvz (highball-db#1803, 2026-12-14), Apple M5, macOS 27.2.1, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, D3DMetal by the report (the environment's mode is DXMT), rated 4 of 5 after 5 minutes: with the Steam id given and the steam and vcrun2022 recipes. It works with D3DMetal through the game's DirectX 12 build (Sniper5_dx12.exe), chosen in the Rebellion launcher before pressing Play. The Vulkan build (Sniper5_vulkan.exe) crashes at start with 'Assertion failed ... vkGetDeviceQueue', MoltenVK answering vkCreateDevice with VK_ERROR_FEATURE_NOT_PRESENT for a Vulkan 1.2 feature (drawIndirectCount), and the default DXMT mode can't run the game, which has no DirectX 11 build. EasyAntiCheat was left on (UseEAC=1) and the game still started. The sound goes away after an alt-tab. Not verified by the maintainer.",
+  "notes": "Rebellion's 2022 sniper game set in 1944 France, with Denuvo Anti-tamper by its store page. DirectX 12 or Vulkan only, so the page asks for D3DMetal: DXMT has no Direct3D 12, by the report. Reported playable on a base M5 with D3DMetal on the default engine r30 in a 5 minute session, with the DirectX 12 option picked in the Rebellion launcher and the sound lost after an alt-tab.",
+  "knownIssues": [
+    {
+      "symptom": "The Vulkan build (Sniper5_vulkan.exe) crashes at start with 'Assertion failed ... vkGetDeviceQueue' (M5, Wine 10 r30, highball-db#1803)",
+      "cause": "MoltenVK answers vkCreateDevice with VK_ERROR_FEATURE_NOT_PRESENT for drawIndirectCount, a Vulkan 1.2 feature the game asks for, by the log quoted in the report",
+      "fix": "pick the DirectX 12 option in the Rebellion launcher before pressing Play, with the D3DMetal mode"
+    },
+    {
+      "symptom": "The sound goes away after an alt-tab (M5, D3DMetal, Wine 10 r30, highball-db#1803)",
+      "cause": "not diagnosed",
+      "fix": "none known"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

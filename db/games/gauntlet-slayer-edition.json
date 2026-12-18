@@ -1,0 +1,14 @@
+{
+  "id": "gauntlet-slayer-edition",
+  "title": "Gauntlet™ Slayer Edition",
+  "steam_appid": 258970,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by darkarena1 (highball-db#1778, 2026-12-13), Apple M1 Max, macOS 27.2.1, Highball 0.10.31, engine x64-crossover26.3-r32, D3DMetal, rated 5 of 5 after 26 minutes: named Gauntlet Slayer Edition with no Steam id, with DLSS (MetalFX) on and the steam and vcrun2022 recipes, taken to be the Steam release (258970). Not verified by the maintainer. darkarena1 (highball-db#1795, 2026-12-13), Apple M1 Max, macOS 27.2.1, Highball 0.10.31, engine x64-crossover26.3-r33, D3DMetal, rated 5 of 5 after 8 minutes: named Gauntlet Slayer Edition with no Steam id, with DLSS (MetalFX) on and the steam and vcrun2022 recipes: the same player and Mac as highball-db#1778, on the next engine revision.",
+  "notes": "Arrowhead Game Studios' 2014 four player co-op dungeon game, published by WB Games, a DirectX 10 game by its store page. Reported perfect on an M1 Max with D3DMetal on the Wine 11 engines r32 and r33, over 26 and 8 minutes (highball-db#1778, #1795).",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

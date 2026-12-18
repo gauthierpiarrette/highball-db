@@ -1,0 +1,14 @@
+{
+  "id": "bloodstained-ritual-of-the-night",
+  "title": "Bloodstained: Ritual of the Night",
+  "steam_appid": 692850,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by durvasdg2 (highball-db#1792, 2026-12-13), Apple M5, macOS 27.2.1, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, DXMT, rated 5 of 5 after 2 minutes: with the Steam id given and the steam and vcrun2022 recipes. Not verified by the maintainer.",
+  "notes": "ArtPlay's 2019 side scrolling action RPG by Koji Igarashi, published by 505 Games. Reported perfect on a base M5 with DXMT on the default engine r30 in a 2 minute session.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

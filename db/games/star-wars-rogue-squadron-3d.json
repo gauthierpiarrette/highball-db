@@ -5,13 +5,13 @@
   "status": "community",
   "renderer": null,
   "anticheat": null,
-  "provenance": "Reported by valdroff (highball-db#1752, 2026-12-11), an Apple M3 iMac (2023), macOS 27.2.1, the Wine 11 engine x64-crossover26.3-r35, DXMT, rated 1 of 5: the game shows its first settings window, then the screen goes black and a dialog says 'Could not initialize HAL.' (the player's screenshot). The launch log in the report is of another game, its command line ending in -applaunch 215510 (Rocketbirds: Hardboiled Chicken). Not verified by the maintainer.",
+  "provenance": "Reported by valdroff (highball-db#1752, 2026-12-11), an Apple M3 iMac (2023), macOS 27.2.1, the Wine 11 engine x64-crossover26.3-r35, DXMT, rated 1 of 5: the game shows its first settings window, then the screen goes black and a dialog says 'Could not initialize HAL.' (the player's screenshot). The launch log in the report is of another game, its command line ending in -applaunch 215510 (Rocketbirds: Hardboiled Chicken). Not verified by the maintainer. valdroff sent the log of a Rogue Squadron launch on 2026-12-13, with Wine's own Direct3D on the Wine 11 engine r35: it shows no Direct3D error and ends with Wine refusing a display mode change (NtUserChangeDisplaySettings on DISPLAY1 returned -2, DISP_CHANGE_BADMODE).",
   "notes": "Factor 5's 1998 flight action game, released on Steam in 2016, whose store page asks for a DirectX 7 graphics card. Reported not starting on a base M3 on the Wine 11 engine r35, stopping at 'Could not initialize HAL.'",
   "knownIssues": [
     {
       "symptom": "After the first settings window the screen goes black and the game stops with 'Could not initialize HAL.' (M3, Wine 11 r35, highball-db#1752)",
-      "cause": "not diagnosed. The message is the game's own when Direct3D gives it no hardware device. A Direct3D 7 game runs on Wine's own Direct3D in Highball's modes. No log of this game's launch yet",
-      "fix": "none known"
+      "cause": "not diagnosed. The message is the game's own when Direct3D gives it no hardware device. The log of a launch with Wine's own Direct3D (Wine 11 r35) ends with Wine refusing a display mode change (DISP_CHANGE_BADMODE), most likely an old low resolution the display doesn't list, a guess",
+      "fix": "none confirmed. Untested: Emulate display mode changes on the game's page in Highball, under Advanced, which makes Wine list old low resolutions the display lacks"
     }
   ],
   "launchArgs": null,
