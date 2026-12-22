@@ -1,0 +1,14 @@
+{
+  "id": "raji-prologue",
+  "title": "Raji: Prologue",
+  "steam_appid": 1429740,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by LowkeyyAbhi (highball-db#1876, 2026-12-19), Apple M4, macOS 27.3, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, DXMT, rated 4 of 5 after 15 minutes: with the Steam id given and the steam and vcrun2022 recipes, named Raji: An Ancient Epic Prologue. Minor stutters on high settings at the highest resolution, playable at 50 to 60 fps. Not verified by the maintainer.",
+  "notes": "The free prologue of Nodding Heads Games' Raji: An Ancient Epic, an action adventure set in ancient India, out on Steam in 2020, a DirectX 11 game by its store page. Reported playable on a base M4 with DXMT on the default engine r30 over 15 minutes, at 50 to 60 fps on high settings at the highest resolution with minor stutters.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

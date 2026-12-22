@@ -1,0 +1,14 @@
+{
+  "id": "schedule-i-free-sample",
+  "title": "Schedule I: Free Sample",
+  "steam_appid": 3205720,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by nexu17 (highball-db#1920, 2026-12-21), Apple M5, macOS 27.3, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, D3DMetal by the report (the environment's mode is DXMT), rated 4 of 5 after 4 minutes: with the Steam id given, a 60 fps cap and the steam and vcrun2022 recipes. Minor issues not described. Not verified by the maintainer.",
+  "notes": "The free sample of TVGS' Schedule I, which has its own page, out on Steam in December 2024. Reported playable on a base M5 in a 4 minute session on the default engine r30, D3DMetal by the report in an environment set to DXMT, minor issues not described. An earlier player saw it crash on going in to play, with DXVK on engine r28 (highball#463, noted on the Schedule I page).",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

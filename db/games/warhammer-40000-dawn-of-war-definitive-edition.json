@@ -1,0 +1,14 @@
+{
+  "id": "warhammer-40000-dawn-of-war-definitive-edition",
+  "title": "Warhammer 40,000: Dawn of War - Definitive Edition",
+  "steam_appid": 3556750,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by nilan256 (highball-db#1864, 2026-12-18), Apple M4, macOS 26.5.1, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, DXMT, rated 5 of 5 after 186 minutes: with the Steam id given and the steam and vcrun2022 recipes. Not verified by the maintainer.",
+  "notes": "Relic Entertainment's 2025 remaster of the original Dawn of War with all its expansions, with improved visuals and camera and 64 bit support, a DirectX 9.0c game by its store page. Dawn of War IV has its own page. Reported perfect on a base M4 with DXMT on the default engine r30 over 186 minutes.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

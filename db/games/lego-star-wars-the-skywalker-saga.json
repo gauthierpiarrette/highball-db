@@ -5,9 +5,15 @@
   "status": "community",
   "renderer": "dxvk",
   "anticheat": null,
-  "provenance": "Reported by yanisgflann (highball-db#89, 2026-09-16), Apple M2, macOS 27, Highball 0.9.19, engine x64-sikarugir10.0_6-r3, DXVK, rated 4 of 5 (playable, minor issues) after 58 minutes. Not verified by the maintainer. MeiisamMahmoodii (highball-db#1292, 2026-11-17), Apple M5, macOS 27.2, Highball 0.10.26, engine x64-crossover26.3-r31, DXMT by the report (the environment's mode is D3DMetal), rated 5 of 5 after 33 minutes: the report gives no Steam id, taken to be the Steam release (920210). Windows 11, a 240 dpi scale, AVX advertised, the Metal HUD on.",
-  "notes": "Reported playable on DXVK over a one-hour session on an M2, with minor issues the reporter did not describe. No measurement here yet. Rated perfect on an M5 over 33 minutes on the Wine 11 engine r31, DXMT by the report in an environment in D3DMetal mode (highball-db#1292).",
-  "knownIssues": [],
+  "provenance": "Reported by yanisgflann (highball-db#89, 2026-09-16), Apple M2, macOS 27, Highball 0.9.19, engine x64-sikarugir10.0_6-r3, DXVK, rated 4 of 5 (playable, minor issues) after 58 minutes. Not verified by the maintainer. MeiisamMahmoodii (highball-db#1292, 2026-11-17), Apple M5, macOS 27.2, Highball 0.10.26, engine x64-crossover26.3-r31, DXMT by the report (the environment's mode is D3DMetal), rated 5 of 5 after 33 minutes: the report gives no Steam id, taken to be the Steam release (920210). Windows 11, a 240 dpi scale, AVX advertised, the Metal HUD on. lwkourchair (highball-db#1909, 2026-12-21), Apple M5 Pro, macOS 27.3, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, DXMT, rated 4 of 5 after 5 minutes: named LEGO Star Wars: The Skywalker Saga with no Steam id, with the steam recipe, beside the counter-strike-2 recipe from another game, taken to be the Steam release (920210), whose counter-strike-2 recipe's dxvk.conf lines are for csgo.exe only. Everything performs well, locked at 60 fps on maximum settings at 1440p, but some interface elements are cut off at the screen's edge, so the scaling isn't perfect. Only the first mission was played.",
+  "notes": "Reported playable on DXVK over a one-hour session on an M2, with minor issues the reporter did not describe. No measurement here yet. Rated perfect on an M5 over 33 minutes on the Wine 11 engine r31, DXMT by the report in an environment in D3DMetal mode (highball-db#1292). An M5 Pro rated it playable in a 5 minute session with DXMT on the default engine r30, locked at 60 fps on maximum settings at 1440p in the first mission, with some interface elements cut off at the screen's edge (highball-db#1909).",
+  "knownIssues": [
+    {
+      "symptom": "Some interface elements are cut off at the screen's edge (M5 Pro, DXMT, Wine 10 r30, highball-db#1909)",
+      "cause": "not diagnosed",
+      "fix": "none known"
+    }
+  ],
   "launchArgs": null,
   "lastVerified": null
 }

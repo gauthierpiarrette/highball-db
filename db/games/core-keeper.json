@@ -1,0 +1,30 @@
+{
+  "id": "core-keeper",
+  "title": "Core Keeper",
+  "steam_appid": 1621690,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by skabba (highball-db#1898, 2026-12-20), Apple M4, macOS 27.2.1, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, D3DMetal, rated 3 of 5 after 688 minutes: with the Steam id given and the steam and vcrun2022 recipes, the rating updated by the player to match the save failure. The game runs and plays fine, but nothing is ever written to disk: after 688 minutes the saves and worlds folders under AppData/LocalLow/Pugstorm/Core Keeper are empty, and Player.log has 2,711 lines of 'Write failed: Success' (-2147024896, which is 0x80070000, a failed write with error code 0) on the .pugbackup files of the worlds, the character saves, worldinfos, worldgenparams and prefs.json, so the game shows no error and the loss is silent. CrossOver users report the same, by the player. Turning Steam Cloud off for the game didn't help, a new world failed every save the same way. Online play fails too: in a world the game says the connection to the multiplayer backend was lost, Player.log showing PlayFab Party error 63 (failed to establish or maintain a connection), and single player goes on after the message. For a window, the launch options -screen-fullscreen 0 -screen-width 1600 -screen-height 900 work and Alt+Enter toggles. Not verified by the maintainer. skabba followed up the same day (2026-12-20), testing a copy of the environment on the Wine 11 engine x64-crossover26.3-r35 without the helper: saving works there (a new character and world saved, no 'Write failed' lines), but the Core is missing in every world, new and existing, with D3DMetal and with DXMT, and online play fails with the same error 63. The player withdrew an earlier suggestion of a recipe that pins the game to Wine 11, and suggests bringing the engine patches 0011 and 0016 to the Wine 10 engine instead.",
+  "notes": "Pugstorm's 2024 mining sandbox adventure for one to eight players, published by Fireshine Games. It plays on a base M4 with D3DMetal on the default engine r30, but no new world or character is ever saved there, so progress is lost on quit without an error (highball-db#1898). The Wine 11 engine r35 saves, but the Core is missing in every world there, so the player advises staying on the default engine with a save helper of their own (see the known issues). Online play fails on both engines with PlayFab Party error 63.",
+  "knownIssues": [
+    {
+      "symptom": "No new world or character is ever saved on the default engine r30: the first save of each file fails with 'Write failed: Success' (-2147024896) in Player.log, with no error shown, so progress is lost on quit (M4, D3DMetal, highball-db#1898)",
+      "cause": "traced by the player: the game deletes the .pugbackup file and moves its .pugtmp file into place (Pug.Platform.StandaloneFilesystem.Write in Pug.Other.dll), and on the Wine 10 engine a delete or move of a path that doesn't exist yet fails with error 0, which Unity's Mono doesn't take for a missing file, so it throws. Saving over an existing file works. The player points at Mono reading GetLastError from %gs:0x68, which the Wine 11 engines keep in step with Highball's engine patches 0011 and 0016 and the default Wine 10 engine doesn't, a fault the maintainer measured on both lines in September 2026 before the Wine 11 fix",
+      "fix": "the player's own: a helper running beside the game keeps an empty X.pugbackup beside every save file (prefs, ServerConfig, Admins, PlayerBans, saves, worlds, worldinfos, worldgenparams and the map parts) and renames a leftover X.pugtmp to X while X doesn't exist yet, after which the game's own replace path takes over. A new world and character then survived a restart with no 'Write failed' lines. The Wine 11 engine r35 saves without it, but loses the Core (below)"
+    },
+    {
+      "symptom": "The Core is missing in every world, new and existing, on the Wine 11 engine r35, with D3DMetal and with DXMT (M4, highball-db#1898)",
+      "cause": "not diagnosed. Missing with both graphics modes, so not the renderer, in the player's reading",
+      "fix": "none known. The player advises staying on the default engine, with the save helper above"
+    },
+    {
+      "symptom": "Online play fails: in a world the game says the connection to the multiplayer backend was lost, with PlayFab Party error 63 in Player.log, on the Wine 10 engine r30 and the Wine 11 engine r35 alike. Single player goes on after the message (M4, highball-db#1898)",
+      "cause": "not diagnosed. The PlayFab sign in works and joining the Party network fails with PARTY_STATE_CHANGE_RESULT_INTERNET_CONNECTIVITY_ERROR, by the player's log. Since Wine 11 fails the same way, not the save fault above",
+      "fix": "none known"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

@@ -4,8 +4,8 @@
   "steam_appid": 1237970,
   "status": "community",
   "renderer": "dxmt",
-  "provenance": "community consensus (AppleGamingWiki / r-macgaming / MacPlay), unverified by Highball bartkleinreesink (highball-db#916, 2026-11-02), Apple M3 Pro, macOS 26.6.2, Highball 0.10.23, engine x64-crossover26.3-r29, DXMT, rated 5 of 5 after 5 minutes.",
-  "notes": "multiplayer questionable; campaign works",
+  "provenance": "community consensus (AppleGamingWiki / r-macgaming / MacPlay), unverified by Highball bartkleinreesink (highball-db#916, 2026-11-02), Apple M3 Pro, macOS 26.6.2, Highball 0.10.23, engine x64-crossover26.3-r29, DXMT, rated 5 of 5 after 5 minutes. JefJefferson (highball-db#1862, 2026-12-18), Apple M4, macOS 27.2, Highball 0.10.31, engine x64-crossover26.3-r35, D3DMetal, rated 4 of 5 after 2 minutes: with the Steam id given and the steam, ea-app and vcrun2022 recipes, DXMT_ALLOW_CROSS_PROCESS_SWAPCHAIN=1 set. Multiplayer and the campaign both work well, at a stable frame rate on high settings with an occasional stutter, and the player recommends this exact setup, as nothing else made it work.",
+  "notes": "multiplayer questionable; campaign works. A base M4 rated it playable in a 2 minute session with D3DMetal on the Wine 11 engine r35, multiplayer and the campaign both working at a stable frame rate on high settings with an occasional stutter, in an environment with the steam, ea-app and vcrun2022 recipes, the only setup that worked for the player (highball-db#1862).",
   "lastVerified": null,
   "anticheat": {
     "names": [
