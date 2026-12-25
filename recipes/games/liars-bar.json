@@ -1,0 +1,18 @@
+{
+  "id": "liars-bar",
+  "kind": "game",
+  "title": "Liar's Bar",
+  "requires": [
+    "steam",
+    "corefonts"
+  ],
+  "renderer": null,
+  "steps": [
+    {
+      "type": "note",
+      "text": "Microsoft's core fonts, which the leaderboards and ranked games need: without them the leaderboards stopped working and ranked games could not be played, and the reporter of highball-db#1987 had everything working after installing the fonts. Nothing else in the environment changes."
+    }
+  ],
+  "knownIssues": [],
+  "lastVerified": null
+}
