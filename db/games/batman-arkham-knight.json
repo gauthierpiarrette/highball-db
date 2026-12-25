@@ -5,8 +5,8 @@
   "status": "community",
   "renderer": null,
   "anticheat": null,
-  "provenance": "Reported by SHN5906 (highball-db#668, 2026-10-24), the Epic copy, Apple M5 Pro, macOS 27.0.1, Highball 0.10.22, the Wine 11 engine x64-crossover26.3-r27, DXMT, msync, rated 5 of 5 after 14 minutes. Not verified by the maintainer.",
-  "notes": "Reported perfect on the Epic copy with the Wine 11 engine and DXMT on an M5 Pro over 14 minutes. Nothing was measured here.",
+  "provenance": "Reported by SHN5906 (highball-db#668, 2026-10-24), the Epic copy, Apple M5 Pro, macOS 27.0.1, Highball 0.10.22, the Wine 11 engine x64-crossover26.3-r27, DXMT, msync, rated 5 of 5 after 14 minutes. Not verified by the maintainer. nischalmschanakya-max (highball-db#2001, 2026-12-25), Apple M4, macOS 27.3.1, Highball 0.10.31, engine x64-crossover26.3-r35, DXMT, msync, rated 4 of 5 after 1 minute: the Steam copy, with a 60 fps frame cap and the steam and vcrun2022 recipes. What was not perfect was some aliasing and glitching.",
+  "notes": "Reported perfect on the Epic copy with the Wine 11 engine and DXMT on an M5 Pro over 14 minutes. Nothing was measured here. A base M4 rated the Steam copy playable in a 1 minute session on the Wine 11 engine r35 with DXMT, with some aliasing and glitching (highball-db#2001).",
   "knownIssues": [],
   "launchArgs": null,
   "lastVerified": null
