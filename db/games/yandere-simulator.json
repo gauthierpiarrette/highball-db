@@ -4,13 +4,18 @@
   "status": "community",
   "renderer": null,
   "anticheat": null,
-  "provenance": "Reported by Sylvia on Highball's Discord (2026-10-10), an M5 MacBook Pro with 16 GB, engine x64-sikarugir10.0_6-r21, the hair glitch seen with DXMT, DXVK and D3DMetal alike and gone with GPU skinning off. Not verified by the maintainer. Mamaxbm (highball-db#1296, 2026-11-17), Apple M1, macOS 27.2.1, Highball 0.10.26, engine x64-sikarugir10.0_6-r28, DXMT, rated 5 of 5 after 23 minutes: sync off, AVX advertised and a 60 fps cap, no problem mentioned.",
-  "notes": "A Unity game its developer gives away on his own site, not on Steam. Characters' hair stretches into huge black polygons or disappears when the camera moves, in every graphics mode, and turning off Unity's GPU skinning fixes it. Add the line disable-gpu-skinning=1 to boot.config in the game's YandereSimulator_Data folder, add -disable-gpu-skinning to the game's launch arguments in Highball, and clear the game's saved data in AppData/LocalLow/YandereDev/YandereSimulator, as the player did. A base M1 rated it perfect over 23 minutes with DXMT on the default engine r28, sync off and a 60 fps cap. That report doesn't mention the hair glitch (highball-db#1296).",
+  "provenance": "Reported by Sylvia on Highball's Discord (2026-10-10), an M5 MacBook Pro with 16 GB, engine x64-sikarugir10.0_6-r21, the hair glitch seen with DXMT, DXVK and D3DMetal alike and gone with GPU skinning off. Not verified by the maintainer. Mamaxbm (highball-db#1296, 2026-11-17), Apple M1, macOS 27.2.1, Highball 0.10.26, engine x64-sikarugir10.0_6-r28, DXMT, rated 5 of 5 after 23 minutes: sync off, AVX advertised and a 60 fps cap, no problem mentioned. neomin-2007 (highball-db#2020, 2026-12-25), Apple M1, macOS 26.5.1, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, D3DMetal, MSync, Windows 10, 96 dpi, the vcrun2022 recipe, rated 4 of 5 after 31 minutes: text fonts, not described further.",
+  "notes": "A Unity game its developer gives away on his own site, not on Steam. Characters' hair stretches into huge black polygons or disappears when the camera moves, in every graphics mode, and turning off Unity's GPU skinning fixes it. Add the line disable-gpu-skinning=1 to boot.config in the game's YandereSimulator_Data folder, add -disable-gpu-skinning to the game's launch arguments in Highball, and clear the game's saved data in AppData/LocalLow/YandereDev/YandereSimulator, as the player did. A base M1 rated it perfect over 23 minutes with DXMT on the default engine r28, sync off and a 60 fps cap. That report doesn't mention the hair glitch (highball-db#1296). A base M1 on macOS 26.5.1 rated it playable over 31 minutes with D3DMetal on the default engine r30, with a problem the player calls text fonts (highball-db#2020).",
   "knownIssues": [
     {
       "symptom": "Hair stretches into huge black polygons or disappears when the camera moves (Ryoba in the tutorial), with DXMT, DXVK and D3DMetal",
       "cause": "Unity's GPU skinning. Not diagnosed further",
       "fix": "Turn GPU skinning off. Add the line disable-gpu-skinning=1 to boot.config in the game's YandereSimulator_Data folder, add -disable-gpu-skinning to the game's launch arguments in Highball, and clear the game's saved data in AppData/LocalLow/YandereDev/YandereSimulator as the player did"
+    },
+    {
+      "symptom": "Something is wrong with the text fonts, not described further (M1, macOS 26.5.1, D3DMetal, Wine 10 r30, highball-db#2020)",
+      "cause": "not diagnosed",
+      "fix": "none known yet. Microsoft core fonts (Windows components in the environment's settings) bring back missing text in some Unity games, untried with this one"
     }
   ],
   "launchArgs": null,
