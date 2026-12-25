@@ -7,7 +7,7 @@
     "steam"
   ],
   "gameRenderer": "d3dmetal",
-  "engine": "x64-crossover26.3-aoe4-gptk4-r8",
+  "engine": "x64-crossover26.3-r36",
   "steps": [
     {
       "type": "environment",
@@ -21,7 +21,14 @@
     },
     {
       "type": "note",
-      "text": "The optional fix requests D3DMetal, advertises AVX through Rosetta and sets HB_AOE4=1 for Age of Empires IV only. You can leave the environment’s AVX switch off. If your version of Highball ignores the game mode or you chose a different one, select D3DMetal under Game settings → Mode for this game. DXMT was reported to show no image. On Apple silicon with Rosetta and macOS 27 or later, install the AoE IV r8 engine with GPTK 4.0 beta 3 from https://github.com/himbeles/highball-engine-aoe4/releases/download/aoe4-r8/aoe4-engine-r8-gptk4.json and select it under Environment settings → Advanced → Engine."
+      "text": "Use Wine 11 (CrossOver 26.3) r36 with D3DMetal 4 on Apple silicon with Rosetta and macOS 27 or later. This fix requests D3DMetal and sets HB_AOE4=1 and ROSETTA_ADVERTISE_AVX=1 for Age of Empires IV only. You can leave the environment’s AVX switch off. If you chose another graphics mode for this game, select Game fix under Game settings → Mode for this game. DXMT was reported to show no image."
     }
-  ]
+  ],
+  "lastVerified": {
+    "date": "2026-12-25",
+    "engine": "x64-crossover26.3-r36",
+    "macos": "27.3",
+    "chip": "Apple M2 Max",
+    "result": "Apply fix then Play launched Steam build 27519645 on D3DMetal 4.0 beta 3. The game log recorded the main menu and its home pane. The environment stayed on DXMT with AVX off. No match was played."
+  }
 }
