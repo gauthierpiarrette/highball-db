@@ -5,8 +5,8 @@
   "epic_app_name": "fbaa73b780e84f7d81f6d1bfff910b0c",
   "status": "community",
   "renderer": "dxmt",
-  "provenance": "Reported by caiiohenryk (highball#964, 2026-12-24), Apple M3 with a 3024x1964 Retina panel, macOS 26.6.2, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, the Epic copy of Sea of Stars: Sunset Edition, DXMT. The picture was soft on the environment's default display settings, and the player fixed it on the same Mac with the steps in knownIssues. Also reported by MCorazon (highball-db#2013, 2026-12-25), Apple M4 Pro, macOS 27.3, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, Sea of Stars: Sunset Edition with no Steam id given and the steam recipe, DXMT, MSync, Windows 10, 96 dpi, rated 5 of 5 after 65 minutes. Not verified by the maintainer.",
-  "notes": "Plays with DXMT, the default. An M4 Pro on macOS 27.3 rated it perfect over 65 minutes on the default engine r30 (highball-db#2013). Turn Retina resolution on in the environment's Display settings before the first launch, or the game saves the screen's size in points as its resolution and looks soft (highball#964). With D3DMetal and Retina on, one player saw only the starfield behind the menus, so stay on DXMT. The game draws at 16:9, so a MacBook panel, which is taller than that, shows bars, and an external 16:9 display fills without them.",
+  "provenance": "Reported by caiiohenryk (highball#964, 2026-12-24), Apple M3 with a 3024x1964 Retina panel, macOS 26.6.2, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, the Epic copy of Sea of Stars: Sunset Edition, DXMT. The picture was soft on the environment's default display settings, and the player fixed it on the same Mac with the steps in knownIssues. Also reported by MCorazon (highball-db#2013, 2026-12-25), Apple M4 Pro, macOS 27.3, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, Sea of Stars: Sunset Edition with no Steam id given and the steam recipe, DXMT, MSync, Windows 10, 96 dpi, rated 5 of 5 after 65 minutes. Not verified by the maintainer. hua3467 (highball-db#2019, 2026-12-25), Apple M2 Pro, macOS 26.5.1, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, Sea of Stars: Sunset Edition with no Steam id given and the steam recipe, DXMT, MSync, Windows 10, 96 dpi, rated 4 of 5 after 118 minutes: the screen sometimes froze for about 10 seconds on a dialog or the character menu.",
+  "notes": "Plays with DXMT, the default. An M4 Pro on macOS 27.3 rated it perfect over 65 minutes on the default engine r30 (highball-db#2013). An M2 Pro on macOS 26.5.1 rated it playable over 118 minutes with DXMT on r30, the screen sometimes freezing for about 10 seconds on a dialog or the character menu (highball-db#2019). Turn Retina resolution on in the environment's Display settings before the first launch, or the game saves the screen's size in points as its resolution and looks soft (highball#964). With D3DMetal and Retina on, one player saw only the starfield behind the menus, so stay on DXMT. The game draws at 16:9, so a MacBook panel, which is taller than that, shows bars, and an external 16:9 display fills without them.",
   "knownIssues": [
     {
       "symptom": "The picture looks soft and low resolution on a Retina MacBook (Apple M3, 3024x1964 panel, highball#964)",
@@ -22,6 +22,11 @@
       "symptom": "Black bars above and below the picture on a MacBook panel (highball#964)",
       "cause": "the game draws at 16:9 and a 3024x1964 panel is taller than that (about 1.54 to 1, the mod's 640x416 shows the shape), so a 16:9 picture fitted to its width is 1701 pixels high and leaves about 131 pixels above and below. Turning Pixel Perfect off does not remove the bar",
       "fix": "the player's choice, not tested here: the Sea of Stars Any Aspect Ratio mod (SeaOfStars_ARFix 1.0.0) beside SeaOfStars.exe, with WINEDLLOVERRIDES=winhttp=n,b set. Its log read 'pixel-perfect reference 640x360 -> 640x416' and the view widened to the panel without stretching the pixel art. A 16:9 external display fills without it"
+    },
+    {
+      "symptom": "The screen sometimes freezes for about 10 seconds on a dialog or the character menu (M2 Pro, macOS 26.5.1, DXMT, Wine 10 r30, highball-db#2019)",
+      "cause": "not diagnosed",
+      "fix": "none known yet"
     }
   ],
   "lastVerified": null
