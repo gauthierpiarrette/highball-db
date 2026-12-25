@@ -5,9 +5,20 @@
   "status": "community",
   "renderer": null,
   "anticheat": null,
-  "provenance": "Reported by TheDunedinChad (highball-db#923, 2026-11-02), Apple M4, macOS 26.5.1, Highball 0.10.15, engine x64-sikarugir10.0_6-r26, DXMT, rated 5 of 5 after 9 minutes. Not verified by the maintainer.",
-  "notes": "Reported perfect on an M4 with DXMT over a short session.",
-  "knownIssues": [],
+  "provenance": "Reported by TheDunedinChad (highball-db#923, 2026-11-02), Apple M4, macOS 26.5.1, Highball 0.10.15, engine x64-sikarugir10.0_6-r26, DXMT, rated 5 of 5 after 9 minutes. Not verified by the maintainer. eveee77 (highball-db#1931, 2026-12-22), Apple M5, macOS 27.3, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, DXMT, rated 3 of 5: with the Steam id given, in a report with no environment or session, on a 16 GB MacBook Air with its built-in display. On the first run the picture was zoomed in and cut off at the edges, parts of the main menu off screen: the game defaulted to 2560x1664 while its borderless window was 1710x1112, and setting the resolution to 1710 1112 in AppData/Local/PAYDAY 2/renderer_settings_dx11.xml with the game closed made the title screen fit. The screen stays black for over a minute at launch before the title appears. Frame rate not measured.",
+  "notes": "Reported perfect on an M4 with DXMT over a short session. A base M5 rated it playable with workarounds with DXMT on the default engine r30, once the resolution was set by hand to the window's size, with a black screen for over a minute at launch (highball-db#1931).",
+  "knownIssues": [
+    {
+      "symptom": "On the first run the picture is zoomed in and cut off at the edges, parts of the main menu off screen: the game picked 2560x1664 while its borderless window was 1710x1112 (base M5 MacBook Air, DXMT, Wine 10 r30, highball-db#1931)",
+      "cause": "not diagnosed. The game took a resolution larger than its window",
+      "fix": "the player's own: with the game closed, set the resolution to the window's size (1710 1112 there) in AppData/Local/PAYDAY 2/renderer_settings_dx11.xml"
+    },
+    {
+      "symptom": "The screen stays black for over a minute at launch before the title appears (base M5, DXMT, Wine 10 r30, highball-db#1931)",
+      "cause": "not diagnosed",
+      "fix": "none known. The title appears after the wait"
+    }
+  ],
   "launchArgs": null,
   "lastVerified": null,
   "verified": null

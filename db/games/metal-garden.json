@@ -1,0 +1,14 @@
+{
+  "id": "metal-garden",
+  "title": "Metal Garden",
+  "steam_appid": 3539440,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by aaratha (highball-db#1946, 2026-12-22), Apple M4, macOS 26.5.2, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, DXMT, rated 5 of 5 after 7 minutes: with the Steam id given and the steam and vcrun2022 recipes. Not verified by the maintainer.",
+  "notes": "Tinerasoft's short atmospheric single player FPS through an overgrown megastructure, out on Steam in March 2025, a DirectX 11 game by its store page. Reported perfect on a base M4 with DXMT on the default engine r30 in a 7 minute session.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

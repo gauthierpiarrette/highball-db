@@ -5,9 +5,15 @@
   "status": "community",
   "renderer": null,
   "anticheat": null,
-  "provenance": "Reported by nodegraphics (highball-db#130, 2026-09-19): rated 5, perfect, Apple M5 Max, macOS 27.0, engine x64-sikarugir10.0_6-r5, Highball 0.9.28, 87 minutes played through Highball. Renderer not stated. Not run here.",
-  "notes": "Reported perfect after an 87-minute session on an M5 Max; the renderer used and the frame rate are not recorded yet.",
-  "knownIssues": [],
+  "provenance": "Reported by nodegraphics (highball-db#130, 2026-09-19): rated 5, perfect, Apple M5 Max, macOS 27.0, engine x64-sikarugir10.0_6-r5, Highball 0.9.28, 87 minutes played through Highball. Renderer not stated. Not run here. aegis-ventures-admin (highball-db#1990, 2026-12-24), Apple M5 Max, macOS 27.2.1, Highball 0.10.31, engine x64-crossover26.3-r35, D3DMetal, rated 4 of 5 after 89 minutes: with the Steam id given, 192 dpi, DLSS (MetalFX) on, a 60 fps cap and the steam, dotnet48 and vcrun2022 recipes. Fullscreen mode didn't work and the resolution couldn't be changed. Windowed fullscreen worked well, but leaves no control over the resolution.",
+  "notes": "Reported perfect after an 87-minute session on an M5 Max; the renderer used and the frame rate are not recorded yet. An M5 Max rated it playable over 89 minutes with D3DMetal on the Wine 11 engine r35 at 192 dpi, fullscreen not working and windowed fullscreen fine but with no choice of resolution (highball-db#1990).",
+  "knownIssues": [
+    {
+      "symptom": "Fullscreen mode doesn't work and the resolution can't be changed (M5 Max, D3DMetal, Wine 11 r35, 192 dpi, highball-db#1990)",
+      "cause": "not diagnosed",
+      "fix": "windowed fullscreen works well, with no control over the resolution, for the reporter"
+    }
+  ],
   "launchArgs": null,
   "lastVerified": null,
   "verified": null

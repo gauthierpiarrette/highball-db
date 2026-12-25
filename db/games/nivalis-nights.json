@@ -1,0 +1,14 @@
+{
+  "id": "nivalis-nights",
+  "title": "Nivalis Nights",
+  "steam_appid": 1488490,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by Cookie-Monsteer (highball-db#1954, 2026-12-23), Apple M3 Pro, macOS 27.2, Highball 0.10.31, engine x64-crossover26.3-r34, D3DMetal, rated 5 of 5 after 150 minutes: with the Steam id given and the steam and vcrun2022 recipes. A long session on very high settings at 30 to 60 fps, a steady 60 fps or more on medium. Not verified by the maintainer.",
+  "notes": "ION LANDS' life sim of running restaurants and nightclubs in a cyberpunk city, published by 505 Games, out on Steam in September 2026, a DirectX 11 game by its store page. Reported perfect on an M3 Pro with D3DMetal on the Wine 11 engine r34 over 150 minutes, at 30 to 60 fps on very high settings and a steady 60 or more on medium.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

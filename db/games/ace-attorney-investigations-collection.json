@@ -1,0 +1,14 @@
+{
+  "id": "ace-attorney-investigations-collection",
+  "title": "Ace Attorney Investigations Collection",
+  "steam_appid": 2401970,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by fliser44015234-eng (highball-db#1937, 2026-12-22), Apple M5, macOS 27.2.1, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, DXVK, rated 4 of 5 after 3 minutes: with the Steam id given and the steam recipe. Minor issues not described. Not verified by the maintainer.",
+  "notes": "Capcom's 2024 collection of both Ace Attorney Investigations games with Miles Edgeworth, with The Enigma Protector as its DRM by its store page, whose requirements list DirectX 12. Phoenix Wright: Ace Attorney Trilogy and Apollo Justice: Ace Attorney Trilogy have their own pages. Reported playable on a base M5 with DXVK on the default engine r30 in a 3 minute session, minor issues not described.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

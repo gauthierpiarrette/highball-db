@@ -1,0 +1,20 @@
+{
+  "id": "bioshock-2-remastered",
+  "title": "BioShock 2 Remastered",
+  "steam_appid": 409720,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by TommyLeeHL (highball-db#1942, 2026-12-22), Apple M4 Pro, macOS 27.4, Highball 0.10.31, engine x64-crossover26.3-r35, DXMT by the report (the environment's mode is DXVK), rated 4 of 5 after 4 minutes: named BioShock™ 2 Remastered with no Steam id, with the steam and vcrun2022 recipes, beside the grand-theft-auto-v recipe from another game, taken to be the Steam release (409720). Something was wrong with the sound, not described further. Not verified by the maintainer.",
+  "notes": "The 2016 remaster of 2K's 2010 sequel, a DirectX 11 game by its store page, which now lists it as BioShock 2: Legacy Edition. BioShock Remastered has its own page. Steam lists a Mac version as well, not checked here. Reported playable on an M4 Pro in a 4 minute session on the Wine 11 engine r35, DXMT by the report in an environment set to DXVK, with something wrong with the sound.",
+  "knownIssues": [
+    {
+      "symptom": "Something is wrong with the sound, not described further (M4 Pro, Wine 11 r35, highball-db#1942)",
+      "cause": "not diagnosed",
+      "fix": "none known"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

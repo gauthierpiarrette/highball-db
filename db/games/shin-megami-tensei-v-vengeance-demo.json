@@ -1,0 +1,20 @@
+{
+  "id": "shin-megami-tensei-v-vengeance-demo",
+  "title": "Shin Megami Tensei V: Vengeance Demo",
+  "steam_appid": 3185590,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by m-asaduddin (highball-db#1984, 2026-12-24), Apple M4 Pro, macOS 26.7.3, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, D3DMetal, rated 5 of 5 after 97 minutes: with the Steam id given, AVX advertised, a 60 fps cap and the steam and vcrun2022 recipes. About 90 minutes at a 60 fps limit, battles, world map exploration, leylines and fusion all running perfectly, though some of the interface seems capped at 30 fps. Not verified by the maintainer.",
+  "notes": "The free demo of ATLUS' Shin Megami Tensei V: Vengeance, published by SEGA, out on Steam in November 2024 with Denuvo Anti-tamper by its store page, whose requirements list DirectX 12. Reported perfect on an M4 Pro with D3DMetal on the default engine r30 over 97 minutes at a 60 fps cap, with some of the interface seemingly capped at 30 fps.",
+  "knownIssues": [
+    {
+      "symptom": "Some of the interface seems to run at 30 fps (M4 Pro, D3DMetal, Wine 10 r30, highball-db#1984)",
+      "cause": "not diagnosed",
+      "fix": "none known"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

@@ -1,0 +1,26 @@
+{
+  "id": "helldivers",
+  "title": "HELLDIVERS™ Dive Harder Edition",
+  "steam_appid": 394510,
+  "status": "community",
+  "renderer": null,
+  "anticheat": {
+    "names": [
+      "VAC"
+    ],
+    "macVerdict": "warning",
+    "note": "VAC, not a kernel driver. Multiplayer worked for the one report (highball-db#1970)"
+  },
+  "provenance": "Reported by JefJefferson (highball-db#1970, 2026-12-23), Apple M4, macOS 27.2, Highball 0.10.31, engine x64-crossover26.3-r35, D3DMetal, rated 4 of 5 after 35 minutes: with the Steam id given and the steam, ea-app and vcrun2022 recipes, beside the overwatch-2 recipe from another game, wsock32 loaded native first and DXMT_ALLOW_CROSS_PROCESS_SWAPCHAIN=1 set. It played fine, multiplayer included, but wouldn't enter fullscreen properly, so the player played in a window. Other graphics modes weren't tried. Not verified by the maintainer.",
+  "notes": "Arrowhead Game Studios' 2015 cooperative twin stick shooter, published by PlayStation Publishing, a DirectX 10 game by its store page, with Valve Anti-Cheat. HELLDIVERS 2 has its own page. Reported playable on a base M4 with D3DMetal on the Wine 11 engine r35 over 35 minutes, multiplayer included, in a window since it wouldn't go fullscreen.",
+  "knownIssues": [
+    {
+      "symptom": "It won't enter fullscreen properly (base M4, D3DMetal, Wine 11 r35, highball-db#1970)",
+      "cause": "not diagnosed",
+      "fix": "play in a window, as the reporter did. Other graphics modes untested"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

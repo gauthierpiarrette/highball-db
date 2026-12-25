@@ -5,13 +5,18 @@
   "status": "community",
   "renderer": null,
   "anticheat": null,
-  "provenance": "Reported by tjubault (highball-db#1126, 2026-11-10), Apple M5 Pro, macOS 27.0.1, Highball 0.10.26, engine x64-sikarugir10.0_6-r28, DXMT, rated 5 of 5 after 23 minutes: a few puzzles and the world map, all fine. Not verified by the maintainer. LordCsokiskex (highball-db#1209, 2026-11-14), Apple M1 Pro, macOS 27.2.1, Highball 0.10.26, engine x64-sikarugir10.0_6-r28, DXMT, rated 4 of 5 after 18 minutes: a bit slow at higher resolutions. The report gives no Steam id, taken to be the Steam release (4160210).",
-  "notes": "Reported perfect on an M5 Pro with DXMT on the default engine (r28) over 23 minutes, a few puzzles and the world map. An M1 Pro rated it playable over 18 minutes on the same setup, a bit slow at higher resolutions (highball-db#1209). The demo has its own page (The Artisan of Glimmith Demo, 4160300).",
+  "provenance": "Reported by tjubault (highball-db#1126, 2026-11-10), Apple M5 Pro, macOS 27.0.1, Highball 0.10.26, engine x64-sikarugir10.0_6-r28, DXMT, rated 5 of 5 after 23 minutes: a few puzzles and the world map, all fine. Not verified by the maintainer. LordCsokiskex (highball-db#1209, 2026-11-14), Apple M1 Pro, macOS 27.2.1, Highball 0.10.26, engine x64-sikarugir10.0_6-r28, DXMT, rated 4 of 5 after 18 minutes: a bit slow at higher resolutions. The report gives no Steam id, taken to be the Steam release (4160210). soupuhman (highball-db#1940, 2026-12-22), Apple M2, macOS 15.8.4, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, D3DMetal, rated 5 of 5 after 29 minutes: with the Steam id given, the Metal HUD on and the steam and vcrun2022 recipes. jacobclarke92 (highball-db#1986, 2026-12-24), Apple M5 Pro, macOS 27.2.1, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, DXMT, rated 4 of 5 after 230 minutes: with the Steam id given and the steam and vcrun2022 recipes. Smooth as butter, in the player's words. Whenever a Steam achievement popup was due, it didn't show but its sound played, and only particles were displayed for about as long as the popup would have stayed.",
+  "notes": "Reported perfect on an M5 Pro with DXMT on the default engine (r28) over 23 minutes, a few puzzles and the world map. An M1 Pro rated it playable over 18 minutes on the same setup, a bit slow at higher resolutions (highball-db#1209). The demo has its own page (The Artisan of Glimmith Demo, 4160300). A base M2 on macOS 15.8.4 rated it perfect over 29 minutes with D3DMetal on the default engine r30, and an M5 Pro playable over 230 minutes with DXMT on r30, with only particles drawn while a Steam achievement popup was due (highball-db#1940, #1986).",
   "knownIssues": [
     {
       "symptom": "A bit slow at higher resolutions (M1 Pro, Wine 10 r28, highball-db#1209)",
       "cause": "not diagnosed",
       "fix": "none known"
+    },
+    {
+      "symptom": "Whenever a Steam achievement popup is due, the popup doesn't show (its sound plays) and only particles are drawn for about as long as it would stay (M5 Pro, DXMT, Wine 10 r30, highball-db#1986)",
+      "cause": "not diagnosed. Steam's overlay draws the popup, so it is the first suspect, a guess",
+      "fix": "none tested. Turning the Steam overlay off for the game, which helped in Megabonk and Easy Delivery Co. (highball-db#1962, #1992), is untested here"
     }
   ],
   "launchArgs": null,
