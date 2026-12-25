@@ -1,0 +1,28 @@
+{
+  "id": "sea-of-stars",
+  "title": "Sea of Stars",
+  "steam_appid": 1244090,
+  "epic_app_name": "fbaa73b780e84f7d81f6d1bfff910b0c",
+  "status": "community",
+  "renderer": "dxmt",
+  "provenance": "Reported by caiiohenryk (highball#964, 2026-12-24), Apple M3 with a 3024x1964 Retina panel, macOS 26.6.2, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, the Epic copy of Sea of Stars: Sunset Edition, DXMT. The picture was soft on the environment's default display settings, and the player fixed it on the same Mac with the steps in knownIssues. Not verified by the maintainer.",
+  "notes": "Plays with DXMT, the default. Turn Retina resolution on in the environment's Display settings before the first launch, or the game saves the screen's size in points as its resolution and looks soft (highball#964). With D3DMetal and Retina on, one player saw only the starfield behind the menus, so stay on DXMT. The game draws at 16:9, so a MacBook panel, which is taller than that, shows bars, and an external 16:9 display fills without them.",
+  "knownIssues": [
+    {
+      "symptom": "The picture looks soft and low resolution on a Retina MacBook (Apple M3, 3024x1964 panel, highball#964)",
+      "cause": "found by the player. With the environment's defaults (Display scaling 100%, Retina resolution at 100% off, 96 dpi) Wine reports the screen's size in points, 1512x982 there, the game saves that as its native resolution on the first launch, and macOS scales it up",
+      "fix": "the player's fix: in the environment's Display settings keep Display scaling at 100% and turn Retina resolution at 100% on. Wine then reports 3024x1964 and the game saved that size"
+    },
+    {
+      "symptom": "With D3DMetal and Retina resolution on, only the starfield draws and the menus are missing (highball#964)",
+      "cause": "not diagnosed",
+      "fix": "use DXMT, the default. An earlier DXMT session had reached the difficulty screen, and the menus came back after switching back"
+    },
+    {
+      "symptom": "Black bars above and below the picture on a MacBook panel (highball#964)",
+      "cause": "the game draws at 16:9 and a 3024x1964 panel is taller than that (about 1.54 to 1, the mod's 640x416 shows the shape), so a 16:9 picture fitted to its width is 1701 pixels high and leaves about 131 pixels above and below. Turning Pixel Perfect off does not remove the bar",
+      "fix": "the player's choice, not tested here: the Sea of Stars Any Aspect Ratio mod (SeaOfStars_ARFix 1.0.0) beside SeaOfStars.exe, with WINEDLLOVERRIDES=winhttp=n,b set. Its log read 'pixel-perfect reference 640x360 -> 640x416' and the view widened to the panel without stretching the pixel art. A 16:9 external display fills without it"
+    }
+  ],
+  "lastVerified": null
+}

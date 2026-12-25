@@ -1,0 +1,17 @@
+{
+  "id": "fall-guys",
+  "title": "Fall Guys",
+  "steam_appid": 1097150,
+  "status": "blocked-anticheat",
+  "renderer": null,
+  "provenance": "Reported by Lensguy502 (highball#962, 2026-12-24), Apple M5, macOS 27.3.1, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, DXMT, the Steam copy: the game stops at its anti-cheat before it starts ('Failed to upload the anti cheat', in the player's words). The anti-cheat data Highball imported from Are We Anti-Cheat Yet? on 2026-08-24 lists it with Easy Anti-Cheat as Running on Linux, and ProtonDB rated it gold in the same import.",
+  "notes": "Anti-cheat: Easy Anti-Cheat. EAC runs under Proton on Linux through a Linux-native runtime (easyanticheat_x64.so) that Proton loads beside the game. There is no such runtime for Wine on macOS and Wine cannot load Linux libraries, so the anti-cheat stops before the game starts whatever the engine or graphics mode. Only Epic can change that. Fall Guys is no longer sold on Steam, owners keep it in their library.",
+  "anticheat": {
+    "names": [
+      "Easy Anti-Cheat"
+    ],
+    "macVerdict": "blocked",
+    "note": "EAC's Wine path is a Linux runtime Proton ships; nothing equivalent exists for macOS"
+  },
+  "lastVerified": null
+}

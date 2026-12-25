@@ -10,7 +10,7 @@
   "knownIssues": [
     {
       "symptom": "The family portraits in the neighbourhood's family panel show dark silhouettes or coloured polygons in place of the Sims, in every neighbourhood and with every graphics mode tried (M3, Wine 10 r28, highball#587, and M1 Pro, Wine 10 r30, highball-db#1981)",
-      "cause": "not diagnosed, tracked on highball#587. WineD3D, DXVK and DXMT all draw them the same way there, so most likely not one of the graphics modes",
+      "cause": "not diagnosed, tracked on highball#587. WineD3D, DXVK and DXMT all draw them the same way there, so most likely not one of the graphics modes. It is not the readback fault The Sims Legacy Collection had (highball#283), which came from MVK_SHADOW_IMPORT, a variable only that game's recipe sets, and WineD3D does not go through MoltenVK at all",
       "fix": "none known. Rebuilding the neighbourhood's N001_FamilyThumbnails.package and saving the household again didn't help (highball#587)"
     }
   ],
