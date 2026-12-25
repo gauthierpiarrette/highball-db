@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Validate every db/games entry and recipes/*.json against the schema rules CI enforces."""
-import re, json, sys, glob, urllib.parse
+import re, json, sys, glob
 
 STATUSES = {"verified-local", "reported-upstream", "community", "blocked-anticheat", "blocked-publisher"}
 RENDERERS = {"wined3d", "dxmt", "d3dmetal", "dxvk", "vkd3d", None}
@@ -79,6 +79,7 @@ for f in glob.glob("db/games/*.json"):
 # (highball-db#1769). The website reads it as an object of id strings to https links, so anything
 # else would put a broken or foreign picture on a game's page.
 ART = "db/steam-art.json"
+STEAM_ART_LINK = r"https://[a-z0-9-]+(\.[a-z0-9-]+)*\.steamstatic\.com/[A-Za-z0-9._~%/-]+"
 try:
     art = json.load(open(ART))
 except FileNotFoundError:
@@ -95,13 +96,12 @@ for k, v in art.items():
         errors.append(f"{ART}: key {k!r} must be a Steam app id written in digits")
     elif k not in row_appids:
         errors.append(f"{ART}: {k} is not the steam_appid of any db/games row")
-    try:
-        u = urllib.parse.urlsplit(v) if isinstance(v, str) else None
-        ok = u is not None and u.scheme == "https" and (u.hostname or "").endswith(".steamstatic.com")
-    except ValueError:
-        ok = False
+    # A whole-string match, not a URL parser: urlsplit reads 'https://evil.example\@x.steamstatic.com/a.jpg'
+    # as host x.steamstatic.com while browsers load it from evil.example. This refuses user parts,
+    # backslashes, ports, queries, quotes and whitespace. Scripts/steam-art.py writes only links it matches.
+    ok = isinstance(v, str) and re.fullmatch(STEAM_ART_LINK, v) is not None
     if not ok:
-        errors.append(f"{ART}: {k}: the link must be https on a *.steamstatic.com host, not {v!r}")
+        errors.append(f"{ART}: {k}: the link must be a plain https link on a lowercase *.steamstatic.com host, with no user part, port, query or backslash, not {v!r}")
 
 recipe_engines = {}
 for f in glob.glob("recipes/*/*.json"):

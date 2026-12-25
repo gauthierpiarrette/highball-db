@@ -34,8 +34,8 @@ Run it from anywhere in the repo, with nothing but Python 3:
 
 --only and --limit work with --recheck too. validate-db.py checks the map's shape.
 """
-import argparse, glob, json, os, sys, tempfile, time
-import http.client, socket, urllib.error, urllib.parse, urllib.request
+import argparse, glob, json, os, re, sys, tempfile, time
+import http.client, socket, urllib.error, urllib.request
 
 ROOT = os.path.abspath(os.path.dirname(os.path.dirname(__file__)))
 GAMES = os.path.join(ROOT, "db", "games")
@@ -43,6 +43,10 @@ MAP = os.path.join(ROOT, "db", "steam-art.json")
 LEGACY = "https://cdn.cloudflare.steamstatic.com/steam/apps/{}/header.jpg"
 APPDETAILS = "https://store.steampowered.com/api/appdetails?appids={}&filters=basic"
 USER_AGENT = "highball-db steam-art script"
+# The whole link, as validate-db.py's STEAM_ART_LINK: https, a lowercase *.steamstatic.com host,
+# then a plain path. No user part, port, backslash, query, quote or space can pass, so no
+# browser can read another host out of it.
+LINK = re.compile(r"https://[a-z0-9-]+(\.[a-z0-9-]+)*\.steamstatic\.com/[A-Za-z0-9._~%/-]+")
 GAP = 1.0          # seconds between two requests, at least
 TIMEOUT = 20
 MAX_ERRORS = 3     # network errors in a row before the run stops
@@ -57,14 +61,15 @@ class NetError(Exception):
 
 
 def good_link(url):
-    """The link without its query and fragment if it is https on a *.steamstatic.com host."""
+    """The link without its query and fragment if it is https on a *.steamstatic.com host.
+
+    It must match LINK as a whole, the rule validate-db.py checks the map with, so the script
+    never writes an entry that fails validation.
+    """
     if not isinstance(url, str):
         return None
-    p = urllib.parse.urlsplit(url.strip())
-    host = (p.hostname or "").lower()
-    if p.scheme != "https" or not host.endswith(".steamstatic.com") or p.username or p.port:
-        return None
-    return urllib.parse.urlunsplit(("https", p.netloc, p.path, "", ""))
+    link = re.split(r"[?#]", url.strip(), maxsplit=1)[0]
+    return link if LINK.fullmatch(link) else None
 
 
 def load_appids():
