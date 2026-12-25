@@ -1,0 +1,27 @@
+{
+  "id": "drunken-goddess-reflux",
+  "kind": "game",
+  "title": "Drunken Goddess Reflux",
+  "requires": [
+    "steam"
+  ],
+  "engine": "x64-crossover26.3-r36",
+  "renderer": "d3dmetal",
+  "steps": [
+    {
+      "type": "renderer",
+      "renderer": "d3dmetal"
+    },
+    {
+      "type": "environment",
+      "name": "HB_MF_SYSMEM_VIDEO",
+      "value": "1"
+    },
+    {
+      "type": "note",
+      "text": "Asks for the Wine 11 engine r36 or a later revision with D3DMetal 4, so it needs macOS 27. Its Wine reads HB_MF_SYSMEM_VIDEO (patch 0045). The game's intro and its opponent are videos. Unreal Engine took their frames from Media Foundation as Direct3D textures. DXMT has no Metal format for those NV12 textures and D3DMetal did not show them either, so the intro stayed black and the opponent never appeared. With the variable the decoder hands the frames over in system memory. LouisLu-Dar1ing adapted an earlier workaround for Unreal videos to r34's winegstreamer.dll as five byte edits, the same change, and saw the intro with sound and the opponent on D3DMetal 4.0 beta 3, M4, macOS 27.3 (highball#903, highball-db#1838). Nobody has run the game on r36 yet."
+    }
+  ],
+  "knownIssues": [],
+  "lastVerified": null
+}
