@@ -43,8 +43,8 @@
     },
     {
       "symptom": "The picture freezes mid session while the sound keeps going, three times so far (M1 Pro, Wine 11 r30, DXMT, highball#798)",
-      "cause": "not diagnosed",
-      "fix": "none known yet"
+      "cause": "not diagnosed. The log ends with Steam's client service stopping on the Windows function D3DKMTSetProcessSchedulingPriorityClass, which every Wine 10 engine and the Wine 11 engines before r32 lack, then Steam reporting that its main loop stalled, the same two lines as highball#699. That they cause the freeze is a reading of the log. The same player played 249 minutes on Wine 10 r28, which lacks the function too (highball-db#1427)",
+      "fix": "none known yet. Untested: the newest Wine 11 engine (r32 or later, the environment's Full page, Advanced, Engine), or D3DMetal mode"
     }
   ]
 }
