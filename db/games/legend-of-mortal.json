@@ -1,0 +1,24 @@
+{
+  "id": "legend-of-mortal",
+  "title": "Legend of Mortal",
+  "steam_appid": 1859910,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by fox122886 (highball-db#2003, 2026-12-25), Apple M4 Pro, macOS 27.0.1, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, DXMT with the graphics mode left on Automatic, windowed, rated 4 of 5 into the main sect map. The money counter showed no digits until they added Microsoft core fonts in the environment's Windows components and restarted Steam and the game. Now and then the picture went black while the sound kept playing, and minimizing the window and restoring it brought it back. Not verified by the maintainer.",
+  "notes": "Obb Studio's 2024 martial arts RPG (活俠傳), a DirectX 11 game by its store page. Reported playable on an M4 Pro with DXMT on the default engine r30. The recipe adds Microsoft's core fonts, which the reporter found the money counter needs. The picture can go black now and then while the sound keeps playing, and minimizing and restoring the window brings it back.",
+  "knownIssues": [
+    {
+      "symptom": "The money counter shows no digits",
+      "cause": "not measured, Microsoft's core fonts bring the digits back",
+      "fix": "Microsoft's core fonts, which the recipe installs (found by the reporter, highball-db#2003)"
+    },
+    {
+      "symptom": "The picture goes black now and then while the sound keeps playing (DXMT, windowed)",
+      "cause": "not measured",
+      "fix": "minimize the window and restore it"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null
+}

@@ -1,0 +1,18 @@
+{
+  "id": "legend-of-mortal",
+  "kind": "game",
+  "title": "Legend of Mortal",
+  "requires": [
+    "steam",
+    "corefonts"
+  ],
+  "renderer": null,
+  "steps": [
+    {
+      "type": "note",
+      "text": "Microsoft's core fonts, which the money counter needs: without them it showed no digits, and the reporter of highball-db#2003 brought them back by adding the fonts by hand. Nothing else in the environment changes."
+    }
+  ],
+  "knownIssues": [],
+  "lastVerified": null
+}
