@@ -22,6 +22,11 @@
       "symptom": "Now and then the game freezes and textures go all black while the sound keeps playing (M5 Pro, D3DMetal, Wine 10 r29, highball-db#1399)",
       "cause": "not diagnosed",
       "fix": "none known"
+    },
+    {
+      "symptom": "Black window that ignores input, the game never gets in, on the Wine 11 engines (r34 with D3DMetal 4, r35 with D3DMetal 3), M1 Pro, macOS 27.2.1, highball#910",
+      "cause": "not diagnosed",
+      "fix": "players report it playable on the default Wine 10 engine r30 and on the Wine 10 D3DMetal 4 engine r29 (Advanced, then Engine). Untested here"
     }
   ],
   "launchArgs": null,
