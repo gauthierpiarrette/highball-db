@@ -10,8 +10,8 @@
   "knownIssues": [
     {
       "symptom": "Play DOOM Eternal stops with _gpu_validation.reason_vendor_not_recon, \"Unknown GPU vendor Apple M5 Pro\" (highball#666).",
-      "cause": "The game checks the GPU's maker before it draws and accepts the PC makers it knows. MoltenVK reports Apple's vendor ID.",
-      "fix": "none yet. Reporting another maker from MoltenVK is the likely route, not tried here."
+      "cause": "The game checks the GPU's maker before it draws and accepts the PC makers it knows. MoltenVK reports Apple's vendor ID. Public reports (MoltenVK issue 2830) say it then wants subgroup operations in vertex, geometry and tessellation shaders and the geometryShader, depthBounds, wideLines and shaderCullDistance features, which MoltenVK doesn't report",
+      "fix": "Not out yet, and not tried with the game. Two opt-in switches are merged for the next Wine 11 engine revision: HB_VK_VENDOR_ID (highball-engine #77, patch 0058) makes Vulkan report another maker, and HB_MVK_IDTECH_FEATURES=1 (highball #985) makes MoltenVK report those stages and features. With HB_VK_VENDOR_ID=0x1002 and HB_MVK_IDTECH_FEATURES=1 a test program on an M1 Pro sees an AMD GPU with the four features and creates its device (2026-12-25). The game may still want more after that"
     }
   ]
 }
