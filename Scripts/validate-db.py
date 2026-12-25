@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Validate every db/games entry and recipes/*.json against the schema rules CI enforces."""
-import re, json, sys, glob
+import re, json, sys, glob, urllib.parse
 
 STATUSES = {"verified-local", "reported-upstream", "community", "blocked-anticheat", "blocked-publisher"}
 RENDERERS = {"wined3d", "dxmt", "d3dmetal", "dxvk", "vkd3d", None}
@@ -73,6 +73,35 @@ for f in glob.glob("db/games/*.json"):
     if a is None: continue
     if a in seen_appids: errors.append(f"{f}: steam_appid {a} is already used by {seen_appids[a]}")
     seen_appids[a] = f
+
+# db/steam-art.json (optional, written by Scripts/steam-art.py) maps a Steam app id to the header
+# picture Steam serves for games whose legacy cdn.cloudflare.steamstatic.com header.jpg is a 404
+# (highball-db#1769). The website reads it as an object of id strings to https links, so anything
+# else would put a broken or foreign picture on a game's page.
+ART = "db/steam-art.json"
+try:
+    art = json.load(open(ART))
+except FileNotFoundError:
+    art = {}
+except ValueError as e:
+    errors.append(f"{ART}: not valid JSON ({e})")
+    art = {}
+if not isinstance(art, dict):
+    errors.append(f"{ART}: must be a JSON object from app id to link, not a {type(art).__name__}")
+    art = {}
+row_appids = {str(a) for a in seen_appids}
+for k, v in art.items():
+    if not re.fullmatch(r"[0-9]+", k):
+        errors.append(f"{ART}: key {k!r} must be a Steam app id written in digits")
+    elif k not in row_appids:
+        errors.append(f"{ART}: {k} is not the steam_appid of any db/games row")
+    try:
+        u = urllib.parse.urlsplit(v) if isinstance(v, str) else None
+        ok = u is not None and u.scheme == "https" and (u.hostname or "").endswith(".steamstatic.com")
+    except ValueError:
+        ok = False
+    if not ok:
+        errors.append(f"{ART}: {k}: the link must be https on a *.steamstatic.com host, not {v!r}")
 
 recipe_engines = {}
 for f in glob.glob("recipes/*/*.json"):
