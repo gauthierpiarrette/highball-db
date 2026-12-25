@@ -1,0 +1,14 @@
+{
+  "id": "risk-of-rain-returns",
+  "title": "Risk of Rain Returns",
+  "steam_appid": 1337520,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by 7dz8pjt48b-lab (highball-db#1801, 2026-12-14), Apple M3 Pro, macOS 27.2.1, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, DXMT, rated 5 of 5 after 41 minutes: with the Steam id given and the vcrun2022 and steam recipes. Not verified by the maintainer.",
+  "notes": "Hopoo Games' 2023 remake of the first Risk of Rain, published by Gearbox. Reported perfect on an M3 Pro with DXMT on the default engine r30 over 41 minutes.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

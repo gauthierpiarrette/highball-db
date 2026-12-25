@@ -1,0 +1,14 @@
+{
+  "id": "battlezone-gold-edition",
+  "title": "Battlezone Gold Edition",
+  "steam_appid": 312650,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by DivineGaming0 (highball-db#1840, 2026-12-17), Apple M2, macOS 27.3, Highball 0.10.31, engine x64-crossover26.3-r35, D3DMetal, rated 5 of 5 after 4 minutes: with the Steam id given and the steam and vcrun2022 recipes, named Battlezone in the report. Not verified by the maintainer.",
+  "notes": "Rebellion's sci-fi tank combat game for one to four players, playable with or without VR, the Gold Edition out on Steam in 2017. Reported perfect on a base M2 with D3DMetal on the Wine 11 engine r35 in a 4 minute session.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

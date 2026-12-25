@@ -1,0 +1,19 @@
+{
+  "id": "killer-in-purple-2",
+  "title": "Killer in Purple 2",
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by billkerman14-hub (highball-db#1872, 2026-12-19), Apple A18 Pro, macOS 26.6.2, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, DXMT, rated 4 of 5 after 2 minutes: named KillerinPurple2 with no Steam id and no recipes in the environment, the copy not stated, taken to be the fan game Killer in Purple 2 from the program's name. A little laggier than on the player's other computer, with the camera lagging now and then, but not unplayable, and it took two tries to start. Not verified by the maintainer.",
+  "notes": "Assumed from the program's name, KillerinPurple2, to be the fan game Killer in Purple 2. Not on Steam (no match in Steam's store search). Reported playable on an A18 Pro (MacBook Neo) with DXMT on the default engine r30 in a 2 minute session, the camera lagging now and then, and it took two tries to start.",
+  "knownIssues": [
+    {
+      "symptom": "It took two tries to start, and the camera lags now and then (A18 Pro, DXMT, Wine 10 r30, highball-db#1872)",
+      "cause": "not diagnosed",
+      "fix": "none known"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

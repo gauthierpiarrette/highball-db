@@ -5,9 +5,15 @@
   "status": "community",
   "renderer": null,
   "anticheat": null,
-  "provenance": "Reported by Naitique (highball-db#1279, 2026-11-16), Apple M2, macOS 26.5.2, Highball 0.10.26, engine x64-sikarugir10.0_6-r28, DXMT, rated 5 of 5 after 14 minutes. Not verified by the maintainer.",
-  "notes": "Reported perfect on an M2 with DXMT on the default engine (r28) over 14 minutes.",
-  "knownIssues": [],
+  "provenance": "Reported by Naitique (highball-db#1279, 2026-11-16), Apple M2, macOS 26.5.2, Highball 0.10.26, engine x64-sikarugir10.0_6-r28, DXMT, rated 5 of 5 after 14 minutes. Not verified by the maintainer. pedromartinez3 (highball-db#1992, 2026-12-24), Apple M2 Max, macOS 27.0.1, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, DXMT, rated 5 of 5 after 12 minutes: with the Steam id given and the steam and vcrun2022 recipes. The Steam overlay had to be turned off, or the screen stayed black.",
+  "notes": "Reported perfect on an M2 with DXMT on the default engine (r28) over 14 minutes. An M2 Max rated it perfect over 12 minutes with DXMT on the default engine r30, once the Steam overlay was off (highball-db#1992).",
+  "knownIssues": [
+    {
+      "symptom": "A black screen while the Steam overlay is on (M2 Max, DXMT, Wine 10 r30, highball-db#1992)",
+      "cause": "not diagnosed",
+      "fix": "turn the Steam overlay off for the game in Steam (the game's Properties, General), for the reporter"
+    }
+  ],
   "launchArgs": null,
   "lastVerified": null,
   "verified": null

@@ -1,0 +1,14 @@
+{
+  "id": "dragon-ball-gekishin-squadra",
+  "title": "DRAGON BALL GEKISHIN SQUADRA",
+  "steam_appid": 2072560,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by aplacehold3r (highball-db#1850, 2026-12-18), Apple M4, macOS 15.8.3, Highball 0.10.31, engine x64-crossover26.3-r35, D3DMetal, rated 5 of 5 after 39 minutes: with the Steam id given, DLSS (MetalFX) on, AVX advertised, a 60 fps cap and the steam and vcrun2022 recipes, on macOS 15.8.3. Played great, in the player's words. Not verified by the maintainer.",
+  "notes": "GANBARION's free to play Dragon Ball team battle game, published by Bandai Namco in September 2025, a DirectX 12 game by its store page. Reported perfect on a base M4 with macOS 15.8.3 and D3DMetal on the Wine 11 engine r35 over 39 minutes.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

@@ -1,0 +1,18 @@
+{
+  "id": "a-game-of-thrones-the-board-game-digital-edition",
+  "title": "A Game of Thrones: The Board Game - Digital Edition",
+  "steam_appid": 1075190,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by David2215 (highball-db#1915, 2026-12-21), Apple M4, macOS 26.7.3, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, DXMT, rated 5 of 5 after 4 minutes: named A Game Of Thrones: The Board Game Digital Edition with no Steam id, with the steam and vcrun2022 recipes, taken at first to be the Steam release (1075190), and the reporter said on the thread on 2026-12-25 that the copy is the Epic Games Store one. Not verified by the maintainer.",
+  "notes": "Dire Wolf's 2020 digital edition of Fantasy Flight Games' strategy board game, published by Twin Sails Interactive, with an Asmodee.net account by its store page. Steam lists a Mac version as well, not checked here. Reported perfect from the Epic Games Store copy on a base M4 with DXMT on the default engine r30 in a 4 minute session.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null,
+  "nativeMac": {
+    "available": true,
+    "where": "Steam"
+  }
+}

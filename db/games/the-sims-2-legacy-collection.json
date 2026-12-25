@@ -5,9 +5,15 @@
   "status": "community",
   "renderer": "wined3d",
   "anticheat": null,
-  "provenance": "Reported by kabilza (highball-db#238, 2026-09-27), Apple M4, macOS 26.5, Highball 0.9.33, engine x64-crossover26.3-r11, Wine's own Direct3D, AVX advertised, frame rate limit 60, the steam and vcrun2022 recipes, rated 5 of 5 after 6 minutes. Not verified by the maintainer. AlecAcosta (highball#249): on 0.10.3 (engine x64-sikarugir10.0_6-r19, Wine's own Direct3D) the game crashed while loading any neighbourhood on an M4 with macOS 27.0.1; after reinstalling with 0.10.10 and default settings it runs, a bit slow until some in-game settings were lowered (2026-10-08).",
-  "notes": "Reported perfect on Wine's own Direct3D on the Wine 11 engine r11 with the frame rate limit at 60, after a short session on an M4. Nothing was measured here. A second M4 report: crashes loading a neighbourhood on 0.10.3, runs on 0.10.10 with default settings once some in-game settings are lowered.",
-  "knownIssues": [],
+  "provenance": "Reported by kabilza (highball-db#238, 2026-09-27), Apple M4, macOS 26.5, Highball 0.9.33, engine x64-crossover26.3-r11, Wine's own Direct3D, AVX advertised, frame rate limit 60, the steam and vcrun2022 recipes, rated 5 of 5 after 6 minutes. Not verified by the maintainer. AlecAcosta (highball#249): on 0.10.3 (engine x64-sikarugir10.0_6-r19, Wine's own Direct3D) the game crashed while loading any neighbourhood on an M4 with macOS 27.0.1; after reinstalling with 0.10.10 and default settings it runs, a bit slow until some in-game settings were lowered (2026-10-08). i-papageorgiou (highball-db#1981, 2026-12-24), Apple M1 Pro, macOS 26.5.1, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, DXVK by the report (the environment's mode is DXMT), rated 4 of 5 after 8 minutes: with the Steam id given and the steam and vcrun2022 recipes. The family portraits in the neighbourhood view show shadows or coloured polygons in place of the Sims, everything else drawn fine. The report's screenshot shows the Capp family of Veronaville as grey silhouettes on a white panel.",
+  "notes": "Reported perfect on Wine's own Direct3D on the Wine 11 engine r11 with the frame rate limit at 60, after a short session on an M4. Nothing was measured here. A second M4 report: crashes loading a neighbourhood on 0.10.3, runs on 0.10.10 with default settings once some in-game settings are lowered. An M1 Pro rated it playable in an 8 minute session on the default engine r30, DXVK by the report in an environment set to DXMT, with the family portraits in the neighbourhood view drawn as silhouettes, the fault tracked on highball#587 (highball-db#1981).",
+  "knownIssues": [
+    {
+      "symptom": "The family portraits in the neighbourhood's family panel show dark silhouettes or coloured polygons in place of the Sims, in every neighbourhood and with every graphics mode tried (M3, Wine 10 r28, highball#587, and M1 Pro, Wine 10 r30, highball-db#1981)",
+      "cause": "not diagnosed, tracked on highball#587. WineD3D, DXVK and DXMT all draw them the same way there, so most likely not one of the graphics modes. It is not the readback fault The Sims Legacy Collection had (highball#283), which came from MVK_SHADOW_IMPORT, a variable only that game's recipe sets, and WineD3D does not go through MoltenVK at all",
+      "fix": "none known. Rebuilding the neighbourhood's N001_FamilyThumbnails.package and saving the household again didn't help (highball#587)"
+    }
+  ],
   "launchArgs": null,
   "lastVerified": null
 }

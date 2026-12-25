@@ -1,0 +1,20 @@
+{
+  "id": "selkies-salvage-co",
+  "title": "Selkie's Salvage&Co.",
+  "steam_appid": 4984870,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by weskinthewest (highball-db#1991, 2026-12-24), Apple M5, macOS 27.4, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, DXMT, rated 4 of 5 after 1 minute: with the Steam id given and the steam recipe. Some square chunks of the screen don't draw what's inside them properly. Not verified by the maintainer.",
+  "notes": "uglycoal's first person, physics based incremental fishing game on a flooded planet, published with Shady Corner Games, out on Steam in October 2026, a DirectX 9 game by its store page. Reported playable on a base M5 with DXMT on the default engine r30 in a 1 minute session, with square patches of the screen not drawn properly.",
+  "knownIssues": [
+    {
+      "symptom": "Square patches of the screen don't draw what's in them properly (base M5, DXMT, Wine 10 r30, highball-db#1991)",
+      "cause": "not diagnosed",
+      "fix": "none known"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

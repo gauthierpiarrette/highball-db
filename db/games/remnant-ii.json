@@ -1,0 +1,14 @@
+{
+  "id": "remnant-ii",
+  "title": "REMNANT II®",
+  "steam_appid": 1282100,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by babaiyu (highball-db#1836, 2026-12-17), Apple M4, macOS 27.3, Highball 0.10.31, engine x64-crossover26.3-r34, D3DMetal, rated 5 of 5 after 31 minutes: with the Steam id given, DLSS (MetalFX) on, AVX advertised, a 120 fps cap and the steam, vcrun2022, xact, physx, concrt140-native, corefonts, fakejapanese and controller-sdl recipes, concrt140 loaded native first. It runs very smoothly on a Mac mini M4. With 16 GB of memory the player recommends the Potato preset and a resolution below the display's own (tested at 1600x900), and thinks more than 24 GB would make it smoother still. Not verified by the maintainer.",
+  "notes": "Gunfire Games' 2023 co-op action shooter, published by Arc Games and THQ Nordic by its store page. Reported perfect on a base M4 Mac mini with D3DMetal on the Wine 11 engine r34 over 31 minutes, on the Potato preset at 1600x900 for 16 GB of memory.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

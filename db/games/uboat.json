@@ -1,0 +1,14 @@
+{
+  "id": "uboat",
+  "title": "UBOAT",
+  "steam_appid": 494840,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by MrJakeBlues (highball-db#1781, 2026-12-13), Apple M4 Max, macOS 27.2.1, Highball 0.10.31, engine x64-crossover26.3-r35, DXMT, rated 5 of 5 after 671 minutes: with the Steam id given and the steam and vcrun2022 recipes. Not verified by the maintainer.",
+  "notes": "Deep Water Studio's World War II submarine simulator, published by PlayWay in 2024, a DirectX 11 game by its store page. Reported perfect on an M4 Max with DXMT on the Wine 11 engine r35 over 671 minutes.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

@@ -1,0 +1,18 @@
+{
+  "id": "kingdom-classic",
+  "title": "Kingdom: Classic",
+  "steam_appid": 368230,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by Huntanater (highball-db#1859, 2026-12-18), Apple M2, macOS 27.3, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, DXMT, rated 5 of 5 after 177 minutes: with the Steam id given and the steam recipe. Not verified by the maintainer.",
+  "notes": "Noio and Licorice's free 2015 side scrolling strategy game, published by Raw Fury, the first Kingdom. Steam lists a Mac version as well, not checked here. Reported perfect on a base M2 with DXMT on the default engine r30 over 177 minutes.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null,
+  "nativeMac": {
+    "available": true,
+    "where": "Steam"
+  }
+}

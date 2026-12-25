@@ -1,0 +1,18 @@
+{
+  "id": "hollow-knight-silksong",
+  "title": "Hollow Knight: Silksong",
+  "steam_appid": 1030300,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by saisreesatyassss (highball-db#1790, 2026-12-13), Apple M5, macOS 27.2.1, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, DXMT, rated 5 of 5 after 42 minutes: named Hollow Knight Silksong with no Steam id and no recipes in the environment, the copy not stated. Not verified by the maintainer. Pakalucho (highball-db#1921, 2026-12-21), Apple M5 Max, macOS 27.3, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, DXMT, rated 5 of 5 after 7 minutes: named Hollow Knight Silksong with no Steam id, with DLSS (MetalFX) on and the vcrun2022 recipe, the copy not stated.",
+  "notes": "Team Cherry's 2025 sequel to Hollow Knight. Steam also sells a Mac version, not checked here. The Windows version was reported perfect on a base M5 with DXMT on the default engine r30 over 42 minutes, in an environment with no store's recipe. An M5 Max rated it perfect in a 7 minute session with DXMT on the default engine r30 with DLSS (MetalFX) on, in an environment with no store's recipe (highball-db#1921).",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null,
+  "nativeMac": {
+    "available": true,
+    "where": "Steam"
+  }
+}

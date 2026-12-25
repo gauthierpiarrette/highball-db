@@ -1,0 +1,14 @@
+{
+  "id": "rollercoaster-tycoon-deluxe",
+  "title": "RollerCoaster Tycoon®: Deluxe",
+  "steam_appid": 285310,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by jurgenwigg (highball-db#1983, 2026-12-24), Apple M1, macOS 27.2.1, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, DXMT, rated 5 of 5 after 9 minutes: named RollerCoaster Tycoon® Deluxe with no Steam id, with the steam and vcrun2022 recipes, beside the the-sims-legacy-collection recipe from another game, taken to be the Steam release (285310). Installed and played, everything fine out of the box. Not verified by the maintainer.",
+  "notes": "Chris Sawyer's theme park builder, published by Atari, a DirectX 7 game by its store page, also sold on GOG. RollerCoaster Tycoon 3: Complete Edition has its own page. Reported perfect on a base M1 with DXMT on the default engine r30 in a 9 minute session, fine out of the box.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

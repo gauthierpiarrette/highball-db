@@ -1,0 +1,14 @@
+{
+  "id": "the-last-campfire",
+  "title": "The Last Campfire",
+  "steam_appid": 990630,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by KurutoDenzeru (highball-db#1944, 2026-12-22), Apple M1 Max, macOS 26.7.1, Highball 0.10.31, engine x64-crossover26.3-r35, DXMT, rated 5 of 5 after 13 minutes: with the Steam id given and the steam and vcrun2022 recipes. Not verified by the maintainer.",
+  "notes": "Hello Games' 2021 puzzle adventure about a lost ember looking for a way home. Reported perfect on an M1 Max with DXMT on the Wine 11 engine r35 over 13 minutes.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

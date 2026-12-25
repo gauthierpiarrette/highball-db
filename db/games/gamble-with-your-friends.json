@@ -1,0 +1,33 @@
+{
+  "id": "gamble-with-your-friends",
+  "title": "Gamble With Your Friends",
+  "steam_appid": 3892270,
+  "status": "community",
+  "renderer": "dxmt",
+  "anticheat": null,
+  "provenance": "Reported by aplacehold3r (highball#913, 2026-12-14, the modes on 2026-12-25), Apple M4, macOS 15.8.3, Highball 0.10.31, engine x64-crossover26.3-r35, the Steam copy (game version 1.0.33 in the screenshot), DXVK in the attached log. The screenshot shows long white spikes and stretched shapes across the sky and at the bottom of the view. Asked to try DXMT and D3DMetal, the player answered that they believe every mode but DXVK draws the game right, from their earlier tests, with no screenshot of the others. Not verified by the maintainer.",
+  "notes": "Its Steam page lists DirectX 11 as the minimum and DirectX 12 as recommended. Plays with DXMT, the default, by one player's report, and D3DMetal draws it right too. DXVK draws white spikes and stretched shapes across the sky (highball#913), so a game or an environment set to DXVK should go back to DXMT. Nothing was measured here.",
+  "knownIssues": [
+    {
+      "symptom": "Long white spikes and stretched shapes across the sky and at the bottom of the view (Apple M4, macOS 15.8.3, engine r35, DXVK, highball#913)",
+      "cause": "not diagnosed. Seen with DXVK only, and the player reports that DXMT and D3DMetal draw the game right",
+      "fix": "use DXMT, the default, or D3DMetal. On the game's page set Mode for this game to DXMT, which wins over the environment's mode"
+    }
+  ],
+  "rendererResults": {
+    "dxmt": {
+      "verdict": "works",
+      "detail": "draws the game right (reported, M4, macOS 15.8.3, engine r35, no screenshot)"
+    },
+    "d3dmetal": {
+      "verdict": "works",
+      "detail": "draws the game right (reported, M4, macOS 15.8.3, engine r35, no screenshot)"
+    },
+    "dxvk": {
+      "verdict": "fails",
+      "detail": "white spikes and stretched shapes across the sky (reported with a screenshot, M4, macOS 15.8.3, engine r35)"
+    }
+  },
+  "launchArgs": null,
+  "lastVerified": null
+}

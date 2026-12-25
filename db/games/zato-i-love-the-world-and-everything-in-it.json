@@ -1,0 +1,18 @@
+{
+  "id": "zato-i-love-the-world-and-everything-in-it",
+  "title": "Z.A.T.O. // I Love the World and Everything In It",
+  "steam_appid": 4122860,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by in-blip (highball-db#1786, 2026-12-13), Apple M4, macOS 27.0.1, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, DXMT, rated 5 of 5 after 23 minutes: named ZATO with no Steam id, with the steam recipe, taken to be this free game on Steam (4122860). Everything was perfect, in the player's words. Not verified by the maintainer.",
+  "notes": "Ferry and Nopanamaman's free mystery adventure set in a closed Soviet city in 1986, out on Steam in November 2025. Steam lists a Mac version as well, and its store page asks for OpenGL 2.0, so the graphics mode most likely doesn't apply (not checked). Reported perfect on a base M4 on the default engine r30 over 23 minutes.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null,
+  "nativeMac": {
+    "available": true,
+    "where": "Steam"
+  }
+}

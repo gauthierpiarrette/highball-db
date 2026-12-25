@@ -5,13 +5,18 @@
   "status": "community",
   "renderer": null,
   "anticheat": null,
-  "provenance": "Reported by valdroff (highball-db#1745, 2026-12-10), an Apple M3 iMac (2023), macOS 27.2.1, Highball 0.10.30, the Wine 11 engines x64-crossover26.3-r34 and r35, every graphics mode tried, rated 1 of 5: the game doesn't start, so quickly that Highball doesn't offer a report after it. The launch log in the report (r34, DXMT) ends with an unhandled System.NullReferenceException in the game's launcher, a WPF program running on Wine Mono, thrown from DirectWrite's CreateCustomFontCollection while WPF loads a font family from a folder. Not verified by the maintainer.",
-  "notes": "The remaster of Gearbox's 2009 shooter looter, republished by 2K, a DirectX 11 game by its store page. Reported not starting on a base M3 on the Wine 11 engines r34 and r35, its launcher crashing on Wine Mono.",
+  "provenance": "Reported by valdroff (highball-db#1745, 2026-12-10), an Apple M3 iMac (2023), macOS 27.2.1, Highball 0.10.30, the Wine 11 engines x64-crossover26.3-r34 and r35, every graphics mode tried, rated 1 of 5: the game doesn't start, so quickly that Highball doesn't offer a report after it. The launch log in the report (r34, DXMT) ends with an unhandled System.NullReferenceException in the game's launcher, a WPF program running on Wine Mono, thrown from DirectWrite's CreateCustomFontCollection while WPF loads a font family from a folder. Not verified by the maintainer. valdroff came back on 2026-12-14: in a new environment with .NET Framework 4.8 (the dotnet48 recipe) the launcher got through. With Wine's own Direct3D on the default engine r30 the game then stopped at its own D3D9 error, CreateTexture of a 960x540 D3DFMT_D24S8 depth stencil render target failing with D3DERR_INVALIDCALL (the player's screenshot and log). With the game's mode set to DXMT on the Wine 11 engine r35 in the same environment the game ran: the menu, loading a previous save and a short 5 minute segment (the player's screenshot of the game's settings). .NET 4.8 is required, in the player's words.",
+  "notes": "The remaster of Gearbox's 2009 shooter looter, republished by 2K, a DirectX 11 game by its store page. Its launcher crashes on Wine Mono. With .NET Framework 4.8 added from the environment's Windows components, the game ran on a base M3 with DXMT on the Wine 11 engine r35: the menu, a saved game and a short segment (highball-db#1745).",
   "knownIssues": [
     {
       "symptom": "The game doesn't start: its launcher, a WPF program, crashes at once with a NullReferenceException from DirectWrite's CreateCustomFontCollection (M3, Wine 11 r34 and r35, every graphics mode, highball-db#1745)",
-      "cause": "not diagnosed. The launcher runs on Wine Mono, Wine's stand in for .NET, and its WPF fails loading a font collection from a folder",
-      "fix": "none confirmed. Untested: .NET Framework 4.8 from the environment's Windows components, so the launcher runs on the real .NET"
+      "cause": "the launcher, a WPF program, fails on Wine Mono, Wine's stand in for .NET, while WPF loads a font collection from a folder. On the real .NET Framework 4.8 it gets through",
+      "fix": ".NET Framework 4.8 from the environment's Windows components (the dotnet48 recipe), confirmed by the reporter with DXMT on the Wine 11 engine r35 (highball-db#1745, 2026-12-14)"
+    },
+    {
+      "symptom": "With Wine's own Direct3D the game stops at its own error: CreateTexture of a D3DFMT_D24S8 depth stencil render target fails with D3DERR_INVALIDCALL (M3, Wine 10 r30, .NET 4.8 installed, highball-db#1745)",
+      "cause": "not diagnosed",
+      "fix": "the DXMT mode, with which the game ran on the Wine 11 engine r35"
     }
   ],
   "launchArgs": null,

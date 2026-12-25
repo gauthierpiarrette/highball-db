@@ -1,0 +1,14 @@
+{
+  "id": "meltdown-crew",
+  "title": "Meltdown Crew",
+  "steam_appid": 4824220,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by toughguy1224 (highball-db#1832, 2026-12-16), Apple M5, macOS 27.0.1, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, DXMT, rated 5 of 5 after 4 minutes: with the Steam id given and the steam, vcrun2022 and d3dx9 recipes. Frames drop while the camera moves, and D3DMetal runs smoother, in the player's words. Not verified by the maintainer.",
+  "notes": "Meltdown Games' online co-op physics game about keeping a failing nuclear reactor running, published by Duhndal, out on Steam in December 2026. The demo has its own page. Reported perfect on a base M5 with DXMT on the default engine r30 in a 4 minute session, with frame drops while the camera moves that the player found smoother with D3DMetal.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

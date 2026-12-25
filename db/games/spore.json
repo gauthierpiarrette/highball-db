@@ -1,0 +1,14 @@
+{
+  "id": "spore",
+  "title": "SPORE™",
+  "steam_appid": 17390,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by Harkyann-FG (highball-db#1831, 2026-12-16), Apple M2, macOS 27.0.1, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, DXMT, rated 5 of 5 after 551 minutes: with the Steam id given and the steam and vcrun2022 recipes. Played from the cell stage to the space stage in one go with no problem. Not verified by the maintainer.",
+  "notes": "Maxis' 2008 evolution game, published by Electronic Arts, a DirectX 9 game by its store page. Galactic Adventures, its expansion, has its own page. Reported perfect on a base M2 with DXMT on the default engine r30 over 551 minutes, from the cell stage to the space stage.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

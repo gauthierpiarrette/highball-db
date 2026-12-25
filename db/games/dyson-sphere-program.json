@@ -5,13 +5,18 @@
   "status": "community",
   "renderer": null,
   "anticheat": null,
-  "provenance": "Reported by gdncomm-audi-asmarandana (highball-db#1017, 2026-11-06), Apple M3, macOS 26.6.2, Highball 0.10.22, engine x64-sikarugir10.0_6-r28, DXMT, rated 4 of 5 after 66 minutes: leaving the game to the desktop sometimes hangs on a black screen, though the save is kept. Not tried with a large factory yet. Not verified by the maintainer.",
-  "notes": "Playable on an M3 with DXMT on the default engine (r28) over 66 minutes, not yet with a large factory. Leaving the game to the desktop sometimes hangs on a black screen, with the save kept.",
+  "provenance": "Reported by gdncomm-audi-asmarandana (highball-db#1017, 2026-11-06), Apple M3, macOS 26.6.2, Highball 0.10.22, engine x64-sikarugir10.0_6-r28, DXMT, rated 4 of 5 after 66 minutes: leaving the game to the desktop sometimes hangs on a black screen, though the save is kept. Not tried with a large factory yet. Not verified by the maintainer. badboy12138 (highball-db#1837, 2026-12-17), Apple M5, macOS 27.3, Highball 0.10.31, engine x64-crossover26.3-r35, D3DMetal, rated 5 of 5 after 51 minutes: with the Steam id given, the Metal HUD on, DXVK async shader compilation on, DLSS (MetalFX) on, Retina pixels at 100%, a 60 fps cap and the steam, vcrun2022, physx, fakejapanese, controller-sdl, flight-controls-raw-hid, corefonts, concrt140-native and dotnet48 recipes. Zooming with the mouse wheel jumps as if there were no levels in between. badboy12138 sent a second session on the same Mac, engine, mode and recipes, rated 5 of 5 after 39 minutes with nothing described (highball-db#1851, 2026-12-18). badboy12138 sent a third session on the same Mac, engine, mode and recipes, rated 5 of 5 after 36 minutes with nothing described (highball-db#1933, 2026-12-22).",
+  "notes": "Playable on an M3 with DXMT on the default engine (r28) over 66 minutes, not yet with a large factory. Leaving the game to the desktop sometimes hangs on a black screen, with the save kept. A base M5 rated it perfect with D3DMetal on the Wine 11 engine r35 over sessions of 51, 39 and 36 minutes, mouse wheel zoom jumping with no levels in between (highball-db#1837, #1851, #1933).",
   "knownIssues": [
     {
       "symptom": "Leaving the game to the desktop sometimes hangs on a black screen (M3, DXMT, Wine 10 r28)",
       "cause": "not diagnosed",
       "fix": "none known. The save is kept"
+    },
+    {
+      "symptom": "Zooming with the mouse wheel jumps as if there were no levels in between (M5, D3DMetal, Wine 11 r35, highball-db#1837)",
+      "cause": "not diagnosed",
+      "fix": "none known. Untested: Wine's precise scrolling turned off for the game, which a player used against jumpy wheel input in Queen's Domain (highball-db#1749)"
     }
   ],
   "launchArgs": null,

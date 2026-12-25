@@ -5,9 +5,15 @@
   "status": "community",
   "renderer": "dxmt",
   "anticheat": null,
-  "provenance": "Reported by santonow (highball-db#444, 2026-10-10), Apple M1 Pro, macOS 27.0, Highball 0.10.10, engine x64-sikarugir10.0_6-r21, DXMT, rated 5 of 5 after 2 minutes. Not verified by the maintainer. Second run by the same player (highball-db#454, 2026-10-11), DXMT, msync, rated 5 of 5 after 71 minutes.",
-  "notes": "Reported perfect on DXMT, the default mode, on an M1 Pro, over a 71-minute session after a first short one.",
-  "knownIssues": [],
+  "provenance": "Reported by santonow (highball-db#444, 2026-10-10), Apple M1 Pro, macOS 27.0, Highball 0.10.10, engine x64-sikarugir10.0_6-r21, DXMT, rated 5 of 5 after 2 minutes. Not verified by the maintainer. Second run by the same player (highball-db#454, 2026-10-11), DXMT, msync, rated 5 of 5 after 71 minutes. Sintekoz (highball-db#1784, 2026-12-13), Apple M4 Pro, macOS 27.2.1, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, DXMT, rated 5 of 5 after 30 minutes: with the Steam id given and the steam and vcrun2022 recipes. Pcres91 (highball-db#1951, 2026-12-22), Apple M2, macOS 27.0.1, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, DXMT, rated 5 of 5 after about an hour: with the Steam id given, the notes written into the environment field. About an hour played, up to the motel, perfect in full screen once in. On the first launch the picture froze on the studio logo in full screen at 1470x956 and 60 Hz while the game kept running, the menu buttons heard under the mouse, and Option Return to a window brought the picture back, then again to return to full screen. Player.log showed the main menu loaded, and the DXMT logs were empty. Steam ran with sync off though the environment is set to msync, which the player doesn't know to be related. crisnava (highball-db#1968, 2026-12-23), Apple M4 Max, macOS 27.2.1, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, DXVK, rated 5 of 5 after 51 minutes: with the Steam id given and the steam and vcrun2022 recipes.",
+  "notes": "Reported perfect on DXMT, the default mode, on an M1 Pro, over a 71-minute session after a first short one. An M4 Pro rated it perfect over 30 minutes with DXMT on the default engine r30 (highball-db#1784). A base M2 rated it perfect over about an hour with DXMT on the default engine r30, once Option Return had cleared a picture frozen on the studio logo at the first launch, and an M4 Max perfect over 51 minutes with DXVK on r30 (highball-db#1951, #1968).",
+  "knownIssues": [
+    {
+      "symptom": "On the first launch the picture froze on the studio logo in full screen while the game kept running, its menu heard under the mouse (base M2, DXMT, Wine 10 r30, 1470x956 at 60 Hz, highball-db#1951)",
+      "cause": "not diagnosed. Player.log showed the main menu loaded, and DXMT's logs were empty",
+      "fix": "the player's own: press Option Return to go to a window, which brings the picture back, then again for full screen"
+    }
+  ],
   "launchArgs": null,
   "lastVerified": null
 }

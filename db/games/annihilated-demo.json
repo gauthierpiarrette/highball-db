@@ -1,0 +1,14 @@
+{
+  "id": "annihilated-demo",
+  "title": "Annihilated Demo",
+  "steam_appid": 4099940,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by gen-mihya (highball-db#1857, 2026-12-18), Apple M6, macOS 27.2.1, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, DXVK, rated 5 of 5 after 2 minutes: with the Steam id given and the steam recipe, named 勇者パーティはぜんめつしました。 Demo in the report. Not verified by the maintainer.",
+  "notes": "The free demo of Death Kumiai's story driven roguelite RPG about carrying a fallen hero out of a cursed dungeon, published by Flashlight Games, named 勇者パーティはぜんめつしました。 on its Japanese store page. Reported perfect on an Apple M6 with DXVK on the default engine r30 in a 2 minute session.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

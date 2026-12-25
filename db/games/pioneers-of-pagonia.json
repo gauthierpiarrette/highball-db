@@ -1,0 +1,30 @@
+{
+  "id": "pioneers-of-pagonia",
+  "title": "Pioneers of Pagonia",
+  "steam_appid": 2155180,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by dannykorpan (highball-db#1844, 2026-12-17), Apple M4 MacBook Air with a 10 core GPU and 24 GB, macOS 27.2.1, engine x64-crossover26.3-r28, D3DMetal, msync, rated 4 of 5 in a report written by hand: game version 1.5.5, Steam id given. It needs D3DMetal 4.0 beta 3, which the engine r28 carries, while later revisions ship D3DMetal 3 and the game fails its hardware check, in the player's words. Of the later Wine 11 revisions the even ones (r30, r32, r34) carry D3DMetal 4 as well, by their engine manifests (read here, not run). The Steam launch options -NoDX12DeviceFactory -NoDX12SDKVersionCheck are required. About 60 fps (15 ms of GPU time) on the tutorial map at 2560x1440 in a window on the Low preset with the best texture filter, bloom, fog and SSAO, and in fullscreen at 3360x1890 with FSR at 200%, 60 fps on Low and about 53 on Medium. The Medium preset's values crash the game at start with the Metal assertion 'MTLTextureDescriptor sampleCount (8) is not supported by device', every time, with D3DM_MTL4 at 0 and at 1, while Low and High start fine. Texture quality is locked to Low, the game seeing under 3 GB of video memory. The minimap draws correctly. The window doesn't keep its size and opens at 1027x612. Not verified by the maintainer.",
+  "notes": "Envision Entertainment's settlement building strategy game, published by Headup, out on Steam in December 2025 and a DirectX 12 game by its store page. Reported playable on a base M4 MacBook Air with D3DMetal 4.0 beta 3 on the Wine 11 engine r28 at about 60 fps on Low, with the launch options -NoDX12DeviceFactory -NoDX12SDKVersionCheck. With D3DMetal 3 the game fails its hardware check, by the report.",
+  "knownIssues": [
+    {
+      "symptom": "The game fails its hardware check with D3DMetal 3 (M4, highball-db#1844)",
+      "cause": "the game's own check, by the report. It passes with D3DMetal 4.0 beta 3",
+      "fix": "the Wine 11 engine r28, which carries D3DMetal 4.0 beta 3, with -NoDX12DeviceFactory -NoDX12SDKVersionCheck as Steam launch options. Untested: the later even revisions r30, r32 and r34, which carry D3DMetal 4 too"
+    },
+    {
+      "symptom": "The Medium preset's values crash the game at start with 'MTLTextureDescriptor sampleCount (8) is not supported by device' (M4, D3DMetal 4.0 beta 3, Wine 11 r28, highball-db#1844)",
+      "cause": "most likely 8x multisampling, which Apple's GPUs don't offer (they stop at 4x), a guess from the assertion",
+      "fix": "the Low or High preset, which start fine, for the reporter"
+    },
+    {
+      "symptom": "The window doesn't keep its size and opens at 1027x612 (M4, Wine 11 r28, highball-db#1844)",
+      "cause": "not diagnosed",
+      "fix": "none known"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

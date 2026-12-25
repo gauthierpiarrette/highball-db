@@ -1,0 +1,42 @@
+{
+  "id": "mount-blade-ii-bannerlord",
+  "kind": "game",
+  "title": "Mount & Blade II: Bannerlord",
+  "requires": [],
+  "steps": [
+    {
+      "type": "registry",
+      "key": "HKCU\\Software\\Wine\\AppDefaults\\TaleWorlds.MountAndBlade.Launcher.exe\\DllOverrides",
+      "name": "gameoverlayrenderer64",
+      "valueType": "REG_SZ",
+      "data": ""
+    },
+    {
+      "type": "registry",
+      "key": "HKCU\\Software\\Wine\\AppDefaults\\TaleWorlds.MountAndBlade.Launcher.exe\\DllOverrides",
+      "name": "gameoverlayrenderer",
+      "valueType": "REG_SZ",
+      "data": ""
+    },
+    {
+      "type": "registry",
+      "key": "HKCU\\Software\\Wine\\AppDefaults\\Bannerlord.exe\\DllOverrides",
+      "name": "gameoverlayrenderer64",
+      "valueType": "REG_SZ",
+      "data": ""
+    },
+    {
+      "type": "registry",
+      "key": "HKCU\\Software\\Wine\\AppDefaults\\Bannerlord.exe\\DllOverrides",
+      "name": "gameoverlayrenderer",
+      "valueType": "REG_SZ",
+      "data": ""
+    },
+    {
+      "type": "note",
+      "text": "With Steam's overlay, GameOverlayRenderer64.dll, loaded in the game, the main menu stayed black after the loading screen in borderless and windowed mode on the default engine r30 with DXMT, while sound and the cursor worked. With the overlay's two DLLs disabled the menu draws, confirmed by the player with the Steam copy on an M2 (highball#963, 2026-12-24), who disabled them for the whole environment and restarted Steam. This fix disables them for the game's two programs only, TaleWorlds.MountAndBlade.Launcher.exe, which Steam starts, and Bannerlord.exe, which the launcher starts, so every other game keeps the overlay. The per-program form is the one Wine reads for Fort Solis and Warframe and is not yet confirmed on this game. Nothing else in the environment changes. On the Epic copy there is no Steam overlay and the setting does nothing."
+    }
+  ],
+  "knownIssues": [],
+  "lastVerified": null
+}

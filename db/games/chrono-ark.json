@@ -1,0 +1,14 @@
+{
+  "id": "chrono-ark",
+  "title": "Chrono Ark",
+  "steam_appid": 1188930,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by David2215 (highball-db#1892, 2026-12-20), Apple M4, macOS 26.7.3, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, DXVK by the report (the environment's mode is DXMT), rated 5 of 5 after 1 minute: with the Steam id given and the steam and vcrun2022 recipes. Not verified by the maintainer.",
+  "notes": "Al Fine's 2024 single player roguelike that mixes deckbuilding with a party based RPG. Reported perfect on a base M4 in a 1 minute session on the default engine r30, DXVK by the report in an environment set to DXMT.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

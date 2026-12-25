@@ -1,0 +1,42 @@
+{
+  "id": "battlefield-4",
+  "title": "Battlefield 4™",
+  "steam_appid": 1238860,
+  "status": "community",
+  "renderer": null,
+  "anticheat": {
+    "names": [
+      "PunkBuster",
+      "FairFight"
+    ],
+    "macVerdict": "warning",
+    "note": "anti-cheat present, neither a kernel driver. No report got far enough to show what it does (highball-db#1910 to #1912)"
+  },
+  "provenance": "Reported by UPBoss111 (highball-db#1910, 2026-12-21), Apple M5, macOS 26.6, engine and Highball version not stated, DXMT, rated 2 of 5: named Battlefield 4 / Steam in a report filled in by hand, with no environment or session. A black screen opens and nothing else happens, with a DirectX error E_INVALIDARG. The EA app's sign in draws properly only with DXVK, not with DXMT or D3DMetal. Not verified by the maintainer. UPBoss111 (highball-db#1911, 2026-12-21), Apple M5, macOS 26.6, engine and Highball version not stated, D3DMetal, rated 1 of 5: named Battlefield 4 / Steam in a report filled in by hand, with no environment or session. After the initialising screen the EA app crashes and the game stops at once, as far as Steam can tell. UPBoss111 (highball-db#1912, 2026-12-21), Apple M5, macOS 26.6, engine and Highball version not stated, DXVK, rated 2 of 5: named Battlefield 4 / Steam in a report filled in by hand, with no environment or session. The game starts and the loading cursor at the top right turns for a few seconds, then it freezes, and Steam freezes as well.",
+  "notes": "DICE's 2013 shooter, published by Electronic Arts. Its Steam copy needs EA's online activation and the EA app, by its store page. Are We Anti-Cheat Yet lists PunkBuster and FairFight, neither of them a kernel driver. One player on a base M5 hasn't got it to play with any graphics mode: a black screen with DXMT, the EA app and the game crashing with D3DMetal, and a freeze that takes Steam with it on DXVK, while the EA app's sign in draws only with DXVK (highball-db#1910, #1911, #1912). The engine isn't stated in any of the three.",
+  "knownIssues": [
+    {
+      "symptom": "With DXMT a black screen opens and nothing else happens, with a DirectX error E_INVALIDARG (M5, highball-db#1910)",
+      "cause": "not diagnosed",
+      "fix": "none known"
+    },
+    {
+      "symptom": "With D3DMetal the EA app and the game both crash after the initialising screen, and Steam sees the game as stopped (M5, highball-db#1911)",
+      "cause": "not diagnosed",
+      "fix": "none known"
+    },
+    {
+      "symptom": "With DXVK the game starts and the loading cursor turns for a few seconds, then the game freezes and Steam with it (M5, highball-db#1912)",
+      "cause": "not diagnosed",
+      "fix": "none known"
+    },
+    {
+      "symptom": "The EA app's sign in draws properly only with DXVK, not with DXMT or D3DMetal (M5, highball-db#1910)",
+      "cause": "not diagnosed",
+      "fix": "none known"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

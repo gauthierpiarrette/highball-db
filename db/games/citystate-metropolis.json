@@ -1,0 +1,25 @@
+{
+  "id": "citystate-metropolis",
+  "title": "Citystate Metropolis",
+  "steam_appid": 2828020,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by gakera (highball-db#1930, 2026-12-21), Apple M3 Max, macOS 27.2.1, Highball 0.10.31, engine x64-crossover26.3-r35, D3DMetal by the report (the environment's mode is DXMT), rated 4 of 5 after 127 minutes: with the Steam id given and the steam and vcrun2022 recipes. 127 minutes with Apple's D3DMetal and no graphical glitches noticed. The environment shows DXMT, which the player had tried earlier while troubleshooting, and D3DMetal was checked to be active for the run. Unity used Direct3D 11 after trying Direct3D 12. In short samples in the city, after warming up, about 50 fps with D3DMetal, 30 with DXMT and 22.5 with DXVK, D3DMetal the smoothest. With DXMT the terrain disappeared when zooming into a city of about 72,000 people, leaving roads, buildings and trees floating, through a restart, until Terrain Tessellation was turned off, which brought the ground back at once. On another DXMT load the screen stayed at 1% while the city ran, until windowed mode showed it, and reloading in the same session displayed normally. No corrupt saves. Not verified by the maintainer.",
+  "notes": "Andy Sztark's city builder with procedurally generated buildings and grid-less zoning, in Early Access on Steam since December 2026, a DirectX 12 game by its store page, which ran on Direct3D 11 here by the report. Reported playable on an M3 Max on the Wine 11 engine r35 over 127 minutes with D3DMetal, at about 50 fps in the city against 30 with DXMT and 22.5 with DXVK, with no glitches on D3DMetal.",
+  "knownIssues": [
+    {
+      "symptom": "With DXMT the terrain disappears when zooming into a large city (about 72,000 people), leaving roads, buildings and trees floating (M3 Max, Wine 11 r35, highball-db#1930)",
+      "cause": "not diagnosed",
+      "fix": "turn Terrain Tessellation off in the game, which brought the ground back at once for the reporter, or play with D3DMetal"
+    },
+    {
+      "symptom": "On one DXMT load the screen stayed at 1% while the city was running (M3 Max, Wine 11 r35, highball-db#1930)",
+      "cause": "not diagnosed",
+      "fix": "switching to windowed mode showed the city, and reloading in the same session displayed normally, for the reporter"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

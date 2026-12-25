@@ -1,0 +1,25 @@
+{
+  "id": "ace-combat-8-wings-of-theve-demo",
+  "title": "ACE COMBAT 8: WINGS OF THEVE - DEMO",
+  "steam_appid": 5513840,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by flacknabe-cpu (highball#946, 2026-12-19), MacBook Pro 14-inch Apple M1 Pro with 16 GB, macOS 27.2.1, Highball 0.10.31, D3DMetal, not rated (a report on the app's own tracker): started from Steam with no launch arguments. On the Wine 11 engine x64-crossover26.3-r34, which carries D3DMetal 4.0 beta 3, the demo reached play and its replays, and with HB_D3D12_TSSHIM=0 still reached the main menu. On r35 the screen stayed black with no Metal HUD until the game exited, and on the Wine 10 engine r31 (D3DMetal 4.0 beta 2 by the report) it stayed black for over 6 minutes. Borderless at 1800x1169, DLSS on Ultra Performance, every advanced setting on Low, a 30 fps limit, VSync, bloom, motion blur and async compute off and HDR on: the Metal HUD showed MetalFX temporal upscaling from 600x375, 30 fps in the main menu (the limit), about 21 to 22 fps in play and 22 to 23 in replays, the image much degraded. Two performance mods helped a little and were removed for the final test. D3DMetal 4.0 beta 3 looks important here, though the player can't confirm it's the only factor. Not verified by the maintainer.",
+  "notes": "The free demo of Bandai Namco's ACE COMBAT 8: WINGS OF THEVE, the campaign up to mission 4, out on Steam in December 2026 with Denuvo Anti-Tamper by its store page. On an M1 Pro it reaches play only on the Wine 11 engine r34, the revision with D3DMetal 4.0 beta 3, at about 21 to 22 fps even on the lowest settings with DLSS (MetalFX) on Ultra Performance, while r35 and the Wine 10 engine r31 stay black (highball#946).",
+  "knownIssues": [
+    {
+      "symptom": "The screen stays black, with no Metal HUD, on the Wine 11 engine r35 and on the Wine 10 engine r31 (M1 Pro, D3DMetal, highball#946)",
+      "cause": "not diagnosed. The revision that works, r34, is the one with D3DMetal 4.0 beta 3, which the player thinks matters, not confirmed",
+      "fix": "the Wine 11 engine x64-crossover26.3-r34, picked for the environment under Advanced, Engine"
+    },
+    {
+      "symptom": "About 21 to 22 fps in play even on the lowest settings with DLSS (MetalFX) on Ultra Performance, the image much degraded (M1 Pro, D3DMetal 4.0 beta 3, Wine 11 r34, highball#946)",
+      "cause": "not diagnosed",
+      "fix": "none known"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

@@ -1,0 +1,20 @@
+{
+  "id": "datacenter-tycoon",
+  "title": "DataCenter Tycoon",
+  "steam_appid": 5458740,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by Superjamp (highball-db#1767, 2026-12-12), Apple M4 Pro, macOS 27.2.1, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, DXMT, rated 5 of 5 after 38 minutes: with the Steam id given and the steam recipe. Not verified by the maintainer. kubolbubolx (highball-db#1908, 2026-12-20), Apple M4, macOS 27.2.1, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, D3DMetal by the report (the environment's mode is DXMT), rated 3 of 5 after 428 minutes: with the Steam id given and the steam and vcrun2022 recipes, named Data Center Tycoon. On very low settings at 1080p it's somewhat bearable, in the player's words. osiris2k9 (highball-db#1974, 2026-12-23), Apple M5, macOS 27.2.1, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, D3DMetal by the report (the environment's mode is DXMT), rated 5 of 5 after 39 minutes: with the Steam id given and the steam and vcrun2022 recipes, named Data Center Tycoon.",
+  "notes": "BaquDev's simulation game about building a data center from a garage rack to a hall of servers, solo or in online co-op, out on Steam in December 2026. Its store page asks for DirectX 12, which DXMT doesn't provide, so the game most likely has a Direct3D 11 path too (not checked). Reported perfect on an M4 Pro with DXMT on the default engine r30 over 38 minutes. A base M4 rated it playable with workarounds over 428 minutes on the default engine r30, D3DMetal by the report in an environment set to DXMT, somewhat bearable on very low settings at 1080p (highball-db#1908). A base M5 rated it perfect over 39 minutes on the default engine r30, D3DMetal by the report in an environment set to DXMT (highball-db#1974).",
+  "knownIssues": [
+    {
+      "symptom": "Heavy on a base M4, somewhat bearable only on very low settings at 1080p (D3DMetal by the report, Wine 10 r30, highball-db#1908)",
+      "cause": "not diagnosed",
+      "fix": "very low settings at 1080p, for the reporter"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

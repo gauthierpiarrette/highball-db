@@ -5,13 +5,23 @@
   "status": "community",
   "renderer": null,
   "anticheat": null,
-  "provenance": "Reported by Denis-Rubtsov (highball-db#630, 2026-10-22), Apple M1, macOS 26.6.2, Highball 0.10.22, engine x64-sikarugir10.0_6-r28, DXMT, rated 4 of 5 after 2 hours at 1680x1050 with the default graphics settings. Not verified by the maintainer.",
-  "notes": "Reported playable over two hours on an M1 with the default engine and DXMT, at 1680x1050 with the game's default settings, with freezes in some cutscenes. Nothing was measured here.",
+  "provenance": "Reported by Denis-Rubtsov (highball-db#630, 2026-10-22), Apple M1, macOS 26.6.2, Highball 0.10.22, engine x64-sikarugir10.0_6-r28, DXMT, rated 4 of 5 after 2 hours at 1680x1050 with the default graphics settings. Not verified by the maintainer. arulagarwal (highball-db#1772, 2026-12-12), Apple M4 Pro, macOS 26.6.2, Highball 0.10.31, engine x64-crossover26.3-r31, Wine's own Direct3D with msync, rated 4 of 5: the Ubisoft Connect copy, not Steam's. The game ran on Wine's own Direct3D, which the player keeps for Assassin's Creed II in the same environment, started from a Highball pin through Ubisoft Connect: about 21 minutes in the player's follow up the same day, quit normally, with no crash, sound working and no cutscene freeze so far. The minor issues were all about getting Ubisoft Connect up: a pin added by hand for UbisoftConnect.exe stopped showing in the library after Highball 0.10.30, and Connect's window never painted on Wine's own Direct3D (see the known issues). Connect's in-game overlay was on by default, the player turned it off under Settings, Interface in the current client.",
+  "notes": "Reported playable over two hours on an M1 with the default engine and DXMT, at 1680x1050 with the game's default settings, with freezes in some cutscenes. Nothing was measured here. The Ubisoft Connect copy ran on an M4 Pro with Wine's own Direct3D on the Wine 11 engine r31, about 21 minutes with no crash, with Connect started from its own pin in DXMT mode (highball-db#1772).",
   "knownIssues": [
     {
       "symptom": "Freezes in some cutscenes (reported on an M1, macOS 26.6.2, DXMT, engine r28)",
       "cause": "not measured",
       "fix": "none known"
+    },
+    {
+      "symptom": "Ubisoft Connect's window never appears with the environment on Wine's own Direct3D, though Connect runs and signs in (M4 Pro, Wine 11 r31, highball-db#1772)",
+      "cause": "not diagnosed. The Ubisoft Connect launcher's own known issue",
+      "fix": "the player's own: a separate pin for upc.exe (Program Files (x86)/Ubisoft/Ubisoft Game Launcher) with its own graphics mode set to DXMT and WINE_SIMULATE_WRITECOPY=1, while the game's pin keeps Wine's own Direct3D. Starting the game's pin then starts Connect in the background, without its window, and hands over to ACBSP.exe"
+    },
+    {
+      "symptom": "A pin added by hand for UbisoftConnect.exe no longer shows in the library or in search since Highball 0.10.30, though the environment still lists it (M4 Pro, highball-db#1772)",
+      "cause": "not diagnosed. Most likely Highball takes the pin for its built in Ubisoft Connect launcher, which has the same path and is hidden while its install counts as failed, the player's reading",
+      "fix": "the player's own: pin upc.exe from the same folder instead, the client UbisoftConnect.exe starts. It shows under Programs"
     }
   ],
   "launchArgs": null,

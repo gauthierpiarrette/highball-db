@@ -1,0 +1,14 @@
+{
+  "id": "hunting-simulator-3",
+  "title": "Hunting Simulator 3",
+  "steam_appid": 2482760,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by Urriel (highball-db#1936, 2026-12-22), Apple M5 Max, macOS 27.2.1, Highball 0.10.31, engine x64-crossover26.3-r34, D3DMetal, rated 5 of 5 after 47 minutes: with the Steam id given, Retina pixels at 100% and the steam, ubisoft-connect and vcrun2022 recipes. Not verified by the maintainer.",
+  "notes": "Nacon Studio Ghent's open world hunting game with a dog by your side, published by Nacon, out on Steam in October 2026, a DirectX 12 game by its store page, with a MyNacon account that links to Steam. Reported perfect on an M5 Max with D3DMetal on the Wine 11 engine r34 over 47 minutes.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

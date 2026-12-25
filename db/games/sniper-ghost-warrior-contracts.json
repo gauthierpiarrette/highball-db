@@ -5,13 +5,18 @@
   "status": "community",
   "renderer": null,
   "anticheat": null,
-  "provenance": "Reported by kakapiilub (highball-db#61, 2026-09-15), Apple M5, macOS 26.6.2, Highball 0.9.19, the Wine 11 engine x64-crossover26.3-r8: launches but is not playable, textures and assets do not load. No log came with it, and the thread closed after a month without a reply (2026-10-19). Not verified by the maintainer.",
-  "notes": "Launches without its textures and assets for the one report so far, on an early Wine 11 engine (r8). Not diagnosed, and not tried on a current engine.",
+  "provenance": "Reported by kakapiilub (highball-db#61, 2026-09-15), Apple M5, macOS 26.6.2, Highball 0.9.19, the Wine 11 engine x64-crossover26.3-r8: launches but is not playable, textures and assets do not load. No log came with it, and the thread closed after a month without a reply (2026-10-19). Not verified by the maintainer. UPBoss111 (highball-db#1916, 2026-12-21), Apple M5, macOS 26.6, engine and Highball version not stated, D3DMetal, rated 4 of 5: named SGW Contracts / Steam in a report filled in by hand, with no environment, session or engine. 25 to 35 fps throughout a two hour session on the Altai Mountains map (30 to 35 until the player edited the report on 2026-12-24). The mouse often comes loose from the crosshair, and the screen may then lock if the pointer ends up in a corner.",
+  "notes": "Launches without its textures and assets for the one report so far, on an early Wine 11 engine (r8). Not diagnosed, and not tried on a current engine. A base M5 rated it playable with D3DMetal at 25 to 35 fps over a two hour session, engine not stated, with the mouse often coming loose from the crosshair (highball-db#1916).",
   "knownIssues": [
     {
       "symptom": "Launches, but textures and assets do not load",
       "cause": "not diagnosed (no log)",
-      "fix": "none known. Untested on current engines"
+      "fix": "none known. A later player on a base M5 played two hours with D3DMetal, with nothing said about missing textures (highball-db#1916)"
+    },
+    {
+      "symptom": "The mouse often comes loose from the crosshair, and the screen may lock if the pointer ends up in a corner (M5, D3DMetal, highball-db#1916)",
+      "cause": "not diagnosed. A screen that locks from a corner is most likely a macOS hot corner, a guess",
+      "fix": "none known"
     }
   ],
   "launchArgs": null,

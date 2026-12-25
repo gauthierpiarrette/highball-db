@@ -1,0 +1,14 @@
+{
+  "id": "jusant",
+  "title": "Jusant",
+  "steam_appid": 1977170,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by JefJefferson (highball-db#1896, 2026-12-20), Apple M4, macOS 27.2, Highball 0.10.31, engine x64-crossover26.3-r35, D3DMetal, rated 5 of 5 after 71 minutes: with the Steam id given and the steam, ea-app and vcrun2022 recipes, wsock32 loaded native first and DXMT_ALLOW_CROSS_PROCESS_SWAPCHAIN=1 set. It works perfectly even at higher graphics settings, in the player's words. Not verified by the maintainer.",
+  "notes": "DON'T NOD's 2023 meditative climbing and puzzle game. Its store page makes DirectX 12 with Shader Model 6.6 mandatory, which DXMT doesn't provide. Reported perfect on a base M4 with D3DMetal on the Wine 11 engine r35 over 71 minutes, even at higher graphics settings.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

@@ -5,9 +5,15 @@
   "status": "community",
   "renderer": "d3dmetal",
   "anticheat": null,
-  "provenance": "Reported by BH1107 (highball-db#489, 2026-10-14), Apple M1, macOS 27.0.1, Highball 0.10.10, engine x64-sikarugir10.0_6-r21, D3DMetal, recipes steam and vcrun2022, rated 5 of 5 after 61 minutes. Not verified by the maintainer.",
-  "notes": "Reported perfect on D3DMetal on the default engine for an hour on an M1.",
-  "knownIssues": [],
+  "provenance": "Reported by BH1107 (highball-db#489, 2026-10-14), Apple M1, macOS 27.0.1, Highball 0.10.10, engine x64-sikarugir10.0_6-r21, D3DMetal, recipes steam and vcrun2022, rated 5 of 5 after 61 minutes. Not verified by the maintainer. Warmlatte (highball-db#1935, 2026-12-22), Apple M2, macOS 26.5.1, engine x64-sikarugir10.0_6-r30, Highball version not stated, D3DMetal, rated 3 of 5: with the Steam id given, in a report filled in by hand for a friend's 8 GB Mac (macOS build 25F80), with the Windows Steam in the environment, 96 dpi and a 48 kHz output. Single player works. With msync, creating or joining a multiplayer lobby froze the picture while the music kept playing, and the game exited about three minutes later, hosting alone included. Turning the in-game voice chat off didn't help. With Synchronization set to None in the environment's Compatibility settings, voice chat still off, a multiplayer connection worked, as the player confirmed, with no trace of that run and neither both hosting and joining nor a full hunt tested. In both captured failures Steam logged StartVoiceRecording() and 'Created OPUS PLC voice encoder' in the same second, voice chat on or off, and the game process disappeared about 183 seconds later while Steam's main process lived on. Both Highball logs show 'Assertion failed: !status' in dlls/mmdevapi/mmdevapi_private.h line 67 and Steam worker thread errors, one also 'fatal stalled cross-thread pipe', observations rather than a confirmed cause in the reporter's words. Steam's own microphone test worked, and the Steam overlay off, macOS Limit IP Address Tracking off and a mobile hotspot changed nothing.",
+  "notes": "Reported perfect on D3DMetal on the default engine for an hour on an M1. On a base M2 with 8 GB single player works with D3DMetal on the default engine r30, while with msync a multiplayer lobby freezes the picture and the game exits about three minutes later. Synchronization set to None let the player connect (highball-db#1935, see the known issues).",
+  "knownIssues": [
+    {
+      "symptom": "With msync, creating or joining a multiplayer lobby freezes the picture while the music plays on, and the game exits about three minutes later, even hosting alone (M2 8 GB, D3DMetal, Wine 10 r30, highball-db#1935)",
+      "cause": "not diagnosed. Steam starts voice recording as the lobby opens, voice chat on or off, and both logs show an assertion in Wine's audio code (mmdevapi_private.h line 67), the reporter's observations, not a confirmed cause",
+      "fix": "set Synchronization to None in the environment's settings, under Compatibility (it applies to the whole environment), which let the player connect with voice chat off. Hosting and joining weren't both confirmed, nor a full hunt or voice chat on"
+    }
+  ],
   "launchArgs": null,
   "lastVerified": null
 }

@@ -1,0 +1,20 @@
+{
+  "id": "unplagued",
+  "title": "Unplagued",
+  "steam_appid": 3062930,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by Florexxxx (highball-db#1807, 2026-12-14), Apple M1, macOS 27.0, Highball 0.10.31, engine x64-crossover26.3-r29, DXVK, rated 4 of 5 after 2 minutes: named Unplagued with no Steam id, with the steam recipe, taken to be the Steam release (3062930). Some controls weren't working, maybe the game's own fault in the player's words. Not verified by the maintainer.",
+  "notes": "Euphoric Brothers' multiplayer co-op medieval horror game about plague doctors, out on Steam in 2024. Reported playable on a base M1 with DXVK on the Wine 11 engine r29 in a 2 minute session, with some controls not working.",
+  "knownIssues": [
+    {
+      "symptom": "Some controls don't work (M1, DXVK, Wine 11 r29, highball-db#1807)",
+      "cause": "not diagnosed. Which controls, and whether the game itself is at fault, isn't known",
+      "fix": "none known"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

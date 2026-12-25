@@ -1,0 +1,14 @@
+{
+  "id": "bloodshed",
+  "title": "Bloodshed",
+  "steam_appid": 2747550,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by obamacarefan (highball-db#1914, 2026-12-21), Apple M5 Pro, macOS 26.7, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, DXMT, rated 5 of 5 after 34 minutes: named Bloodshed with no Steam id and no recipes in the environment, the copy not stated, taken to be com8com1 Software's game on Steam (2747550). Not verified by the maintainer.",
+  "notes": "com8com1 Software's retro styled roguelite survivors shooter, published by Headup in 2025, a DirectX 10 game by its store page. Reported perfect on an M5 Pro with DXMT on the default engine r30 over 34 minutes, in an environment with no store's recipe.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

@@ -1,0 +1,20 @@
+{
+  "id": "liars-bar",
+  "title": "Liar's Bar",
+  "steam_appid": 3097560,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by Icelino (highball-db#1987, 2026-12-24), Apple M3 Pro, macOS 27.2.1, Highball 0.10.31, engine x64-crossover26.3-r35, D3DMetal by the report (the environment's mode is DXMT), rated 4 of 5 after 1 minute: with the Steam id given, DLSS (MetalFX) on, Retina pixels at 100% and the steam, vcrun2022, corefonts and dotnet48 recipes. It needs Microsoft's fonts installed, in the player's words. Not verified by the maintainer.",
+  "notes": "Curve Animation's multiplayer bluffing game of Liar's Dice and Liar's Deck at a table of four, in Early Access on Steam since October 2024, a DirectX 11 game by its store page. Reported playable on an M3 Pro in a 1 minute session on the Wine 11 engine r35, D3DMetal by the report in an environment set to DXMT, needing Microsoft's fonts in the player's words.",
+  "knownIssues": [
+    {
+      "symptom": "Needs Microsoft's fonts installed, in the player's words. What goes wrong without them isn't described (M3 Pro, Wine 11 r35, highball-db#1987)",
+      "cause": "not diagnosed",
+      "fix": "the Microsoft core fonts component (corefonts), which the player's environment had"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

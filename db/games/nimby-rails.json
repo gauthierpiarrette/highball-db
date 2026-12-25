@@ -5,13 +5,13 @@
   "status": "community",
   "renderer": null,
   "anticheat": null,
-  "provenance": "Reported by iljajj (highball-db#689, 2026-10-25), Apple M5, macOS 27.0.1, Highball 0.10.22, engine x64-sikarugir10.0_6-r28, DXMT environment, msync, rated 4 of 5 after a 7-minute session. Not verified by the maintainer.",
-  "notes": "Reported playable on the default engine with DXMT on an M5 after a short session. The game's speed indicator sits under the MacBook's notch, and moving around the map is hard with only a trackpad. Nothing was measured here.",
+  "provenance": "Reported by iljajj (highball-db#689, 2026-10-25), Apple M5, macOS 27.0.1, Highball 0.10.22, engine x64-sikarugir10.0_6-r28, DXMT environment, msync, rated 4 of 5 after a 7-minute session. Not verified by the maintainer. Isnubi (highball-db#1996, 2026-12-24), Apple M5 Pro, macOS 27.3.1, Highball 0.10.31, engine x64-sikarugir10.0_6-r30 (typed x64-sinkarugir10.0_6-r30), DXMT, rated 4 of 5 after some hours: named Steam with the Steam id given, on a 14 inch MacBook Pro, in a report with no environment or session. Tracks and stations built without issues, shortcuts and keyboard remapping work (the INSERT key's default control included), and no issues in play. The top centre menu sits behind the notch, out of reach. The report's two screenshots show the main menu in a full screen window and the game's top bar, its date and clock, cut by the notch.",
+  "notes": "Reported playable on the default engine with DXMT on an M5 after a short session. The game's speed indicator sits under the MacBook's notch, and moving around the map is hard with only a trackpad. Nothing was measured here. An M5 Pro rated it playable over some hours with DXMT on the default engine r30, with no issues in play but the top centre menu behind the MacBook Pro's notch, out of reach (highball-db#1996).",
   "knownIssues": [
     {
-      "symptom": "The game speed indicator is hidden under the notch on a MacBook",
+      "symptom": "The game speed indicator is hidden under the notch on a MacBook (highball-db#689), and the whole top centre menu with it, out of reach (M5 Pro 14 inch, DXMT, Wine 10 r30, highball-db#1996)",
       "cause": "the game draws its interface up to the top edge of the screen",
-      "fix": "none confirmed"
+      "fix": "none confirmed. A window instead of full screen kept the picture clear of the notch in Dimraeth, untested here"
     }
   ],
   "launchArgs": null,

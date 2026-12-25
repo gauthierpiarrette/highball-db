@@ -1,0 +1,14 @@
+{
+  "id": "drifter-star-evolution",
+  "title": "Drifter Star: Evolution",
+  "steam_appid": 4067130,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by DivineGaming0 (highball-db#1842, 2026-12-17), Apple M2, macOS 27.3, Highball 0.10.31, engine x64-crossover26.3-r35, D3DMetal, rated 5 of 5 after 2 minutes: with the Steam id given and the steam and vcrun2022 recipes. Not verified by the maintainer.",
+  "notes": "Kayla Studio's space game about growing from a rock into a galaxy by devouring everything, published by Happy Kayla in December 2025. Reported perfect on a base M2 with D3DMetal on the Wine 11 engine r35 in a 2 minute session.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}
