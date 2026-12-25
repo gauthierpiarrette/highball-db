@@ -5,9 +5,20 @@
   "status": "community",
   "renderer": null,
   "anticheat": null,
-  "provenance": "Reported by jurgenwigg (highball-db#1983, 2026-12-24), Apple M1, macOS 27.2.1, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, DXMT, rated 5 of 5 after 9 minutes: named RollerCoaster Tycoon® Deluxe with no Steam id, with the steam and vcrun2022 recipes, beside the the-sims-legacy-collection recipe from another game, taken to be the Steam release (285310). Installed and played, everything fine out of the box. Not verified by the maintainer.",
-  "notes": "Chris Sawyer's theme park builder, published by Atari, a DirectX 7 game by its store page, also sold on GOG. RollerCoaster Tycoon 3: Complete Edition has its own page. Reported perfect on a base M1 with DXMT on the default engine r30 in a 9 minute session, fine out of the box.",
-  "knownIssues": [],
+  "provenance": "Reported by jurgenwigg (highball-db#1983, 2026-12-24), Apple M1, macOS 27.2.1, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, DXMT, rated 5 of 5 after 9 minutes: named RollerCoaster Tycoon® Deluxe with no Steam id, with the steam and vcrun2022 recipes, beside the the-sims-legacy-collection recipe from another game, taken to be the Steam release (285310). Installed and played, everything fine out of the box. Not verified by the maintainer. jurgenwigg (highball-db#2006, 2026-12-25), the same Mac and engine with the same environment settings, rated 4 of 5 after 75 minutes on the GOG copy (the issue's title marks it [GOG]), DXMT: the tutorial does not work, which the reporter puts down to the video driver, and the game asked for the Loopy Landscapes CD with a box and two blank buttons until they imported the registry values its installer had not written (HKEY_CURRENT_USER, Software, Fish Technology Group, RollerCoaster Tycoon Setup) with regedit. Which store #1983's copy came from is not stated.",
+  "notes": "Chris Sawyer's theme park builder, published by Atari, a DirectX 7 game by its store page, also sold on GOG. RollerCoaster Tycoon 3: Complete Edition has its own page. Reported perfect on a base M1 with DXMT on the default engine r30 in a 9 minute session, fine out of the box. The same player rated the GOG copy playable over 75 minutes, the tutorial not working, after fixing a Loopy Landscapes CD prompt by hand in the registry (highball-db#2006).",
+  "knownIssues": [
+    {
+      "symptom": "The GOG copy asks for the Loopy Landscapes CD in a box with an empty drive field and two blank buttons (reported on an M1, Wine 10 r30, DXMT, highball-db#2006)",
+      "cause": "the reporter found the setup values under HKEY_CURRENT_USER\\Software\\Fish Technology Group\\RollerCoaster Tycoon Setup missing, which the install should have written, and adding them stopped the prompt. Why the install left them out was not looked into",
+      "fix": "import the values with regedit, from the Windows folder of the environment's drive, under HKEY_CURRENT_USER\\Software\\Fish Technology Group\\RollerCoaster Tycoon Setup: the strings Title Roll, Path and SetupPath set to the game's folder (C:\\Games\\RollerCoaster Tycoon Deluxe for the reporter), Executable rct.exe, FontFaceName MS Sans Serif, OKPrompt OK and CancelPrompt Cancel, and the DWORDs FontPointSize 12 (hex c), AddOn 1, and Language, CDKey and CharSet 0, all as in the .reg file on highball-db#2006 (credit jurgenwigg)"
+    },
+    {
+      "symptom": "The tutorial does not work (GOG copy, M1, Wine 10 r30, DXMT, highball-db#2006)",
+      "cause": "not diagnosed. The reporter saw a video driver problem",
+      "fix": "none known"
+    }
+  ],
   "launchArgs": null,
   "lastVerified": null,
   "verified": null
