@@ -5,8 +5,8 @@
   "status": "community",
   "renderer": null,
   "anticheat": null,
-  "provenance": "Reported by AYDJI (highball-db#106, 2026-09-17), Apple M4, macOS 27.0 as entered, Highball 0.9.6, engine x64-sikarugir10.0_6-r0, graphics mode not stated, rated 4 of 5 (playable, minor issues) at 1080p 75 Hz. Not verified by the maintainer.",
-  "notes": "This game has a native macOS version on Steam, so the Mac Steam app runs it directly without Highball. The Windows build was reported playable through Highball at 1080p and 75 Hz, mode not stated, with an occasional keyboard issue. No measurement here yet.",
+  "provenance": "Reported by AYDJI (highball-db#106, 2026-09-17), Apple M4, macOS 27.0 as entered, Highball 0.9.6, engine x64-sikarugir10.0_6-r0, graphics mode not stated, rated 4 of 5 (playable, minor issues) at 1080p 75 Hz. Not verified by the maintainer. K0rent (highball-db#2031, 2026-12-26), Apple M2, macOS 15.8.3, Highball 0.10.32, engine x64-sikarugir10.0_6-r30, DXMT, rated 5 of 5 after 107 minutes played through Highball. Not verified by the maintainer.",
+  "notes": "This game has a native macOS version on Steam, so the Mac Steam app runs it directly without Highball. The Windows build was reported playable through Highball at 1080p and 75 Hz, mode not stated, with an occasional keyboard issue. No measurement here yet. An M2 on macOS 15.8.3 rated the Windows build perfect over 107 minutes with DXMT on the default engine r30 (highball-db#2031).",
   "knownIssues": [
     {
       "symptom": "Keyboard input drops once in a while (reported, Windows build through Highball)",
