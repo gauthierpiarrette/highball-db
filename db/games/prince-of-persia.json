@@ -1,0 +1,30 @@
+{
+  "id": "prince-of-persia",
+  "title": "Prince of Persia",
+  "steam_appid": 19980,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by Janzsz (highball-db#2021, 2026-12-26), Apple M4, macOS 27.0.1, Highball 0.10.32, engine x64-crossover26.3-r34, DXVK, MSync, Windows 10, 96 dpi, DXVK async shader compilation on, a 60 fps cap and the controller-sdl recipe, rated 4 of 5 after 9 minutes: named Prince of Persia with no Steam id, the copy not stated, taken to be Ubisoft Montreal's 2008 game (19980), the Direct3D game of that exact name. Not verified by the maintainer.",
+  "notes": "Ubisoft Montreal's 2008 Prince of Persia, a Direct3D 9 game by its store page. Reported playable on a base M4 over 9 minutes with DXVK on the Wine 11 engine r34, with no drop in frame rate in the player's words (highball-db#2021). The player first installed the Visual C++ runtime the game ships, vcredist_x86.exe, with Run a Windows Program. Entering a new area stuttered, and with DXVK async shader compilation on the stutter gave way to black patches in the scenery that clear within half a second. The game first filled only a corner of the screen, until the player switched away from it and back.",
+  "knownIssues": [
+    {
+      "symptom": "Stutter on entering a new area, or with DXVK async shader compilation on, black patches in the scenery that clear within half a second (M4, DXVK, Wine 11 r34, highball-db#2021)",
+      "cause": "shader compilation in the player's words. With async on, DXVK leaves out what it draws until its shaders are ready",
+      "fix": "none known yet"
+    },
+    {
+      "symptom": "The game filled only a corner of the screen at first (M4, DXVK, Wine 11 r34, highball-db#2021)",
+      "cause": "not diagnosed",
+      "fix": "switch away from the game and back (Command-Tab), as the player did"
+    },
+    {
+      "symptom": "The game needs the Visual C++ runtime it ships (highball-db#2021)",
+      "cause": "the runtime is not in a new environment",
+      "fix": "run vcredist_x86.exe from the game's folder with Run a Windows Program in the environment's settings, as the player did"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}
