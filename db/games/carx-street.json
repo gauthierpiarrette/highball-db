@@ -1,0 +1,18 @@
+{
+  "id": "carx-street",
+  "title": "CarX Street",
+  "steam_appid": 1114150,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by Joe0chane (highball-db#2030, 2026-12-26), Apple M4 Pro, macOS 26.6, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, D3DMetal, MSync, Windows 10, 240 dpi, DXVK async shader compilation and DLSS (MetalFX) on, DLL overrides d3d8=n,b and dinput8=n,b in the environment, recipes steam, vcrun2022, xact and dotnet48, rated 5 of 5 after 5 minutes: named CarX Street with no Steam id, taken to be the Steam game (1114150) since the environment has Steam. Not verified by the maintainer.",
+  "notes": "CarX Technologies' street racing game, Direct3D 11 by its store page. Reported perfect on an M4 Pro over 5 minutes with D3DMetal on the default Wine 10 engine r30 (highball-db#2030). Steam sells a Mac version as well, not checked here.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null,
+  "nativeMac": {
+    "available": true,
+    "where": "Steam"
+  }
+}
