@@ -1,0 +1,18 @@
+{
+  "id": "tyranny",
+  "title": "Tyranny",
+  "steam_appid": 362960,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by Demivan (highball-db#2028, 2026-12-26), Apple M4, macOS 27.2.1, Highball 0.10.32, engine x64-sikarugir10.0_6-r31, DXVK as the game's own mode in an environment set to D3DMetal, MSync, Windows 10, 96 dpi, recipes steam and vcrun2022, rated 5 of 5 after 7 minutes. Not verified by the maintainer.",
+  "notes": "Obsidian's 2016 role-playing game, published by Paradox. Reported perfect on a base M4 over 7 minutes with DXVK on the default Wine 10 engine r31, the Steam copy (highball-db#2028). Steam sells a Mac version as well, not checked here.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null,
+  "nativeMac": {
+    "available": true,
+    "where": "Steam"
+  }
+}
