@@ -1,0 +1,14 @@
+{
+  "id": "sackboy-a-big-adventure",
+  "title": "Sackboy: A Big Adventure",
+  "steam_appid": 1599660,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by rembalo (highball-db#2033, 2026-12-26), Apple M5, macOS 26.7.3, Highball 0.10.32, engine x64-sikarugir10.0_6-r30, DXMT, MSync, Windows 10, 96 dpi, recipes steam and vcrun2022, rated 4 of 5 after 23 minutes: started from a shortcut of the player's own, named Sackboy with the Russian for direct launch, which runs the game with SteamAppId 1599660 set and an SDL mapping for an 8BitDo Ultimate 2 controller with SDL_JOYSTICK_MFI=0. What wasn't perfect isn't said. Not verified by the maintainer.",
+  "notes": "Sumo Digital's 3D platformer, published on PC by PlayStation. Reported playable on a base M5 over 23 minutes with DXMT on the default Wine 10 engine r30, started straight from its program with an 8BitDo Ultimate 2 controller (highball-db#2033).",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

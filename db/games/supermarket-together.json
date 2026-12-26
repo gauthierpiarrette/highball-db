@@ -1,0 +1,14 @@
+{
+  "id": "supermarket-together",
+  "title": "Supermarket Together",
+  "steam_appid": 2709570,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by squidyxxx34-prog (highball-db#2034, 2026-12-26), Apple M5, macOS 27.2.1, Highball 0.10.31, engine x64-crossover26.3-r35, D3DMetal, MSync, Windows 10, 96 dpi, recipes steam, vcrun2022, dotnet48 and assetto-corsa (the environment also holds Assetto Corsa), rated 5 of 5 after 17 minutes: played normally, the controls changed to the player's liking, and the picture very good if not perfectly sharp. Not verified by the maintainer.",
+  "notes": "A co-op supermarket simulation game. Reported perfect on a base M5 over 17 minutes with D3DMetal on the Wine 11 engine r35 (highball-db#2034).",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}
