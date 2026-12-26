@@ -1,0 +1,14 @@
+{
+  "id": "steins-gate-0",
+  "title": "STEINS;GATE 0",
+  "steam_appid": 825630,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by LouisLu-Dar1ing (highball-db#2037, 2026-12-26), Apple M4, macOS 27.3, Highball 0.10.31, engine x64-crossover26.3-r34, D3DMetal, MSync, Windows 10, 96 dpi, recipes steam, vcrun2022, corefonts and fakejapanese (the environment also holds Portal), rated 5 of 5 after 121 minutes. Not verified by the maintainer.",
+  "notes": "A visual novel. Reported perfect on a base M4 over 121 minutes with D3DMetal on the Wine 11 engine r34 (highball-db#2037).",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}
