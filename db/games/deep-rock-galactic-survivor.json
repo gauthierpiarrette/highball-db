@@ -1,0 +1,14 @@
+{
+  "id": "deep-rock-galactic-survivor",
+  "title": "Deep Rock Galactic: Survivor",
+  "steam_appid": 2321470,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by rm4rty (highball-db#2043, 2026-12-26), Apple M5, macOS 27.3.1, Highball 0.10.31, engine x64-crossover26.3-r10, DXMT by the report (the environment's mode is D3DMetal), MSync, Windows 10, 96 dpi, Retina pixels at 100%, AVX advertised, DLSS (MetalFX) on, a 60 fps frame cap, recipes steam and vcrun2022, rated 5 of 5 after 1 minute, which may not reach past the opening. Not verified by the maintainer.",
+  "notes": "A survivor-like spin-off of Deep Rock Galactic. Reported perfect on a base M5 in a 1 minute session on an early Wine 11 engine revision, r10 (highball-db#2043).",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}
