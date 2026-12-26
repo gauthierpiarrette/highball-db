@@ -1,0 +1,14 @@
+{
+  "id": "day-of-defeat-source",
+  "title": "Day of Defeat: Source",
+  "steam_appid": 300,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by valdroff (highball-db#2047, 2026-12-26), Apple M3, macOS 27.3, Highball 0.10.32, engine x64-crossover26.3-r35, DXMT, MSync, Windows 10, 96 dpi, recipes steam, d3dx9, dotnet48 and vcrun2022, rated 5 of 5 after 96 minutes. Not verified by the maintainer.",
+  "notes": "Valve's Second World War team shooter on the Source engine. Reported perfect on a base M3 over 96 minutes with DXMT on the Wine 11 engine r35 (highball-db#2047).",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}
