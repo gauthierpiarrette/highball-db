@@ -49,9 +49,9 @@
       "fix": "Use the Wine 10 engine the recipe asks for (x64-sikarugir10.0_6-r5, the one Highball bundles); Highball offers it before installing. The Wine 11 result is unconfirmed and not needed."
     },
     {
-      "symptom": "Client dies with an int3 inside libcef on a Wine 11 engine (reported highball#119 on x64-crossover26.3-r8, DXMT, Highball 0.9.12)",
-      "cause": "the embedded browser's GPU process under DXMT on Wine 11 without the cross-process swapchain flag",
-      "fix": "the recipe now sets DXMT_ALLOW_CROSS_PROCESS_SWAPCHAIN=1, which stops the crash on Wine 11, but the window is then black there (see above); the real fix is the Wine 10 engine"
+      "symptom": "Client dies with an int3 inside libcef on a Wine 11 engine (reported highball#119 on x64-crossover26.3-r8, DXMT, Highball 0.9.12, and in highball#371 on r27 to r35)",
+      "cause": "not diagnosed. It is not the missing cross-process swapchain flag, as this entry used to say. The recipe sets DXMT_ALLOW_CROSS_PROCESS_SWAPCHAIN=1, the Wine 11 engines set it too, and highball#371's logs from r27 to r35 have it and still crash",
+      "fix": "WINE_SIMULATE_WRITECOPY=1 in the environment's variables stopped it on r31 with DXMT, where the login page drew and sign-in finished (highball#119, 2026-11-21). For another player on Wine 11 it stopped the crash too, but the login fields then showed only under the cursor and the main window could not be used (highball#371, 2026-12-27, revision and mode not stated, r35 with D3DMetal in that player's earlier runs). The variable reaches every program in the environment, games included. The Wine 10 engine the recipe asks for has no crash"
     },
     {
       "symptom": "Login window crash on submit",
