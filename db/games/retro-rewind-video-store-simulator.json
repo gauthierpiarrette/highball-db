@@ -5,9 +5,15 @@
   "status": "community",
   "renderer": null,
   "anticheat": null,
-  "provenance": "Reported by barryloh (highball-db#32, 2026-09-14), Apple M1 Pro, macOS 26.5.1, Highball 0.9.11, engine x64-sikarugir10.0_6-r2, rated 5 of 5. Graphics mode not stated. Not verified by the maintainer.",
-  "notes": "Reported smooth with no frame drops on the game's Low graphics setting, on the default engine. The reporter did not say which graphics mode. No measurement here yet.",
-  "knownIssues": [],
+  "provenance": "Reported by barryloh (highball-db#32, 2026-09-14), Apple M1 Pro, macOS 26.5.1, Highball 0.9.11, engine x64-sikarugir10.0_6-r2, rated 5 of 5. Graphics mode not stated. Not verified by the maintainer. vostokone (highball#940, 2026-12-18 and 2026-12-31), Apple M2 Max, macOS 27.2.1, Highball 0.10.31: on the default engine x64-sikarugir10.0_6-r30 the screen stayed black on DXMT with the menu's sounds playing, D3DMetal showed the menu and froze on loading a game (with the Metal performance HUD frozen too), and DXVK loaded a game at single digit frame rates. On the Wine 11 engine x64-crossover26.3-r34 with D3DMetal it worked. Once it had also run on r30 with D3DMetal, low shader settings, a window and the Steam overlay off, but it went black again the next time. Not verified by the maintainer.",
+  "notes": "Reported smooth with no frame drops on the game's Low graphics setting, on the default engine. The reporter did not say which graphics mode. No measurement here yet. On an M2 Max the default engine gave a black screen on DXMT and froze on loading a game on D3DMetal, and the Wine 11 engine r34 with D3DMetal worked (highball#940).",
+  "knownIssues": [
+    {
+      "symptom": "Black screen on DXMT with the menu sounds playing, or a freeze on loading a game on D3DMetal, on the default Wine 10 engine (M2 Max, r30, highball#940)",
+      "cause": "not diagnosed. The Wine 11 engine r34 has a newer D3DMetal, 4.0 beta 3",
+      "fix": "the Wine 11 engine x64-crossover26.3-r34 with D3DMetal, picked in the environment's settings under Advanced, Engine"
+    }
+  ],
   "launchArgs": null,
   "lastVerified": null
 }

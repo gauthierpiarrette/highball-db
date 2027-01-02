@@ -5,9 +5,15 @@
   "status": "community",
   "renderer": null,
   "anticheat": null,
-  "provenance": "Reported by dannycoates (highball-db#458, 2026-10-12), Apple M5, macOS 27.0.1, Highball 0.10.15, engine x64-sikarugir10.0_6-r26, the game on D3DMetal in an environment on DXMT, recipes steam and vcrun2022, rated 5 of 5 after 7 minutes. Not verified by the maintainer. Mocchibird (highball-db#1138, 2026-11-10), Apple M3 Pro, macOS 27.2, Highball 0.10.26, engine x64-sikarugir10.0_6-r28, D3DMetal by the report (the environment's mode is DXMT), rated 5 of 5 after 24 minutes. Ghadjeres (highball-db#1973, 2026-12-23), Apple M4 Pro, macOS 26.7.3, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, D3DMetal by the report (the environment's mode is DXMT), rated 5 of 5 after 178 minutes: with the Steam id given and the steam and vcrun2022 recipes.",
+  "provenance": "Reported by dannycoates (highball-db#458, 2026-10-12), Apple M5, macOS 27.0.1, Highball 0.10.15, engine x64-sikarugir10.0_6-r26, the game on D3DMetal in an environment on DXMT, recipes steam and vcrun2022, rated 5 of 5 after 7 minutes. Not verified by the maintainer. Mocchibird (highball-db#1138, 2026-11-10), Apple M3 Pro, macOS 27.2, Highball 0.10.26, engine x64-sikarugir10.0_6-r28, D3DMetal by the report (the environment's mode is DXMT), rated 5 of 5 after 24 minutes. Ghadjeres (highball-db#1973, 2026-12-23), Apple M4 Pro, macOS 26.7.3, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, D3DMetal by the report (the environment's mode is DXMT), rated 5 of 5 after 178 minutes: with the Steam id given and the steam and vcrun2022 recipes. the21st (highball#1019, 2026-12-30), Apple M1 Max, macOS 26.7.3, Highball 0.10.32, engine x64-sikarugir10.0_6-r30, D3DMetal: a blank black screen until the player added D3DM_VENDOR_ID=0x8086 to the environment's variables, after which it started. Not verified by the maintainer.",
   "notes": "Reported perfect on an M5 in a short session, with the game set to D3DMetal in an environment on DXMT. An M4 Pro rated it perfect over 178 minutes on the default engine r30, D3DMetal by the report in an environment set to DXMT (highball-db#1973).",
-  "knownIssues": [],
+  "knownIssues": [
+    {
+      "symptom": "A blank black screen on D3DMetal (M1 Max, macOS 26.7.3, r30, highball#1019), while an M5 and an M4 Pro played it without any change",
+      "cause": "not diagnosed. D3DM_VENDOR_ID=0x8086 makes D3DMetal report an Intel GPU to the game, so the game likely takes another path for Apple's vendor id. That is a reading, not measured",
+      "fix": "add D3DM_VENDOR_ID=0x8086 to the environment's variables, as the reporter did. It applies to every game in that environment"
+    }
+  ],
   "launchArgs": null,
   "lastVerified": null
 }
