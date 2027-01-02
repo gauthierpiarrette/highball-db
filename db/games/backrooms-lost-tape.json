@@ -1,0 +1,14 @@
+{
+  "id": "backrooms-lost-tape",
+  "title": "Backrooms: Lost Tape",
+  "steam_appid": 1926620,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by alexeynau (highball-db#2142, 2026-12-30), Apple M4, macOS 26.6.2, Highball 0.10.32, engine x64-sikarugir10.0_6-r30, DXMT, MSync, Windows 10, 96 dpi, recipe steam, rated 5 of 5 after 5 minutes. Not verified by the maintainer.",
+  "notes": "Reported perfect on a base M4 with DXMT on the default engine r30 over 5 minutes, frame rate and input checked (highball-db#2142).",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

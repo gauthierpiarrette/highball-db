@@ -1,0 +1,14 @@
+{
+  "id": "day-of-defeat",
+  "title": "Day of Defeat",
+  "steam_appid": 30,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by valdroff (highball-db#2130, 2026-12-30), Apple M3, macOS 27.3, Highball 0.10.32, engine x64-crossover26.3-r35, DXMT, MSync, Windows 10, 96 dpi, recipes steam, vcrun2022 and d3dx9, rated 5 of 5 after 8 minutes. Not verified by the maintainer.",
+  "notes": "Valve's 2003 Second World War team shooter on the GoldSrc engine. Reported perfect on a base M3 with DXMT on the Wine 11 engine r35 over 8 minutes (highball-db#2130). Day of Defeat: Source has its own page. Steam also sells a Mac version.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

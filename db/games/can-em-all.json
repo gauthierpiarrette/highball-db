@@ -1,0 +1,14 @@
+{
+  "id": "can-em-all",
+  "title": "Can 'Em All",
+  "steam_appid": 5133900,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by kadseflensburg-stack (highball-db#2091, 2026-12-29), Apple M1, macOS 15.3.2, Highball 0.10.32, engine x64-crossover26.3-r35, DXVK by the report (the environment's mode is DXMT), MSync, Windows 11, 96 dpi, recipes steam and vcrun2022, rated 5 of 5 after 9 minutes. Not verified by the maintainer.",
+  "notes": "Reported perfect on a base M1 on macOS 15.3.2 with DXVK by the report in an environment set to DXMT, Wine 11 engine r35, over 9 minutes (highball-db#2091).",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

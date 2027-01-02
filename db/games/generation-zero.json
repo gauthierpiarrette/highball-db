@@ -1,0 +1,20 @@
+{
+  "id": "generation-zero",
+  "title": "Generation Zero",
+  "steam_appid": 704270,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by arieljcortes64-debug (highball-db#2057, 2026-12-27), Apple M5 Pro, macOS 26.6.2, Highball 0.10.32, engine x64-crossover26.3-r35, DXMT, MSync, Windows 10, 96 dpi, recipe vcrun2022, rated 4 of 5 after 144 minutes. Not verified by the maintainer.",
+  "notes": "Avalanche Studios' open world shooter. Reported playable on an M5 Pro on the Wine 11 engine r35 with DXMT and AVX advertised over 144 minutes, online through Steam (highball-db#2057). DXVK failed on a geometry shader in MoltenVK and Wine's own Direct3D crashed, by the report.",
+  "knownIssues": [
+    {
+      "symptom": "The game ends with 0xc0000409 on Continue as it goes online (M5 Pro, Wine 11 r35, highball-db#2057)",
+      "cause": "the reporter traced it to macOS's getnameinfo() clearing the whole name buffer: the game's RakNet code passes a length of 65 for a 64-byte buffer, and Windows writes only the name. Measured here on macOS 27.0, r35 and the Wine 10 r30 clear the buffer to its full length",
+      "fix": "an engine fix (highball-engine patch 0059) is being built. The reporter plays online with a library of their own, loaded with DYLD_INSERT_LIBRARIES, that copies only the name"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

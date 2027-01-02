@@ -1,0 +1,14 @@
+{
+  "id": "resilient-demo",
+  "title": "Resilient Demo",
+  "steam_appid": 5481540,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by lobalobster-gif (highball-db#2104, 2026-12-29), Apple M4 Max, macOS 27.0.1, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, D3DMetal, MSync, Windows 10, 96 dpi, recipes steam and vcrun2022, rated 5 of 5 after 153 minutes. Not verified by the maintainer.",
+  "notes": "Demo. Reported perfect on an M4 Max with D3DMetal on the default engine r30 over 153 minutes (highball-db#2104).",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

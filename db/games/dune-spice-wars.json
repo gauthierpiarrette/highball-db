@@ -6,12 +6,17 @@
   "renderer": null,
   "anticheat": null,
   "provenance": "Reported by xcagricolak (highball#206, 2026-09-26), Apple M3, macOS 27.0, Highball 0.9.35, engine x64-sikarugir10.0_6-r7, DXMT mode with AVX advertised: an 'OpenGL Error' dialog, the application was unable to create an OpenGL context, OpenGL 3.2+ is required. Not verified by the maintainer. DrTurkey (highball-db#535, 2026-10-18), Apple M5, macOS 26.6.2, Highball 0.10.15, engine x64-sikarugir10.0_6-r26, DXMT, rated 5 of 5 after 85 minutes.",
-  "notes": "Reported not starting: the game's OpenGL renderer asks for a context macOS's OpenGL cannot provide, and the switch Highball sets for 3.2 core contexts (CX_FWD_COMPAT_GL_CTX) was in place. Whether the game can be made to use its DirectX renderer instead, which would go through DXMT, is being asked on the report. Play passes hlbootdx.dat so the game starts on DirectX instead of OpenGL, from outside reports, not run here.",
+  "notes": "Reported not starting: the game's OpenGL renderer asks for a context macOS's OpenGL cannot provide, and the switch Highball sets for 3.2 core contexts (CX_FWD_COMPAT_GL_CTX) was in place. Whether the game can be made to use its DirectX renderer instead, which would go through DXMT, is being asked on the report. Play passes hlbootdx.dat so the game starts on DirectX instead of OpenGL, from outside reports, not run here. An M3 Max rated it perfect over 30 minutes of a campaign on D3DMetal; on DXMT the company logo showed, then the screen flickered and went black, with the menu music and cursor still working (highball-db#2113).",
   "knownIssues": [
     {
       "symptom": "'OpenGL Error: unable to create an OpenGL context, OpenGL 3.2+ is required' at launch (reported on an M3, highball#206).",
       "cause": "the game's OpenGL path asks for a context macOS does not offer; not looked at beyond the dialog yet.",
       "fix": "Start it on DirectX: Play passes hlbootdx.dat as a launch option, the fix CrossOver players use (AppleGamingWiki, CodeWeavers' tip). Setting Driver = DirectX in options.ini in the game folder does the same. Not run here (highball#206)"
+    },
+    {
+      "symptom": "On DXMT the screen flickers and goes black after the company logo, the menu music and cursor still working (M3 Max, Wine 10 r30, highball-db#2113)",
+      "cause": "not diagnosed",
+      "fix": "set Mode for this game to Apple's DirectX 12 support (D3DMetal), by the report"
     }
   ],
   "launchArgs": [

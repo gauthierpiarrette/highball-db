@@ -1,0 +1,14 @@
+{
+  "id": "forgotten-realms-the-archives-collection-three",
+  "title": "Forgotten Realms: The Archives - Collection Three",
+  "steam_appid": 1904530,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by MichaelSop (highball-db#2085, 2026-12-28), Apple M1 Max, macOS 27.3, Highball 0.10.32, engine x64-crossover26.3-r35, DXMT, none, Windows 11, 96 dpi, recipes d3dx9, physx, concrt140-native, xact, steam and vcrun2022, rated 5 of 5 after 338 minutes. Not verified by the maintainer.",
+  "notes": "A collection of SSI's Forgotten Realms games. Reported perfect on an M1 Max with DXMT on the Wine 11 engine r35 over 338 minutes, mostly Dungeon Hack, with Menzoberranzan tried up to character creation (highball-db#2085).",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

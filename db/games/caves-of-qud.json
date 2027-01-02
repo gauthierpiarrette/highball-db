@@ -1,0 +1,14 @@
+{
+  "id": "caves-of-qud",
+  "title": "Caves of Qud",
+  "steam_appid": 333640,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by FranzAudio (highball-db#2156, 2026-12-31), Apple M1 Max, macOS 27.2.1, Highball 0.10.32, engine x64-sikarugir10.0_6-r30, D3DMetal, MSync, Windows 10, 96 dpi, recipe steam, rated 5 of 5 after 6 minutes. Not verified by the maintainer.",
+  "notes": "Reported perfect on an M1 Max with D3DMetal on the default engine r30 over 6 minutes (highball-db#2156). Steam also sells a Mac version.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

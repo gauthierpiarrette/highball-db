@@ -1,0 +1,14 @@
+{
+  "id": "retro-rail-japan",
+  "title": "Retro Rail: Japan!",
+  "steam_appid": 2951440,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by bbladers360 (highball-db#2066, 2026-12-27), Apple M2, macOS 27.3.1, Highball 0.10.32, engine x64-sikarugir10.0_6-r30, DXVK by the report (the environment's mode is DXMT), MSync, Windows 10, 96 dpi, recipes steam and vcrun2022, rated 5 of 5 after 2 minutes. Not verified by the maintainer.",
+  "notes": "Reported perfect on a base M2 with DXVK by the report in an environment set to DXMT, default engine r30, over 2 minutes (highball-db#2066).",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

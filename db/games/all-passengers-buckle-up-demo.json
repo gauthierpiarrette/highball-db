@@ -1,0 +1,20 @@
+{
+  "id": "all-passengers-buckle-up-demo",
+  "title": "ALL PASSENGERS BUCKLE UP Demo",
+  "steam_appid": 5734740,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by skis-bu (highball-db#2053, 2026-12-27), Apple M1 Pro, macOS 27.3, Highball 0.10.32, engine x64-sikarugir10.0_6-r30, DXMT, MSync, Windows 10, 96 dpi, recipe steam, rated 5 of 5 after 8 minutes. Not verified by the maintainer.",
+  "notes": "Demo. Reported perfect on an M1 Pro with DXMT on the default engine r30 over 8 minutes (highball-db#2053). A base M1 rated it playable over 119 minutes with a frame drop every five seconds (highball-db#2187), and a base M2 rated it playable over 38 minutes with drops on large camera moves (highball-db#2193), both DXMT on r30.",
+  "knownIssues": [
+    {
+      "symptom": "Frame drops, every few seconds on a base M1 and on large camera moves on a base M2 (DXMT, Wine 10 r30, highball-db#2187, highball-db#2193)",
+      "cause": "not diagnosed",
+      "fix": "none known"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

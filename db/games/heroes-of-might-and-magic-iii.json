@@ -1,0 +1,14 @@
+{
+  "id": "heroes-of-might-and-magic-iii",
+  "title": "Heroes of Might and Magic III",
+  "steam_appid": null,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by xxccav (highball-db#2180, 2027-01-02), Apple M4, macOS 27.3.1, Highball 0.10.32, engine x64-sikarugir10.0_6-r30, DXMT, MSync, Windows 10, 96 dpi, rated 5 of 5 after 1 minutes. Not verified by the maintainer.",
+  "notes": "New World Computing's 1999 strategy game with its expansions, started from Heroes3.exe, the original game's program (the HD Edition on Steam is a different program). Reported perfect on a base M4 with DXMT on the default engine r30 over a short session (highball-db#2180).",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

@@ -1,0 +1,14 @@
+{
+  "id": "tainted-grail-the-fall-of-avalon",
+  "title": "Tainted Grail: The Fall of Avalon",
+  "steam_appid": 1466060,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by Estampille (highball-db#2135, 2026-12-30), Apple M4 Pro, macOS 26.7.6, Highball 0.10.32, engine x64-crossover26.3-r35, D3DMetal by the report (the environment's mode is DXMT), MSync, Windows 10, 96 dpi, recipes steam and vcrun2022, rated 5 of 5 after 102 minutes. Not verified by the maintainer.",
+  "notes": "Reported perfect on an M4 Pro with D3DMetal by the report in an environment set to DXMT, Wine 11 engine r35, over 102 minutes (highball-db#2135).",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

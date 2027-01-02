@@ -1,0 +1,14 @@
+{
+  "id": "yes-your-grace",
+  "title": "Yes, Your Grace",
+  "steam_appid": 1115690,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by ashleyzoch (highball-db#2170, 2027-01-01), Apple M3, macOS 27.0.1, Highball 0.10.32, engine x64-sikarugir10.0_6-r30, DXMT, MSync, Windows 10, 96 dpi, recipe steam, rated 5 of 5 after 3 minutes. Not verified by the maintainer.",
+  "notes": "Kingdom management game. Reported perfect on a base M3 with DXMT on the default engine r30 over a few minutes (highball-db#2170). Steam also sells a Mac version.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

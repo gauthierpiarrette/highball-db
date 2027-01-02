@@ -1,0 +1,14 @@
+{
+  "id": "warhammer-40000-chaos-gate-daemonhunters",
+  "title": "Warhammer 40,000: Chaos Gate - Daemonhunters",
+  "steam_appid": 1611910,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by RaulSimpetru (highball-db#2082, 2026-12-28), Apple M5 Pro, macOS 27.3.1, Highball 0.10.31, engine x64-crossover26.3-r35, DXVK, MSync, Windows 10, 96 dpi, recipes steam, dotnet48, corefonts and vcrun2022, rated 5 of 5 after 69 minutes. Not verified by the maintainer.",
+  "notes": "Reported perfect on an M5 Pro with DXVK on the Wine 11 engine r35 over 69 minutes (highball-db#2082).",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

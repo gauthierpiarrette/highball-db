@@ -1,0 +1,20 @@
+{
+  "id": "lego-horizon-adventures",
+  "title": "LEGO Horizon Adventures",
+  "steam_appid": 2428810,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by CaptMoore (highball-db#2054, 2026-12-27), Apple M4 Pro, macOS 27.3.1, Highball 0.10.32, engine x64-crossover26.3-r34, D3DMetal, MSync, Windows 10, 96 dpi, recipes steam and vcrun2022, rated 4 of 5 after 9 minutes. Not verified by the maintainer.",
+  "notes": "Reported playable on an M4 Pro with D3DMetal on the Wine 11 engine r34 over 9 minutes, freezing when the game offered to connect an Epic account (highball-db#2054).",
+  "knownIssues": [
+    {
+      "symptom": "The game froze on choosing to connect an Epic account (M4 Pro, D3DMetal, Wine 11 r34, highball-db#2054)",
+      "cause": "not diagnosed",
+      "fix": "none known. Skipping the Epic account step is untested"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

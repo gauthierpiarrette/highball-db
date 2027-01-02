@@ -1,0 +1,14 @@
+{
+  "id": "the-settlers-2-gold-edition",
+  "title": "The Settlers 2: Gold Edition",
+  "steam_appid": null,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by ChnustiBerti (highball-db#2177, 2027-01-02), Apple M3 Max, macOS 15.7.7, Highball 0.10.32, engine x64-sikarugir10.0_6-r30, DXMT, MSync, Windows 10, 96 dpi, rated 5 of 5 after 35 minutes. Not verified by the maintainer.",
+  "notes": "Blue Byte's 1996 strategy game. Reported perfect on an M3 Max on macOS 15.7.7 with DXMT on the default engine r30 over 35 minutes; the report does not say where the copy comes from (highball-db#2177).",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

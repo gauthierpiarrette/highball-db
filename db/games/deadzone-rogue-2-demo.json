@@ -1,0 +1,14 @@
+{
+  "id": "deadzone-rogue-2-demo",
+  "title": "Deadzone Rogue 2 Demo",
+  "steam_appid": 4541470,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by flacknabe-cpu (highball-db#2153, 2026-12-31), Apple M1 Pro, macOS 27.2.1, Highball 0.10.32, engine x64-crossover26.3-r34, D3DMetal, MSync, Windows 10, 96 dpi, recipes steam, vcrun2022, fakejapanese, onimusha-way-of-the-sword-benchmark, dotnet48 and pragmata-sketchbook-demo, rated 5 of 5 after 17 minutes. Not verified by the maintainer.",
+  "notes": "Demo. Reported perfect on an M1 Pro with D3DMetal on the Wine 11 engine r34 over 17 minutes (highball-db#2153).",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

@@ -1,0 +1,14 @@
+{
+  "id": "airborne-ranger",
+  "title": "Airborne Ranger",
+  "steam_appid": null,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by MichaelSop (highball-db#2078, 2026-12-28), Apple M1 Max, macOS 27.3, Highball 0.10.32, engine x64-sikarugir10.0_6-r30, DXMT, MSync, Windows 10, 96 dpi, rated 5 of 5 after 4 minutes. Not verified by the maintainer.",
+  "notes": "MicroProse's 1987 action game. Reported perfect on an M1 Max with DXMT on the default engine r30 over 4 minutes; the report does not say where the copy comes from (highball-db#2078).",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

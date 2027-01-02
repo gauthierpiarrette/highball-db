@@ -1,0 +1,14 @@
+{
+  "id": "10-million-pixels",
+  "title": "10 Million Pixels",
+  "steam_appid": 4738100,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by PolyWorm (highball-db#2055, 2026-12-27), Apple M4 Max, macOS 26.6.2, Highball 0.10.32, engine x64-sikarugir10.0_6-r30, DXVK by the report (the environment's mode is DXMT), MSync, Windows 10, 96 dpi, recipe steam, rated 5 of 5 after 331 minutes. Not verified by the maintainer.",
+  "notes": "Reported perfect on an M4 Max with DXVK by the report in an environment set to DXMT, default engine r30, over 331 minutes (highball-db#2055).",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

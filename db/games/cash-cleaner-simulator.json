@@ -1,0 +1,25 @@
+{
+  "id": "cash-cleaner-simulator",
+  "title": "Cash Cleaner Simulator",
+  "steam_appid": 2488370,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by Morrison-Jessica (highball-db#2102, 2026-12-29), Apple M3 Pro, macOS 15.8.3, Highball 0.10.31, engine x64-sikarugir10.0_6-r30, dxmd, rated 3 of 5. Not verified by the maintainer.",
+  "notes": "Rated playable with a workaround on an M3 Pro on macOS 15.8.3 with DXMT on the default engine r30; the last session ran 335 minutes once the picture showed (highball-db#2102).",
+  "knownIssues": [
+    {
+      "symptom": "The game starts with sound but a blank screen (M3 Pro, DXMT, Wine 10 r30, highball-db#2102)",
+      "cause": "not diagnosed",
+      "fix": "pressing Option+Return brings the picture, by the report"
+    },
+    {
+      "symptom": "Steam's web helper uses a lot of CPU while the game runs (highball-db#2102)",
+      "cause": "Steam's own processes",
+      "fix": "the reporter switched Steam to Small Mode"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

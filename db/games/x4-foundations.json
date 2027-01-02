@@ -7,7 +7,13 @@
   "anticheat": null,
   "provenance": "Reported by nicoburkart (highball-db#1575, 2026-12-01), Apple M4 Pro, macOS 26.7.3, Highball 0.10.29, engine x64-sikarugir10.0_6-r30, DXMT, rated 4 of 5 after 26 minutes: with the Steam id given, the Metal HUD on with its log (MTL_HUD_LOG_ENABLED=1) and the steam and vcrun2022 recipes. Minor issues not described. Not verified by the maintainer.",
   "notes": "Egosoft's 2018 space sandbox game. Its store page asks for Vulkan, so it most likely draws through MoltenVK whatever the graphics mode (not checked here). Reported playable on an M4 Pro with macOS 26.7.3 on the default engine r30 over 26 minutes, DXMT by the report, minor issues not described.",
-  "knownIssues": [],
+  "knownIssues": [
+    {
+      "symptom": "The game stops at start with \"Couldn't select a compatible vulkan device\" (M1 Pro, DXVK, engine x64-sikarugir10.0_6-rc30 as reported, highball-db#2062)",
+      "cause": "not diagnosed here. The reporter points to a CrossOver forum thread about how MoltenVK reports the GPU",
+      "fix": "none confirmed on the Intel engines. The same player ran it on the preview arm64 engine arm64-kk-wine11.18-r5 at about 30 fps with a 30-hour save (highball-db#2061)"
+    }
+  ],
   "launchArgs": null,
   "lastVerified": null,
   "verified": null

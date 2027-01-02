@@ -1,0 +1,20 @@
+{
+  "id": "abyssal-lapidary",
+  "title": "Abyssal Lapidary",
+  "steam_appid": 3797790,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by emelrose (highball-db#2116, 2026-12-29), Apple M2, macOS 26.2, Highball 0.10.32, engine x64-sikarugir10.0_6-r30, DXMT, MSync, Windows 10, 96 dpi, recipes steam and vcrun2022, rated 5 of 5 after 68 minutes. Not verified by the maintainer.",
+  "notes": "The full game; the demo has its own page. Reported perfect on a base M2 with DXMT on the default engine r30 over 68 minutes, started with the default launch option rather than the DX11 one (highball-db#2116). An M5 Pro rated it playable over 164 minutes with Steam's overlay turned off (highball-db#2154).",
+  "knownIssues": [
+    {
+      "symptom": "The game stops drawing whenever Steam shows an achievement or a friend notice (M5 Pro, DXMT, Wine 10 r30, highball-db#2154)",
+      "cause": "Steam's overlay, by the report. The Artisan of Glimmith page records the same kind of fault",
+      "fix": "turn off Steam's in-game overlay"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

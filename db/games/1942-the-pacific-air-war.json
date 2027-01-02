@@ -1,0 +1,14 @@
+{
+  "id": "1942-the-pacific-air-war",
+  "title": "1942: The Pacific Air War",
+  "steam_appid": 347230,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by MichaelSop (highball-db#2080, 2026-12-28), Apple M1 Max, macOS 27.3, Highball 0.10.32, engine x64-crossover26.3-r35, DXMT, MSync, Windows 11, 96 dpi, recipes d3dx9, physx, concrt140-native and xact, rated 4 of 5 after 14 minutes. Not verified by the maintainer.",
+  "notes": "MicroProse's 1994 flight simulator. Reported playable on an M1 Max with DXMT on the Wine 11 engine r35 over 14 minutes in a training mission; with no controller the mouse control did not suit the game (highball-db#2080). Steam also sells a Mac version.",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

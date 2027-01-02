@@ -1,0 +1,14 @@
+{
+  "id": "cloverpit-demo",
+  "title": "CloverPit Demo",
+  "steam_appid": 3347820,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by thomasgkarig-blip (highball-db#2150, 2026-12-31), Apple M3, macOS 27.4, Highball 0.10.32, engine x64-crossover26.3-r35, D3DMetal, MSync, Windows 10, 96 dpi, recipes steam and vcrun2022, rated 5 of 5 after 7 minutes. Not verified by the maintainer.",
+  "notes": "Demo; the full game has its own page. Reported perfect on a base M3 on macOS 27.4 with D3DMetal on the Wine 11 engine r35 over 7 minutes, no drops (highball-db#2150).",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

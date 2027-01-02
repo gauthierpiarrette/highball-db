@@ -11,7 +11,7 @@
     {
       "symptom": "The other travelers are invisible, only their instruments show (reported on an M1 Pro, engine r21, mode not stated)",
       "cause": "not investigated",
-      "fix": "none known yet. The DXMT report on an M5 Pro does not mention it."
+      "fix": "switch the game to DXMT (DirectX 11 on Metal): an M1 Pro whose environment is set to D3DMetal had the travelers back on DXMT and rated it perfect over 174 minutes (highball-db#2052)"
     }
   ],
   "launchArgs": null,

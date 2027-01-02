@@ -1,0 +1,14 @@
+{
+  "id": "super-crazy-rhythm-castle",
+  "title": "SUPER CRAZY RHYTHM CASTLE",
+  "steam_appid": 1812560,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by birromer (highball-db#2117, 2026-12-29), Apple M1 Pro, macOS 26.7.2, Highball 0.10.32, engine x64-sikarugir10.0_6-r30, DXVK, MSync, Windows 10, 96 dpi, recipe steam, rated 4 of 5 after 64 minutes. Not verified by the maintainer.",
+  "notes": "Reported playable on an M1 Pro with DXVK on the default engine r30 over 64 minutes, with frame drops at times (highball-db#2117).",
+  "knownIssues": [],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}

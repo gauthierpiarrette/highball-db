@@ -1,0 +1,20 @@
+{
+  "id": "bioshock-infinite",
+  "title": "BioShock Infinite",
+  "steam_appid": 8870,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by wabualela (highball-db#2159, 2026-12-31), Apple M4, macOS 27.4, Highball 0.10.32, engine x64-sikarugir10.0_6-r30, DXMT, MSync, Windows 10, 96 dpi, rated 4 of 5 after 13 minutes. Not verified by the maintainer.",
+  "notes": "Reported playable on a base M4 on macOS 27.4 with DXMT on the default engine r30 over 13 minutes, graphics at maximum, from the GOG copy (Complete Edition, highball-db#2159). Steam also sells a Mac version.",
+  "knownIssues": [
+    {
+      "symptom": "Exit to Desktop froze the game once and it had to be forced closed (M4, DXMT, Wine 10 r30, GOG, highball-db#2159)",
+      "cause": "not diagnosed",
+      "fix": "none known. Whether saves work was not confirmed in that session"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null,
+  "verified": null
+}
