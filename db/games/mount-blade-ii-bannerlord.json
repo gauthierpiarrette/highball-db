@@ -25,7 +25,7 @@
     {
       "symptom": "In the game's fullscreen at a size wider in shape than the screen, a thin strip of the desktop wallpaper shows above the picture after Cmd-Tab and back (M2, r30, highball#963)",
       "cause": "likely the space around the scaled picture, which is not filled with black, by the reporter",
-      "fix": "none known. Picking a size with the screen's own shape avoids the empty space"
+      "fix": "none known. A size with the screen's own shape should leave no empty space, not tested"
     }
   ],
   "lastVerified": null,
