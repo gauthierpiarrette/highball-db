@@ -1,0 +1,19 @@
+{
+  "id": "aethermancer",
+  "title": "Aethermancer",
+  "steam_appid": 2288470,
+  "status": "community",
+  "renderer": null,
+  "anticheat": null,
+  "provenance": "Reported by TimeMatrix (highball#1012, 2026-12-29), Apple M2 Max, macOS 27.3.1, Highball 0.10.32, the default engine x64-sikarugir10.0_6-r30, DXVK, MSync. Not verified by the maintainer.",
+  "notes": "A Unity game by moi rai games. Played fine on DXVK with the default engine on an M2 Max, without obvious frame drops, but the picture went blocky where there was lighting in the scene. Its demo has its own page and was reported smooth on DXMT with the Wine 11 engine. Nothing was measured here.",
+  "knownIssues": [
+    {
+      "symptom": "The picture goes blocky in lit parts of a scene (M2 Max, default engine r30, DXVK, highball#1012)",
+      "cause": "not diagnosed. DXVK runs on MoltenVK here, and the log shows MoltenVK refusing some features",
+      "fix": "none confirmed. DXMT is the one to try, the demo played on it"
+    }
+  ],
+  "launchArgs": null,
+  "lastVerified": null
+}
