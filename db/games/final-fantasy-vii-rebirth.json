@@ -9,6 +9,11 @@
   "notes": "Reported playable on an M1 Max with D3DMetal on low graphics. On DXMT, the mode Highball picked by default, the game stopped at startup with 'DX12 is not supported on your system' on both tries, and it ran on D3DMetal (M5 Max, r35, highball-db#2133). Every report so far is on D3DMetal, so the page asks for it (2027-01-02).",
   "knownIssues": [
     {
+      "symptom": "Stops at 'DX12 is not supported on your system. Try running without the -dx12 or -d3d12 command line argument.'",
+      "cause": "the game needs Direct3D 12, which DXMT doesn't have",
+      "fix": "play it with D3DMetal: on the game's page, set Mode for this game to D3DMetal"
+    },
+    {
       "symptom": "The game doesn't run until AVX is advertised",
       "cause": "the game asks for AVX",
       "fix": "turn on Advertise AVX to games in the environment's Settings, Compatibility"
